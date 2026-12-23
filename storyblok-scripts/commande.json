@@ -1,4 +1,6 @@
 {
-  "action": "lire",
-  "slugs": ["creation-site-web-redon"]
+  "action": "modifier",
+  "modifications": [
+    { "slug": "creation-site-web-redon", "bloc": 0, "champ": "foregroundColorInvert", "valeur": false }
+  ]
 }

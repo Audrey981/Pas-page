@@ -43,6 +43,18 @@ if (commande.action === 'lire') {
   // Sans « publish » : Storyblok enregistre un brouillon, la version publiée ne change pas
   const res = await api(`/stories/${story.id}`, { method: 'PUT', body: JSON.stringify({ story: { content }, force_update: 1 }) })
   console.log(`Brouillon enregistré : ${slug} (id ${res.story.id}), page en ligne inchangée`)
+} else if (commande.action === 'modifier') {
+  // commande.modifications : [{ slug, bloc (index dans body), champ, valeur }]
+  // Relit le brouillon actuel juste avant : les autres changements faits dans Storyblok sont conservés.
+  for (const m of commande.modifications) {
+    const story = await storyParSlug(m.slug)
+    fs.writeFileSync(`sortie-storyblok/${m.slug}-avant.json`, JSON.stringify(story, null, 1))
+    const bloc = story.content.body[m.bloc]
+    console.log(`${m.slug} bloc ${m.bloc} (${bloc.component}) : ${m.champ} ${JSON.stringify(bloc[m.champ])} → ${JSON.stringify(m.valeur)}`)
+    bloc[m.champ] = m.valeur
+    await api(`/stories/${story.id}`, { method: 'PUT', body: JSON.stringify({ story: { content: story.content }, force_update: 1 }) })
+    console.log(`Brouillon enregistré : ${m.slug}, page en ligne inchangée`)
+  }
 } else {
   throw new Error('Action inconnue : ' + commande.action)
 }

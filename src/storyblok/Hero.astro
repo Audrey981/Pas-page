@@ -35,8 +35,8 @@ let foregroundColor = blok.foregroundColorInvert ? 'text-base-100' : 'text-base-
             inferSize
           />
         )}
-        {/* Voile sur la photo : violet foncé si le texte est clair (« foregroundColorInvert »), crème sinon */}
-        <div class={blok.foregroundColorInvert ? 'hero-overlay hero-overlay-fonce' : 'hero-overlay'} />
+        {/* Voile sur la photo : crème avec texte violet foncé (par défaut), ou violet avec texte clair (« foregroundColorInvert ») */}
+        <div class={blok.foregroundColorInvert ? 'hero-overlay hero-overlay-fonce' : 'hero-overlay hero-overlay-clair'} />
         <div class="hero-content container text-center">
           <div class={'rich-text ' + foregroundColor} data-aos="zoom-in">
             <RichText content={blok.content} />
@@ -90,6 +90,11 @@ let foregroundColor = blok.foregroundColorInvert ? 'text-base-100' : 'text-base-
   }
   /* Voile violet de la charte (couleur « primary ») à 72 % : contraste du texte crème d'au moins 7:1
      sur les photos de paysage (AAA), même sur les zones les plus claires (ciel, brume) */
+  /* Voile crème (couleur « neutral ») à 70 % pour un texte violet foncé : contraste d'au moins 7:1
+     sur les photos de paysage (le voile par défaut de daisyUI, à 50 %, descend à 4,3:1 sur un ciel clair) */
+  .hero-overlay-clair {
+    background-color: color-mix(in oklab, var(--color-neutral) 70%, transparent);
+  }
   .hero-overlay-fonce {
     background-color: color-mix(in oklab, var(--color-primary) 72%, transparent);
   }
