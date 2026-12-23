@@ -1,4 +1,8 @@
 {
   "action": "lire",
-  "slugs": ["creation-site-web-redon", "home"]
+  "slugs": [
+    "creation-site-web-redon",
+    "home"
+  ],
+  "essai": 2
 }
