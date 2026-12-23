@@ -41,12 +41,12 @@ Texte enrichi :
 
 > Vous avez un vrai savoir-faire, mais ni le temps, ni l'envie, ni les compétences pour vous occuper de votre site. Vous voulez être trouvé par vos futurs clients sans vous perdre dans la technique ni le jargon.
 >
-> **Ce site est fait pour vous si :**
+> **On est faits pour travailler ensemble si :**
 > - vous êtes artisan, indépendant ou petite entreprise autour de Redon ;
 > - vous voulez un site clair, à votre image, et un seul interlocuteur pour le site, les textes et le référencement ;
 > - vous voulez rester propriétaire de votre site, sans abonnement.
 >
-> **Ce n'est sans doute pas la bonne route si :**
+> **Je ne suis sans doute pas la bonne personne si :**
 > - vous cherchez une boutique en ligne avec beaucoup de produits ;
 > - vous avez besoin d'espaces clients, de comptes personnels ou d'une base de données ;
 > - vous voulez un site chargé d'animations et d'effets.

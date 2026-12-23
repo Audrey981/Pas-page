@@ -1,6 +1,8 @@
 {
-  "action": "modifier",
-  "modifications": [
-    { "slug": "creation-site-web-redon", "bloc": 0, "champ": "foregroundColorInvert", "valeur": false }
+  "action": "remplacer",
+  "slug": "creation-site-web-redon",
+  "remplacements": [
+    ["Ce site est fait pour vous si :", "On est faits pour travailler ensemble si :"],
+    ["Ce n'est sans doute pas la bonne route si :", "Je ne suis sans doute pas la bonne personne si :"]
   ]
 }

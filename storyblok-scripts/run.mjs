@@ -55,6 +55,20 @@ if (commande.action === 'lire') {
     await api(`/stories/${story.id}`, { method: 'PUT', body: JSON.stringify({ story: { content: story.content }, force_update: 1 }) })
     console.log(`Brouillon enregistré : ${m.slug}, page en ligne inchangée`)
   }
+} else if (commande.action === 'remplacer') {
+  // commande : { slug, remplacements: [[ancien texte, nouveau texte], ...] }
+  // Relit le brouillon actuel et remplace des textes exacts ; échoue si un texte est introuvable.
+  const story = await storyParSlug(commande.slug)
+  fs.writeFileSync(`sortie-storyblok/${commande.slug}-avant.json`, JSON.stringify(story, null, 1))
+  let json = JSON.stringify(story.content)
+  for (const [ancien, nouveau] of commande.remplacements) {
+    const a = JSON.stringify(ancien).slice(1, -1), n = JSON.stringify(nouveau).slice(1, -1)
+    if (!json.includes(a)) throw new Error('Texte introuvable : ' + ancien)
+    json = json.split(a).join(n)
+    console.log(`« ${ancien} » → « ${nouveau} »`)
+  }
+  await api(`/stories/${story.id}`, { method: 'PUT', body: JSON.stringify({ story: { content: JSON.parse(json) }, force_update: 1 }) })
+  console.log(`Brouillon enregistré : ${commande.slug}, page en ligne inchangée`)
 } else {
   throw new Error('Action inconnue : ' + commande.action)
 }
