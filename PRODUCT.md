@@ -80,7 +80,7 @@ Règle : **une page par recherche que les clients tapent vraiment**. De 15 pages
 | :-- | :-- | :-- |
 | **Accueil** | Hero, aperçu des 4 offres et prix, « Tout vous appartient », réalisations, témoignages, contact | `/` |
 | **Site vitrine** | L'offre en détail, déroulé d'un projet, FAQ, zone (Redon, Guémené-Penfao…) | `/creation-site-web-redon` (gardée : 185 impressions) |
-| **Audit SEO** | L'offre en détail, exemple de plan d'action | `/referencement-naturel-seo` (gardée) |
+| **Audit SEO** | L'offre en détail, exemple de plan d'action | `/offre-seo-local` (gardée : 390 impressions, « consultant seo redon ») |
 | **Infolettre** | L'offre pour les clients | À définir (lien avec l'article `newsletter-petite-entreprise`) |
 | **Premiers pas** | L'offre en détail | `/offre-premiers-pas` (gardée) |
 | **Réalisations** | CJAL, Natacha, Pauline, Sebastian Brousse, Lollivier TP… | `/realisations` (nouvelle) |
@@ -98,7 +98,7 @@ mentions légales, politique de confidentialité.
 | `/creation-site-web` | `/creation-site-web-redon` |
 | `/presence-en-ligne-guemene-penfao` (4 impressions) | `/creation-site-web-redon` |
 | `/offre-accompagnement-premium` | `/creation-site-web-redon` |
-| `/offre-seo-local` | `/referencement-naturel-seo` |
+| `/referencement-naturel-seo` (165 impressions, position 17) | `/offre-seo-local` |
 | `/strategie-communication-digitale` | `/creation-site-web-redon` |
 | `/redaction-web-seo` | à définir (page Infolettre ou Site vitrine) |
 | `/creation-site-web/blog/…` | `/blog/…` |
@@ -106,6 +106,27 @@ mentions légales, politique de confidentialité.
 
 **Article phare** : « Les avantages d'un site Internet pour une entreprise » (le plus
 performant dans la Search Console) : même adresse, relié clairement à l'offre Site vitrine.
+
+## Ce que dit la Search Console (3 derniers mois, export du 23/12/2026)
+
+39 clics, 2 900 impressions, position moyenne 12. Mobile mieux placé (8,7) qu'ordinateur (13,4).
+
+- **Les clics viennent surtout de ceux qui connaissent déjà Audrey** : « pas à page » (10 clics)
+  et « audrey blondel » (6). L'accueil (16 clics) et l'À propos (12 clics) font l'essentiel :
+  la page À propos doit rester riche et bien reliée aux offres.
+- **« consultant seo redon »** (289 impressions, position 17) et « consultante seo local » (164) :
+  portées par `/offre-seo-local` (390 impressions), mieux placée que `/referencement-naturel-seo`
+  (165). → `/offre-seo-local` devient la page Audit SEO, l'autre y redirige.
+- **Article « avantages d'un site internet »** : 978 impressions, position 9, mais **1 seul clic**
+  (0,1 %). Il est en bas de la première page de Google et son titre n'attire pas.
+  → **gain rapide** : réécrire son titre et sa méta-description, ajouter un lien vers l'offre Site vitrine.
+- **`/creation-site-web-redon`** : 185 impressions, position 14 → à renforcer (titre, textes, liens
+  depuis l'accueil et le blog) pour passer en première page.
+- **Recherches locales à viser** : « agence seo redon » (84, position 23), « site web freelance redon »,
+  « webmaster freelance redon ».
+- **Doublons confirmés** : `/redaction-web-seo` et `/redaction-web-seo/` apparaissent séparément.
+- Pages sans effet à rediriger : `/creation-site-web` (position 22), `/strategie-communication-digitale`
+  (18), `/presence-en-ligne-guemene-penfao` (4 impressions).
 
 ## Premier écran (Hero) : proposition
 
