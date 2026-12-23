@@ -22,6 +22,8 @@ jobs:
     env:
       STORYBLOK_TOKEN: ${{ secrets.STORYBLOK_TOKEN }}
       SITE_URL: https://pasapage.fr/
+      # Numéro de l'espace Storyblok (public : il figure dans l'adresse de chaque image)
+      STORYBLOK_SPACEID: "291105974338146"
     steps:
       - uses: actions/checkout@v4
 
