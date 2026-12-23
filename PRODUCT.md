@@ -236,3 +236,8 @@ les accroches, pas dans les boutons.
   le jeton n'est lu que par GitHub au moment de la construction ; plus de prévisualisation en direct :
   reconstruction par « Run workflow » ou chaque nuit, brouillons vus avec `npm run dev`) —, mise en ligne par GitHub Actions (comme CJAL), contrôles
   `check-externes`, `check-seo` et taille du site.
+
+## À faire à la fin de la refonte
+
+- **Supprimer le jeton personnel Storyblok** (Storyblok → My account → Personal access tokens) et le secret
+  GitHub `STORYBLOK_PERSONAL_TOKEN` : il donne accès en écriture à tout le compte Storyblok.
