@@ -57,7 +57,7 @@ et un aperçu des quatre avec leur prix sur l'accueil. Pas de TVA : prix nets, a
 
 | Offre | Prix | Pour qui | Compris |
 | :-- | :-- | :-- | :-- |
-| **Site vitrine** | à partir de 850 € | Vous n'avez pas de site, ou il ne vous ressemble plus | Site une page sur mesure, textes rédigés, SEO local, fiche Google, mise en ligne à votre nom, document de livraison |
+| **Site vitrine** | à partir de 850 € | Vous n'avez pas de site, ou il ne vous ressemble plus | Site une page sur mesure, textes rédigés, SEO local, mise en ligne à votre nom, document de livraison (fiche Google non comprise : voir Premiers pas) |
 | **Audit SEO** | 500 € | Vous avez un site, mais on ne vous trouve pas | Analyse du site et de la fiche Google, mots-clés, plan d'action classé par priorité |
 | **Infolettre** | 300 € la mise en place, puis 100 € par numéro (sans engagement, commandé à l'unité) | Garder le lien avec vos clients | Modèle aux couleurs du client, liste et formulaire d'inscription, rédaction et envoi (outil à définir, Brevo ?) |
 | **Premiers pas** | 350 € | Vous n'êtes pas prête pour un site | Fiche Google et page Facebook optimisées, un mois de publications prêtes à poster |
@@ -79,7 +79,7 @@ Règle : **une page par recherche que les clients tapent vraiment**. De 15 pages
 | Page | Contenu | Adresse |
 | :-- | :-- | :-- |
 | **Accueil** | Hero, aperçu des 4 offres et prix, « Tout vous appartient », réalisations, témoignages, contact | `/` |
-| **Site vitrine** | L'offre en détail, déroulé d'un projet, FAQ, zone (Redon, Guémené-Penfao…) | `/creation-site-web-redon` (gardée : 185 impressions) |
+| **Site vitrine** | Textes : `contenus/creation-site-web-redon.md` ; hero : photo `cheminmontagne` | `/creation-site-web-redon` (gardée : 185 impressions) |
 | **Audit SEO** | L'offre en détail, exemple de plan d'action | `/offre-seo-local` (gardée : 390 impressions, « consultant seo redon ») |
 | **Infolettre** | L'offre pour les clients | À définir (lien avec l'article `newsletter-petite-entreprise`) |
 | **Premiers pas** | L'offre en détail | `/offre-premiers-pas` (gardée) |
