@@ -1,0 +1,1071 @@
+{
+ "slug": "creation-site-web-redon",
+ "content": {
+  "_uid": "40b87e1e-1a9c-4f2b-ad6d-ac7eb661adb7",
+  "body": [
+   {
+    "_uid": "bac2c7cc-d8ee-4880-a1fa-03c18f233716",
+    "component": "hero",
+    "layout": "center",
+    "reversed": false,
+    "foregroundColorInvert": true,
+    "image": {
+     "id": null,
+     "alt": "Chemin de montagne",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291105974338146/1008x756/a7df587897/cheminmontagne.webp",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {},
+     "is_external_url": false
+    },
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 1
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Création de site web à Redon : votre site vitrine, textes et référencement compris"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Un site sobre et rapide, qui présente clairement votre savoir-faire et aide vos futurs clients à vous trouver. Tout vous appartient, sans abonnement."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "À partir de 850 €",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "7bf18990-cc68-4c03-bf4b-0de646b7a803",
+        "body": [
+         {
+          "_uid": "b122c66f-756f-4469-a5bc-c3df4f9620e1",
+          "component": "btn",
+          "texte": "Demander un devis",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "d7bbe70d-eed9-46b2-a1b1-104e0aac87ef",
+    "component": "blocText",
+    "tagline": "Pour qui ?",
+    "title": "Un site pour les artisans et indépendants qui ont mieux à faire",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Vous avez un vrai savoir-faire, mais ni le temps, ni l'envie, ni les compétences pour vous occuper de votre site. Vous voulez être trouvé par vos futurs clients sans vous perdre dans la technique ni le jargon."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ce site est fait pour vous si :",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "bullet_list",
+       "content": [
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous êtes artisan, indépendant ou petite entreprise autour de Redon ;"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous voulez un site clair, à votre image, et un seul interlocuteur pour le site, les textes et le référencement ;"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous voulez rester propriétaire de votre site, sans abonnement."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ce n'est sans doute pas la bonne route si :",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "bullet_list",
+       "content": [
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous cherchez une boutique en ligne avec beaucoup de produits ;"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous avez besoin d'espaces clients, de comptes personnels ou d'une base de données ;"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous voulez un site chargé d'animations et d'effets."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "511420a4-bb83-4360-966c-236c531f0d6d",
+    "component": "featureGalleryIcons",
+    "images": [],
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Ce que comprend votre site vitrine"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Un site d'une page, conçu sur mesure pour votre activité, avec tout ce qu'il faut pour être trouvé et compris."
+        }
+       ]
+      }
+     ]
+    },
+    "icons": [
+     {
+      "_uid": "690bf6d3-ce91-46ed-b572-9ec0104b3168",
+      "component": "icon",
+      "title": "Un site sur mesure, à votre image",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/24e02fa59c/globe.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "a309c091-a34c-44ff-864d-7ff6406b1860",
+      "component": "icon",
+      "title": "Les textes rédigés pour vous",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/b5c63341d9/message-circle.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "9e3a960f-d964-40c7-b2a8-bd716e08b9cf",
+      "component": "icon",
+      "title": "Le référencement local",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/46d1f17e88/search.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "98c69b77-d7f2-4036-b19f-2b5b4ef2e036",
+      "component": "icon",
+      "title": "Adapté au mobile",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/73fcfaa7d5/smartphone.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "ada620a7-4fb9-46d7-841a-a5307d913cf3",
+      "component": "icon",
+      "title": "Mis en ligne à votre nom",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/53089da7bb/map-pin-house.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "95a4860e-4fdc-440d-beb6-052c05b6703b",
+      "component": "icon",
+      "title": "Un document de livraison clair",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/0736a2d076/route.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     }
+    ]
+   },
+   {
+    "_uid": "38eead5f-433b-416f-b9c3-f4c29d70b9e7",
+    "component": "blocText",
+    "tagline": "Pas à page",
+    "title": "Votre site vous appartient, entièrement",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Le code, le nom de domaine, l'hébergement et les comptes sont "
+        },
+        {
+         "type": "text",
+         "text": "à votre nom",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ". Vous ne payez "
+        },
+        {
+         "type": "text",
+         "text": "pas d'abonnement",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " ni de frais de maintenance à Pas à page."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "À la livraison, vous recevez un "
+        },
+        {
+         "type": "text",
+         "text": "document qui récapitule tout",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " : vos accès, les outils utilisés, comment modifier votre site et à qui vous adresser."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Et si un jour vous voulez travailler avec un autre prestataire, vous partez avec tout : je ne garde rien."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Je code uniquement ce dont votre site a besoin : "
+        },
+        {
+         "type": "text",
+         "text": "sans cookie, sans traceur",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", léger et rapide. Pas de bandeau de cookies à afficher, pas de gaspillage numérique."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "cd2fdd41-b121-4494-b2a5-52f0dccea769",
+    "component": "stepsRows",
+    "tag": "h3",
+    "title": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Comment se déroule la création de votre site"
+        }
+       ]
+      }
+     ]
+    },
+    "steps": [
+     {
+      "_uid": "702cfc5a-c09b-4d4b-9fea-60d4b40a75ac",
+      "component": "step",
+      "title": "On se rencontre",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Autour d'un café ou en visio. Avant, vous remplissez un court formulaire pour préparer l'échange. Je prends le temps de comprendre votre activité, vos clients et vos objectifs."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "444964d6-3145-4d4a-bcb1-39c91aa00c60",
+      "component": "step",
+      "title": "On clarifie votre message",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Ce que vous proposez, à qui, et les mots que vos clients tapent sur Google pour vous trouver. C'est la base des textes et du référencement."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "e3924588-3746-490b-840a-0c60acc7c293",
+      "component": "step",
+      "title": "Je rédige et je conçois votre site",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Vous validez chaque étape : les textes, puis le site. Rien n'est mis en ligne sans votre accord."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "1a436d1f-77f5-4410-8d12-99e416ad08a3",
+      "component": "step",
+      "title": "Mise en ligne et livraison",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Le site est mis en ligne à votre nom. Vous recevez le document de livraison, et je vous montre comment le faire vivre."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "_uid": "aed3cb79-855b-4b0e-9614-952cc5f51768",
+    "component": "blocText",
+    "tagline": "Tarifs",
+    "title": "Combien coûte un site vitrine ?",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Site d'une page : à partir de 850 €",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", textes et référencement local compris."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "TVA non applicable, art. 293 B du CGI."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Site de plusieurs pages : sur devis.",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " Le prix dépend surtout des fonctionnalités, pas du nombre de pages. Après un premier échange, je vous envoie une proposition claire et détaillée."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Vous avez déjà un site ? Regardez plutôt l'"
+        },
+        {
+         "type": "text",
+         "text": "audit SEO",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/offre-seo-local/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ". Pas encore prêt pour un site ? L'offre "
+        },
+        {
+         "type": "text",
+         "text": "Premiers pas",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/offre-premiers-pas/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " vous rend visible sur Google sans site web."
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "59fddb3f-e703-4103-b6bf-7f77ab84d6b7",
+        "body": [
+         {
+          "_uid": "d9af23c7-1410-4080-b9cb-cf0f7ecd1103",
+          "component": "btn",
+          "texte": "Demander un devis",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "a36b437d-cbd8-4ce3-a45c-86042ba09a54",
+    "component": "testimonialSimple",
+    "url": "",
+    "image": null,
+    "nom": "Christophe",
+    "fonction": "CJAL Multiservices",
+    "quote": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "J’ai confié la création de mon site Internet à Pas à page et je suis ravi du résultat. Audrey a très bien compris mon activité et a su la traduire avec les bons mots dans un site qui me correspond."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "738ca784-b9e7-447c-8e2f-1e919410e861",
+    "component": "blocText",
+    "tagline": "",
+    "title": "",
+    "tag": "",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Découvrez "
+        },
+        {
+         "type": "text",
+         "text": "comment j'ai aidé Natacha à présenter son activité",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/blog/developper-sa-visibilite-en-ligne-cas-natacha/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " et "
+        },
+        {
+         "type": "text",
+         "text": "les avantages d'un site web pour votre entreprise",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/blog/avantage-creation-site-web-professionnel/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "deec8572-a1b8-4373-8a65-0f15cd181025",
+    "component": "blocText",
+    "tagline": "",
+    "title": "Développeuse web près de Redon",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Installée à Massérac, j'accompagne les artisans, indépendants et petites entreprises de Redon et des environs : Saint-Nicolas-de-Redon, Guémené-Penfao, Pays de Redon, Loire-Atlantique et Ille-et-Vilaine."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Les échanges se font en rendez-vous ou en visio, selon ce qui vous convient. Je travaille aussi à distance."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "52eaa1b3-bbc2-490b-bd29-3016ba1053d0",
+    "component": "faq",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Vos questions sur la création de site web à Redon"
+        }
+       ]
+      }
+     ]
+    },
+    "faq": [
+     {
+      "_uid": "b3d5bd34-b40b-4278-b940-c9ed931ed6d7",
+      "component": "faqItem",
+      "question": "Combien coûte un site vitrine ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Un site d'une page commence à 850 €, textes et référencement local compris. Pour un site de plusieurs pages, je fais un devis : le prix dépend surtout des fonctionnalités."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "d8970579-b72c-4c8e-a7bc-0921f6d36d7b",
+      "component": "faqItem",
+      "question": "Y a-t-il des frais chaque mois ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Pas à Pas à page : il n'y a ni abonnement ni frais de maintenance. Vous payez seulement votre nom de domaine et votre hébergement, directement à l'hébergeur (OVH par exemple), soit environ 10 à 20 € par an."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "7c99906d-0b8d-420d-8e19-adb7e1a3cd1c",
+      "component": "faqItem",
+      "question": "Le site m'appartient-il vraiment ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Oui. Le code, le nom de domaine, l'hébergement et les comptes sont à votre nom. Vous recevez un document de livraison qui récapitule tous vos accès."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "7f426817-aa7d-4ed1-a364-70a5707b8c44",
+      "component": "faqItem",
+      "question": "Et si je veux changer de prestataire ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Vous partez avec tout. Votre site, vos accès et votre document de livraison vous appartiennent : un autre prestataire peut reprendre le travail sans difficulté."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "c7fe2598-6d9d-4729-9651-e1bd5d1e0730",
+      "component": "faqItem",
+      "question": "Puis-je modifier mon site moi-même ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Oui, si vous le souhaitez : selon votre projet, je peux prévoir un outil simple pour modifier vos textes et vos photos, et je vous montre comment l'utiliser."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "0e26e4ef-1c0e-4620-b6d1-20b0594df104",
+      "component": "faqItem",
+      "question": "Et si le résultat ne me ressemble pas ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "C'est pour l'éviter que vous validez chaque étape : d'abord les textes, puis le site. Rien n'est mis en ligne sans votre accord."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "519863fd-5d89-4bd3-93be-2cf4dc050b6c",
+      "component": "faqItem",
+      "question": "Faut-il que j'écrive les textes ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Non. Je rédige les textes à partir de notre échange, en pensant à vos clients et au référencement. Vous les relisez et les validez."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "9ad94c45-8f39-4acb-819c-2955307fcdcc",
+      "component": "faqItem",
+      "question": "Travaillez-vous uniquement à Redon ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Non. J'interviens à Redon et dans les environs (Pays de Redon, Loire-Atlantique, Ille-et-Vilaine), et aussi à distance."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "_uid": "6a29474c-6c8a-45dd-9b81-16c25c133998",
+    "component": "blocText",
+    "tagline": "",
+    "title": "Parlons de votre futur site",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Vous avez un projet de création ou de refonte de site autour de Redon ? Échangeons sur votre activité et vos besoins : le premier rendez-vous est sans engagement."
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "3060112b-7678-4d86-950c-63bf421ff4af",
+        "body": [
+         {
+          "_uid": "08fb885a-38fd-46e4-9f4a-69f80cf8085d",
+          "component": "btn",
+          "texte": "Demander un devis",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "title": "Création de site web à Redon, dès 850 € | Pas à page",
+  "robots": "all",
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Service\",\n  \"@id\": \"https://pasapage.fr/creation-site-web-redon/#service\",\n  \"name\": \"Création de site web professionnel sur mesure à Redon\",\n  \"serviceType\": \"Création de site web\",\n  \"description\": \"Création de sites vitrines sur mesure à Redon pour les artisans, indépendants et petites entreprises : textes et référencement local compris, tout appartient au client, sans abonnement.\",\n  \"url\": \"https://pasapage.fr/creation-site-web-redon/\",\n  \"provider\": {\n    \"@id\": \"https://pasapage.fr/#business\"\n  },\n  \"areaServed\": {\n    \"@type\": \"City\",\n    \"name\": \"Redon\"\n  },\n  \"offers\": {\n    \"@type\": \"Offer\",\n    \"price\": \"850\",\n    \"priceCurrency\": \"EUR\",\n    \"description\": \"Site vitrine d'une page, à partir de 850 €\"\n  }\n}",
+  "ogImage": {
+   "id": 159022625319980,
+   "alt": "",
+   "name": "",
+   "focus": "",
+   "title": "",
+   "source": "",
+   "filename": "https://a.storyblok.com/f/291105974338146/150x150/4fa394fc34/logomark.svg",
+   "copyright": "",
+   "fieldtype": "asset",
+   "meta_data": {},
+   "is_external_url": false
+  },
+  "sitemap": true,
+  "canonical": {
+   "id": "654d76d5-61bd-4e37-9112-545ef61ffad0",
+   "url": "",
+   "linktype": "story",
+   "fieldtype": "multilink",
+   "cached_url": "creation-site-web"
+  },
+  "component": "page",
+  "description": "Site vitrine sur mesure pour artisans et indépendants près de Redon, dès 850 €. Textes et SEO local compris, tout vous appartient, sans abonnement."
+ }
+}

@@ -1,8 +1,4 @@
 {
-  "action": "lire",
-  "slugs": [
-    "creation-site-web-redon",
-    "home"
-  ],
-  "essai": 2
+  "action": "ecrire",
+  "fichier": "creation-site-web-redon.json"
 }
