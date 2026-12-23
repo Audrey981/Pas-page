@@ -1,0 +1,58 @@
+# Aperçu de la refonte : construit le site avec le vrai contenu Storyblok et le met
+# à disposition (onglet Actions → l'exécution → « Artifacts »).
+# Ne met RIEN en ligne : le site public reste géré par Vercel depuis la branche master.
+# Le jeton Storyblok est lu dans le secret STORYBLOK_TOKEN (jamais écrit dans le dépôt).
+name: Aperçu de la refonte
+
+on:
+  push:
+    branches: [refonte]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: apercu-refonte
+  cancel-in-progress: true
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    env:
+      STORYBLOK_TOKEN: ${{ secrets.STORYBLOK_TOKEN }}
+      SITE_URL: https://pasapage.fr/
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Installer les dépendances
+        run: npm ci --no-audit --no-fund
+
+      - name: Exporter le contenu Storyblok (publié et brouillons)
+        run: |
+          mkdir -p contenu
+          for v in published draft; do
+            curl -sf "https://api.storyblok.com/v2/cdn/stories?version=$v&per_page=100&token=$STORYBLOK_TOKEN" -o "contenu/stories-$v.json"
+          done
+          ls -la contenu
+
+      - name: Construire le site
+        run: npm run build
+
+      - name: Rassembler le site construit
+        run: |
+          if [ -d .vercel/output/static ]; then cp -r .vercel/output/static site; else cp -r dist site; fi
+          du -sh site
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apercu-refonte
+          path: |
+            site
+            contenu
+          retention-days: 14
