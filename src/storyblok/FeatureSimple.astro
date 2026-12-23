@@ -3,6 +3,10 @@ import { storyblokEditable } from '@storyblok/astro'
 import { Image } from 'astro:assets'
 import RichText from './utils/RichText.astro'
 const { blok } = Astro.props
+// Largeur d'origine de l'image, lue dans son adresse Storyblok (…/250x167/…) : on l'agrandit au plus
+// deux fois, pour qu'une petite photo ne fasse pas timbre-poste sans devenir floue
+const largeur = Number(blok.image?.filename?.match(/\/(\d+)x\d+\//)?.[1]) || 0
+const largeurMax = largeur ? `max-width: min(100%, ${largeur * 2}px)` : ''
 ---
 
 <section class="container featureSimple" {...storyblokEditable(blok)} data-aos="fade-up">
@@ -13,7 +17,8 @@ const { blok } = Astro.props
           <Image
             src={blok.image.filename}
             alt={blok.image.alt}
-            class="rounded-[var(--radius-box)] w-full h-auto"
+            class="rounded-[var(--radius-box)] w-full h-auto mx-auto"
+            style={largeurMax}
             priority={blok.image.loading === 'eager' ? true : false}
             layout="full-width"
             inferSize
