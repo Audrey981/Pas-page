@@ -128,6 +128,43 @@ performant dans la Search Console) : même adresse, relié clairement à l'offre
 - Pages sans effet à rediriger : `/creation-site-web` (position 22), `/strategie-communication-digitale`
   (18), `/presence-en-ligne-guemene-penfao` (4 impressions).
 
+## Ce que dit Ubersuggest (projet pasapage.fr, 23/12/2026)
+
+**Positions locales (Google France)** : déjà bonnes, à ne pas perdre avec les redirections.
+
+| Recherche | Position | Page |
+| :-- | :-- | :-- |
+| référencement naturel redon | 1 (14 en septembre) | `/referencement-naturel-seo` |
+| rédaction web redon | 1 | `/redaction-web-seo` |
+| création site web redon | 6 | `/creation-site-web-redon` |
+| creation site vitrine redon | 6 | `/creation-site-web-redon` |
+| consultant seo redon | 6 | `/offre-seo-local` |
+| création site internet redon | 7 | `/creation-site-web-redon` |
+| developpeur web redon | 49 | `/creation-site-web-redon` |
+
+Ubersuggest donne 0 recherche par mois pour ces requêtes locales : c'est faux (la Search Console
+montre 289 impressions pour « consultant seo redon »). Ses volumes servent à comparer, pas à compter.
+
+**Conséquences pour les redirections** :
+- La page Audit SEO (`/offre-seo-local`) reprend le contenu de `/referencement-naturel-seo` et
+  garde « référencement naturel » et « Redon » dans son titre et son H1, pour conserver la 1re place.
+- La page qui reçoit `/redaction-web-seo` garde un paragraphe « Rédaction web » avec « Redon ».
+- `developpeur web redon` (49) : ajouter « développeuse web » dans la page Site vitrine.
+
+**Volumes nationaux** (difficulté sur 100) :
+- « site vitrine » 1 600/mois (38) et « audit seo » 1 600/mois (46) : trop concurrentiels seuls,
+  à viser avec « Redon » dans les titres.
+- « newsletter entreprise » 110/mois (16) : accessible ; l'article `newsletter-petite-entreprise`
+  peut soutenir la page Infolettre.
+- « avantages site internet » 30/mois (13) : petit volume mais facile ; l'article garde sa valeur.
+
+**Autorité** : 22 liens entrants depuis 11 sites, autorité 7/100. Pistes : mention « Site réalisé par
+Pas à page » sur les sites clients, annuaires locaux (CCI, commune, office de tourisme), presse locale.
+
+**À nettoyer dans le projet Ubersuggest** : mots-clés anglais sans rapport (« freelance websites »,
+« it freelancing websites », « freelance web pages »…) ; ajouter « audit seo redon »,
+« agence seo redon », « site web freelance redon ».
+
 ## Premier écran (Hero) : proposition
 
 Règles du `GUIDE-DU-CODE.md` d'astro-template (section 8).
