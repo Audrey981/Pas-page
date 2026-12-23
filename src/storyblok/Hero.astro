@@ -21,19 +21,22 @@ let foregroundColor = blok.foregroundColorInvert ? 'text-base-100' : 'text-base-
     )
   }
   {
+    /* Image en fond : 80 % de la hauteur d'écran (et non 100 %), pour qu'on aperçoive le début de la
+       section suivante, ce qui invite à défiler. Le bouton reste visible en 1366×768 comme en 390×844. */
     blok.layout === 'center' && blok.image && (
-      <div id="hero-bg" class="hero min-h-screen grid">
+      <div id="hero-bg" class="hero min-h-[80svh] grid">
         {blok.image?.filename && (
           <Image
             src={blok.image.filename}
             alt={blok.image.alt}
-            class="max-h-screen object-cover h-full w-full"
+            class="max-h-[80svh] object-cover h-full w-full"
             priority={blok.image.loading === 'eager' ? true : false}
             layout="full-width"
             inferSize
           />
         )}
-        <div class="hero-overlay" />
+        {/* Voile sur la photo : violet foncé si le texte est clair (« foregroundColorInvert »), crème sinon */}
+        <div class={blok.foregroundColorInvert ? 'hero-overlay hero-overlay-fonce' : 'hero-overlay'} />
         <div class="hero-content container text-center">
           <div class={'rich-text ' + foregroundColor} data-aos="zoom-in">
             <RichText content={blok.content} />
@@ -84,6 +87,10 @@ let foregroundColor = blok.foregroundColorInvert ? 'text-base-100' : 'text-base-
   /* Boutons côte à côte, avec un espace entre eux et sous eux s'ils passent à la ligne */
   .hero-inline :global(.btn) {
     margin: 0.25rem 0.75rem 0.5rem 0;
+  }
+  /* Voile violet de la charte (couleur « primary »), assez dense pour un texte clair lisible */
+  .hero-overlay-fonce {
+    background-color: color-mix(in oklab, var(--color-primary) 62%, transparent);
   }
   #hero-bg > * {
     grid-column: 1 / 1;
