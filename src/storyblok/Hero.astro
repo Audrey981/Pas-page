@@ -43,25 +43,27 @@ let foregroundColor = blok.foregroundColorInvert ? 'text-base-100' : 'text-base-
     )
   }
   {
+    /* Mise en page « inline » : texte et photo côte à côte (règles du GUIDE-DU-CODE, section 8).
+       Pas de plein écran : le bouton principal reste visible sans défiler, en 1366×768 comme en 390×844.
+       Sur mobile, la photo passe au-dessus du texte, en bandeau peu haut. Pas d'animation sur ce bloc :
+       c'est le premier écran, il doit s'afficher tout de suite. */
     blok.layout === 'inline' && (
-      <div class="hero min-h-screen">
-        <div
-          class={`hero-content container flex-col ${blok.reversed ? 'lg:flex-row-reverse' : 'lg:flex-row'} justify-center items-center`}>
-          {blok.image?.filename && (
-            <div data-aos={blok.reversed ? 'fade-left' : 'fade-right'} data-aos-delay="300">
-              <Image
-                src={blok.image.filename}
-                alt={blok.image.alt}
-                class="max-w-full sm:max-w-sm md:max-w-md rounded-[var(--radius-box)] shadow-2xl"
-                priority={blok.image.loading === 'eager' ? true : false}
-                layout="constrained"
-                inferSize
-              />
-            </div>
-          )}
-          <div class={'rich-text ' + foregroundColor} data-aos={blok.reversed ? 'fade-right' : 'fade-left'}>
-            <RichText content={blok.content} />
+      <div class="hero-inline container grid items-center gap-6 py-8 lg:gap-12 lg:py-16 lg:grid-cols-2">
+        {blok.image?.filename && (
+          <div class={blok.reversed ? 'lg:order-first' : 'lg:order-last'}>
+            <Image
+              src={blok.image.filename}
+              alt={blok.image.alt || ''}
+              class="hero-photo w-full rounded-[var(--radius-box)] object-cover"
+              widths={[480, 800, 1200]}
+              sizes="(max-width: 1023px) 92vw, 600px"
+              priority
+              inferSize
+            />
           </div>
+        )}
+        <div class={'rich-text text-left ' + foregroundColor}>
+          <RichText content={blok.content} />
         </div>
       </div>
     )
@@ -69,6 +71,20 @@ let foregroundColor = blok.foregroundColorInvert ? 'text-base-100' : 'text-base-
 </section>
 
 <style>
+  /* Photo : bandeau peu haut sur mobile (le bouton reste visible), format libre sur ordinateur */
+  .hero-photo {
+    max-height: 13rem;
+    object-position: 50% 25%;
+  }
+  @media (min-width: 1024px) {
+    .hero-photo {
+      max-height: 34rem;
+    }
+  }
+  /* Boutons côte à côte, avec un espace entre eux et sous eux s'ils passent à la ligne */
+  .hero-inline :global(.btn) {
+    margin: 0.25rem 0.75rem 0.5rem 0;
+  }
   #hero-bg > * {
     grid-column: 1 / 1;
     grid-row: 1 / 1;
