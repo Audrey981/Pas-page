@@ -1,4 +1,4 @@
 {
-  "action": "lire",
-  "slugs": ["home"]
+  "action": "creer",
+  "fichier": "realisations.json"
 }

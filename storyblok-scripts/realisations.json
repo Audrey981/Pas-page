@@ -1,0 +1,636 @@
+{
+ "slug": "realisations",
+ "name": "Réalisations",
+ "content": {
+  "_uid": "e7bea5d5-7ded-4316-bed4-567189ecd3e3",
+  "body": [
+   {
+    "_uid": "7c7fe953-3611-4b45-98ea-d4fbf6c2bb7e",
+    "component": "hero",
+    "layout": "center",
+    "reversed": false,
+    "foregroundColorInvert": false,
+    "image": null,
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 1
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Réalisations : sites web et visibilité locale pour artisans et indépendants"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Des sites sobres et des fiches Google soignées, pour des professionnels qui ont un vrai savoir-faire. Voici quelques-uns des chemins tracés ensemble."
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "c470be8a-181d-4db6-87f9-366259d7f207",
+        "body": [
+         {
+          "_uid": "b171973f-e126-423b-8956-2a382918e504",
+          "component": "btn",
+          "texte": "Demander un devis",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "bd13363f-3e5e-49d7-acf6-3efafbb4d81e",
+    "component": "featureSimple",
+    "image": {
+     "id": null,
+     "alt": "Capture d'écran du site de CJAL Multiservices",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291105974338146/2036x1660/a238e5cd89/capture-d-ecran-cjal.webp",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {},
+     "is_external_url": false
+    },
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Site vitrine",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "CJAL Multiservices, artisan multiservices à Massérac"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Christophe réalise des petits travaux pour les particuliers, les entreprises et les collectivités, à 30 km autour de Massérac."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "J'ai rédigé ses textes et créé son site, léger et sans cookie, puis sa fiche Google et ses pages sur les réseaux sociaux."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "« Audrey a très bien compris mon activité et a su la traduire avec les bons mots dans un site qui me correspond. » — Christophe"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Voir le site de CJAL Multiservices",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "https://cjalmultiservices.fr",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "7cd7c535-a9d2-4368-9ecc-73b7a63f2886",
+    "component": "featureSimple",
+    "image": {
+     "id": null,
+     "alt": "Capture d'écran du site de Natacha Boxe Thérapie",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291105974338146/2542x1444/c08eb0f4fb/capture-ecran-natacha.webp",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {},
+     "is_external_url": false
+    },
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Site vitrine",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Natacha Boxe Thérapie, à Saumur"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Natacha accompagne les personnes par la boxe thérapie. Son site devait refléter une approche humaine et bienveillante."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "J'ai créé son site et sa fiche Google, en partant de son activité et de ses valeurs. Je travaille aussi à distance."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "« Mon site reflète mon image : il est simple, intuitif, authentique et accueillant. » — Natacha"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Voir le site de Natacha",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "https://www.natacha-boxetherapie.fr",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " · "
+        },
+        {
+         "type": "text",
+         "text": "Lire l'étude de cas",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/blog/developper-sa-visibilite-en-ligne-cas-natacha/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "7a82141e-a4ab-4783-9bf3-04b8b764e0a1",
+    "component": "featureSimple",
+    "image": {
+     "id": null,
+     "alt": "Capture d'écran du site de Pauline Rébufat Créations Céramiques",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291105974338146/960x439/131cbc4907/capture-d-ecran-2026-08-01-a-12-13-34.webp",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {},
+     "is_external_url": false
+    },
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Site vitrine",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Pauline Rébufat Créations Céramiques, Pays de Retz"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Pauline est céramiste. Il lui fallait un site pour présenter ses créations, à son image."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "J'ai créé son site, puis je l'ai accompagnée sur les réseaux sociaux."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "« J'ai beaucoup apprécié l'accompagnement d'Audrey, très attentive et rigoureuse. Je suis très contente du site et du suivi sur les réseaux sociaux. » — Pauline"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Voir le site de Pauline",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "https://paulinerebufat.fr",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "a7c0e874-b556-40a4-9cf3-900617bba70b",
+    "component": "featureSimple",
+    "image": {
+     "id": null,
+     "alt": "Capture d'écran de la fiche Google de MS Nuisible 35",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291105974338146/936x1294/3a19ac940b/capture-d-ecran-2026-08-01-a-12-12-40.webp",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {},
+     "is_external_url": false
+    },
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Diagnostic de fiche Google",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "MS Nuisible 35, en Ille-et-Vilaine"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Sébastien avait un problème sur sa fiche Google, sans savoir d'où il venait."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "J'ai trouvé ce qui bloquait et je lui ai remis un rapport détaillé, avec mes conseils. C'est le principe de l'"
+        },
+        {
+         "type": "text",
+         "text": "audit SEO",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/offre-seo-local/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": "."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "« Audrey a su trouver ce qui bloquait sur la fiche et m'a donné de nombreux conseils avec un rapport détaillé. » — Sébastien Morice"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "c0514316-5dc3-4eaa-ab65-5e0af90077d0",
+    "component": "featureSimple",
+    "image": {
+     "id": null,
+     "alt": "Capture d'écran de la fiche Google de François Joly",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291105974338146/928x1262/3625da73b8/capture-d-ecran-francois.webp",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {},
+     "is_external_url": false
+    },
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Fiche Google",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "François Joly, mandataire immobilier IAD"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "François voulait être plus visible auprès des personnes qui cherchent un mandataire près de chez elles."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "J'ai optimisé sa fiche Google et je l'ai conseillé pour la faire vivre. C'est le cœur de l'offre "
+        },
+        {
+         "type": "text",
+         "text": "Premiers pas",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/offre-premiers-pas/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": "."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "« Très réactive, à l'écoute et de très bon conseils, pour développer son activité et être encore plus visible. » — François Joly"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "a4e3d021-bf30-48fd-b7c5-f83ea6d840e1",
+    "component": "blocText",
+    "tagline": "",
+    "title": "Et si votre activité était la prochaine ?",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Site vitrine, audit SEO, fiche Google ou infolettre : racontez-moi votre projet. Le premier échange est sans engagement."
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "66367a5c-7845-4d9e-9085-77a799442f2f",
+        "body": [
+         {
+          "_uid": "bc669d52-ed8f-4616-905e-4280b8c1df85",
+          "component": "btn",
+          "texte": "Demander un devis",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "title": "Réalisations : sites web et fiches Google | Pas à page",
+  "robots": "all",
+  "schema": "",
+  "ogImage": {
+   "id": 159022625328173,
+   "alt": "",
+   "name": "",
+   "focus": "",
+   "title": "",
+   "source": "",
+   "filename": "https://a.storyblok.com/f/291105974338146/150x150/6aa9d2e0dd/logotype.svg",
+   "copyright": "",
+   "fieldtype": "asset",
+   "meta_data": {},
+   "is_external_url": false
+  },
+  "sitemap": true,
+  "canonical": {
+   "id": "",
+   "url": "",
+   "linktype": "story",
+   "fieldtype": "multilink",
+   "cached_url": ""
+  },
+  "component": "page",
+  "description": "Sites vitrines et fiches Google pour artisans et indépendants : CJAL Multiservices à Massérac, Natacha Boxe Thérapie à Saumur, Pauline Rébufat céramiste…"
+ }
+}
