@@ -1,4 +1,4 @@
 {
-  "action": "ecrire",
-  "fichier": "creation-site-web-redon.json"
+  "action": "lire",
+  "slugs": ["creation-site-web-redon"]
 }
