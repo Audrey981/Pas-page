@@ -39,11 +39,16 @@ body:has(#hero-bg) > header {
 }
 body:has(#hero-bg) #hero-bg {
   min-height: 0;
+  position: relative;
 }
-/* La photo couvre tout le bloc, quelle que soit la longueur du texte */
+/* La photo couvre tout le bloc sans en imposer la hauteur (c'est le texte qui la donne) */
 body:has(#hero-bg) #hero-bg > img {
-  max-height: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
   height: 100%;
+  max-height: none;
+  object-fit: cover;
 }
 /* Hauteur du menu (logo de 90 px + marges, environ 6,75 rem) + 3 rem d'air au-dessus du titre */
 body:has(#hero-bg) #hero-bg .hero-content {
