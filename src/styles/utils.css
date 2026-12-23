@@ -30,7 +30,7 @@
 
 /* Premier écran avec photo en fond (#hero-bg, toujours le premier bloc) : la photo passe sous le menu,
    qui devient transparent par-dessus. Le menu mobile garde son fond crème.
-   Hauteur : tout l'écran (ou plus si le texte est long), texte centré sous le menu. */
+   Hauteur : 90 % de l'écran (ou plus si le texte est long), texte centré sous le menu. */
 body:has(#hero-bg) > header {
   position: absolute;
   inset: 0 0 auto 0;
@@ -38,8 +38,8 @@ body:has(#hero-bg) > header {
   border-color: transparent;
 }
 body:has(#hero-bg) #hero-bg {
-  /* Toute la hauteur de l'écran */
-  min-height: 100svh;
+  /* 90 % de l'écran : la photo domine, on aperçoit encore le début de la section suivante */
+  min-height: 90svh;
   position: relative;
 }
 /* Le voile et le texte passent au-dessus de la photo (sinon la photo, positionnée, cache le voile) */
