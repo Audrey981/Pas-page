@@ -77,6 +77,31 @@ if (commande.action === 'lire') {
   if (existe.stories?.length) throw new Error(`La page ${slug} existe déjà : utiliser « ecrire »`)
   const res = await api('/stories', { method: 'POST', body: JSON.stringify({ story: { name, slug, content, parent_id: 0 } }) })
   console.log(`Page créée en brouillon : ${slug} (id ${res.story.id}), non publiée`)
+} else if (commande.action === 'colorer') {
+  // Ajoute la couleur de texte de la charte (#250933) aux textes qui n'ont pas de couleur, sans rien changer d'autre.
+  // commande : { slugs: [...], couleur: "#250933" }
+  const colorer = (n) => {
+    if (Array.isArray(n)) { n.forEach(colorer); return 0 }
+    if (!n || typeof n !== 'object') return 0
+    if (n.type === 'text') {
+      n.marks = n.marks || []
+      if (!n.marks.some((m) => m.type === 'textStyle' && m.attrs?.color)) {
+        n.marks = n.marks.filter((m) => m.type !== 'textStyle')
+        n.marks.unshift({ type: 'textStyle', attrs: { color: commande.couleur } })
+        compte++
+      }
+    }
+    Object.values(n).forEach(colorer)
+  }
+  let compte = 0
+  for (const slug of commande.slugs) {
+    const story = await storyParSlug(slug)
+    fs.writeFileSync(`sortie-storyblok/${slug}-avant.json`, JSON.stringify(story, null, 1))
+    compte = 0
+    colorer(story.content.body)
+    await api(`/stories/${story.id}`, { method: 'PUT', body: JSON.stringify({ story: { content: story.content }, force_update: 1 }) })
+    console.log(`${slug} : ${compte} textes passés en ${commande.couleur}, brouillon enregistré`)
+  }
 } else {
   throw new Error('Action inconnue : ' + commande.action)
 }
