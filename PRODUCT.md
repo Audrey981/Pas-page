@@ -58,7 +58,7 @@ et un aperçu des quatre avec leur prix sur l'accueil. Pas de TVA : prix nets, a
 | Offre | Prix | Pour qui | Compris |
 | :-- | :-- | :-- | :-- |
 | **Site vitrine** | à partir de 850 € | Vous n'avez pas de site, ou il ne vous ressemble plus | Site une page sur mesure, textes rédigés, SEO local, mise en ligne à votre nom, document de livraison (fiche Google non comprise : voir Premiers pas) |
-| **Audit SEO** | 500 € | Vous avez un site, mais on ne vous trouve pas | Analyse du site et de la fiche Google, mots-clés, plan d'action classé par priorité |
+| **Audit SEO** | 500 € | Vous avez un site, mais on ne vous trouve pas | Analyse du site et de la fiche Google, mots-clés, plan d'action classé par priorité ; rapport écrit + restitution en visio (1 h environ). Tous les sites ; mise en œuvre sur devis, sites codés seulement (pas WordPress, Wix…) |
 | **Infolettre** | 300 € la mise en place, puis 100 € par numéro (sans engagement, commandé à l'unité) | Garder le lien avec vos clients | Modèle aux couleurs du client, liste et formulaire d'inscription, rédaction et envoi (outil à définir, Brevo ?) |
 | **Premiers pas** | 350 € | Vous n'êtes pas prête pour un site | Fiche Google et page Facebook optimisées, un mois de publications prêtes à poster |
 
@@ -100,7 +100,7 @@ mentions légales, politique de confidentialité.
 | `/offre-accompagnement-premium` | `/creation-site-web-redon` |
 | `/referencement-naturel-seo` (165 impressions, position 17) | `/offre-seo-local` |
 | `/strategie-communication-digitale` | `/creation-site-web-redon` |
-| `/redaction-web-seo` | à définir (page Infolettre ou Site vitrine) |
+| `/redaction-web-seo` | `/offre-seo-local` (paragraphe « Rédaction web à Redon ») |
 | `/creation-site-web/blog/…` | `/blog/…` |
 | toute adresse avec « / » final | la même sans « / » |
 

@@ -1,0 +1,1005 @@
+{
+ "slug": "offre-seo-local",
+ "content": {
+  "_uid": "cf0f7bd4-e3ae-4897-b9a4-c425f512bf44",
+  "body": [
+   {
+    "_uid": "0e733229-abc3-4bf9-a6b9-8a1b4819d260",
+    "component": "hero",
+    "layout": "center",
+    "reversed": false,
+    "foregroundColorInvert": false,
+    "image": {
+     "id": null,
+     "alt": "Sentier balisé en forêt",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291105974338146/500x375/749187bc74/foret-1.webp",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {},
+     "is_external_url": false
+    },
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 1
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Audit SEO à Redon : comprenez pourquoi on ne vous trouve pas sur Google"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "J'analyse le référencement naturel de votre site et votre fiche Google, puis je vous remets un plan d'action clair, classé par priorité. Vous savez enfin quoi faire, et dans quel ordre."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "500 €",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", rapport écrit et rendez-vous de restitution compris"
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "550cfc50-4aeb-4a03-87d4-78265ee67649",
+        "body": [
+         {
+          "_uid": "c43b57a3-53bd-4774-ad8b-3d043c721ddc",
+          "component": "btn",
+          "texte": "Demander un audit",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "a1c9da72-f754-47ce-a102-1ebe1c0b0253",
+    "component": "blocText",
+    "tagline": "Pour qui ?",
+    "title": "Votre site existe, mais il reste difficile à trouver",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Vous avez un site, mais il ne ressort pas quand vos futurs clients cherchent vos services autour de chez vous. Vos pages sont peu visitées, votre fiche Google est incomplète, et vous ne savez pas par quoi commencer."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Pas besoin de tout refaire, ni de tout faire d'un coup. L'audit sert à identifier "
+        },
+        {
+         "type": "text",
+         "text": "ce qui bloque",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " et "
+        },
+        {
+         "type": "text",
+         "text": "ce qui aura le plus d'effet",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", pour avancer pas à pas."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "On est faits pour travailler ensemble si :",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "bullet_list",
+       "content": [
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous êtes artisan, indépendant ou petite entreprise, avec un site déjà en ligne ;"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous voulez comprendre ce qui freine votre visibilité, expliqué simplement ;"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous voulez un plan concret, que vous pourrez appliquer vous-même ou confier."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Je ne suis sans doute pas la bonne personne si :",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "bullet_list",
+       "content": [
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous cherchez un suivi SEO mensuel ou des rapports automatiques chaque mois ;"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous avez une grosse boutique en ligne avec des centaines de produits ;"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous attendez une promesse de première place sur Google : personne ne peut honnêtement la faire."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "79673987-b836-45ea-b4a4-f81fae708b80",
+    "component": "featureGalleryIcons",
+    "images": [],
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Ce que j'analyse"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tout ce qui compte pour qu'un site local soit trouvé et choisi, rien de superflu."
+        }
+       ]
+      }
+     ]
+    },
+    "icons": [
+     {
+      "_uid": "10b5ee3d-ef1d-4321-8168-a457dbaab464",
+      "component": "icon",
+      "title": "Votre site : contenus, titres et structure des pages",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/24e02fa59c/globe.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "068b287c-efaa-4a23-b198-f34f429017e2",
+      "component": "icon",
+      "title": "Les mots que vos clients tapent sur Google près de chez vous",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/46d1f17e88/search.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "d0498ba2-0049-4c3b-a998-22b757723928",
+      "component": "icon",
+      "title": "Votre fiche Google Business Profile",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/53089da7bb/map-pin-house.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "e60dc303-16d0-45f9-abeb-1c0c677dab1c",
+      "component": "icon",
+      "title": "La vitesse et l'affichage sur mobile",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/73fcfaa7d5/smartphone.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "ac6c9082-160f-4226-85b3-d173c47e1db4",
+      "component": "icon",
+      "title": "Vos concurrents locaux sur Google",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/9df2d88d69/scale.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "ee6117e8-aadc-466e-a9ba-93a088a8f000",
+      "component": "icon",
+      "title": "Les bases techniques : indexation, erreurs, liens",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/c09df96150/zoom-in.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     }
+    ]
+   },
+   {
+    "_uid": "acbd471a-c1be-4838-a25c-f667f5acf1f7",
+    "component": "blocText",
+    "tagline": "L'audit SEO",
+    "title": "Ce que vous recevez",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Un rapport écrit",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", clair et sans jargon : ce qui fonctionne, ce qui freine votre visibilité, et les mots-clés à viser pour votre activité et votre secteur."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Un plan d'action classé par priorité",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " : ce qu'il faut corriger en premier, ce qui peut attendre, et pour chaque action, ce qu'elle va changer."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Un rendez-vous de restitution en visio",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", d'environ une heure : je vous explique le rapport, et vous posez toutes vos questions."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "f22c064e-bbf1-41da-b2e9-d5ece00f532c",
+    "component": "stepsRows",
+    "tag": "h3",
+    "title": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Comment se déroule l'audit"
+        }
+       ]
+      }
+     ]
+    },
+    "steps": [
+     {
+      "_uid": "c94cf016-26c6-46da-b91d-0fab847452f9",
+      "component": "step",
+      "title": "On fait connaissance",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Un premier échange, sans engagement : votre activité, vos clients, votre secteur et ce que vous attendez de votre site."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "44e31d34-bd69-4f96-9ae1-7065ac1a87e1",
+      "component": "step",
+      "title": "J'analyse votre visibilité",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Votre site, votre fiche Google, les recherches de vos futurs clients et vos concurrents locaux."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "3dcbabd9-1168-4b6a-b64d-b8c41ecbc5e8",
+      "component": "step",
+      "title": "Je rédige le rapport",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Un document clair, avec le plan d'action classé par priorité. Il vous appartient : vous en faites ce que vous voulez."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "e01c655b-6ecd-47c5-a6f7-f7b7ff0333fe",
+      "component": "step",
+      "title": "On en parle ensemble",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Lors du rendez-vous de restitution en visio, je vous explique chaque point et on choisit ensemble par où commencer."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "_uid": "8b4a0fb7-c6ba-4164-90b4-65e1310edae4",
+    "component": "blocText",
+    "tagline": "Oui, mais…",
+    "title": "« J'ai peur d'investir dans le SEO et que rien ne change. »",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "C'est une crainte légitime : personne ne peut promettre une position précise dans les résultats de Google. Mais on peut mettre toutes les chances de votre côté, en répondant à ce que Google attend d'un bon résultat local : un site clair, des informations complètes et cohérentes, une fiche Google à jour."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "L'audit vous dit exactement où agir, pour ne pas dépenser votre temps ou votre argent au mauvais endroit."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "6c7e85d4-6ded-4eb5-a0a3-1a8135052f21",
+    "component": "blocText",
+    "tagline": "La suite",
+    "title": "Et après l'audit ?",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Vous appliquez le plan vous-même",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", ou avec votre prestataire actuel : il est écrit pour ça."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ou je le mets en œuvre pour vous, sur devis",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", si votre site est codé sur mesure. Je n'interviens pas sur WordPress, Wix ou Squarespace, mais l'audit, lui, convient à tous les sites."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Votre site a besoin d'être entièrement repensé ? Découvrez la "
+        },
+        {
+         "type": "text",
+         "text": "création de site web à Redon",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/creation-site-web-redon/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "204448c0-0b3f-401e-959d-5630017fb38d",
+    "component": "blocText",
+    "tagline": "",
+    "title": "Rédaction web à Redon",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Souvent, l'audit montre que des pages sont trop vagues ou ne répondent pas à ce que cherchent vos clients. Dans le cadre de la mise en œuvre, je peux "
+        },
+        {
+         "type": "text",
+         "text": "réécrire vos pages",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " ou en créer de nouvelles : des textes clairs, à votre image, pensés pour vos clients et pour le référencement."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "095528b8-735e-4d84-aa42-32b174ed0c63",
+    "component": "blocText",
+    "tagline": "Étude de cas",
+    "title": "Un exemple concret de visibilité locale",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Le référencement local ne consiste pas seulement à ajouter des mots-clés : il commence souvent par une fiche Google bien renseignée, des informations cohérentes et des contenus clairs."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Découvrez "
+        },
+        {
+         "type": "text",
+         "text": "comment j'ai accompagné Natacha, praticienne en boxe thérapie",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/blog/developper-sa-visibilite-en-ligne-cas-natacha/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", pour clarifier sa présence en ligne et développer sa visibilité locale."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "88847833-44e5-45d4-a621-f9c6919cab3c",
+    "component": "faq",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Vos questions sur l'audit SEO"
+        }
+       ]
+      }
+     ]
+    },
+    "faq": [
+     {
+      "_uid": "c17a3b00-cfa7-43b9-be21-f6e7baf5fedf",
+      "component": "faqItem",
+      "question": "Combien coûte l'audit SEO ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "500 €, rapport écrit et rendez-vous de restitution en visio compris. TVA non applicable, art. 293 B du CGI."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "e3f4709b-deea-49f1-8af3-12e1d4119219",
+      "component": "faqItem",
+      "question": "Mon site n'a pas été fait par vous, est-ce possible ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Oui. L'audit convient à tous les sites : WordPress, Wix, Squarespace ou site codé. Seule la mise en œuvre, sur devis, est réservée aux sites codés sur mesure."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "30ac1255-5f7a-44a4-a225-c80505bfc85d",
+      "component": "faqItem",
+      "question": "Puis-je appliquer le plan d'action moi-même ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Oui, il est écrit pour ça : chaque action est expliquée simplement et classée par priorité. Vous pouvez aussi le confier à votre prestataire."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "1556f779-f60a-4097-b35d-80f435ff935e",
+      "component": "faqItem",
+      "question": "Est-ce que je vais être premier sur Google ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Personne ne peut honnêtement le promettre, car cela dépend aussi de vos concurrents. L'audit vous montre ce qui vous freine et ce qui aura le plus d'effet."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "4884244f-3b42-4ca5-b517-ee3aababbff2",
+      "component": "faqItem",
+      "question": "La fiche Google fait-elle partie de l'audit ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Oui. Elle joue un rôle important dans la visibilité locale, notamment sur Google Maps : je l'analyse avec votre site."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "cf65481b-d320-4dfa-aa40-a34cd491312f",
+      "component": "faqItem",
+      "question": "Mon site doit-il être refait ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Pas forcément. Souvent, des améliorations ciblées suffisent. Si une refonte est plus pertinente, l'audit vous le dira clairement."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "6764043e-2d29-46a9-a75e-dafe2d49a5fd",
+      "component": "faqItem",
+      "question": "Au bout de combien de temps voit-on les résultats ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Le référencement naturel est un travail de fond : une fois les actions appliquées, les effets apparaissent progressivement, en général en quelques semaines à quelques mois."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "_uid": "24f4ca4d-e927-4f0f-9e86-15d1a7ad9b08",
+    "component": "blocText",
+    "tagline": "",
+    "title": "Faisons le point sur votre visibilité",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Racontez-moi votre activité et ce qui vous préoccupe. Le premier échange est sans engagement."
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "c35b4e96-0db3-4882-a0d7-dda031a4c827",
+        "body": [
+         {
+          "_uid": "54fadfff-08bc-4afc-ab0d-26edfd7a55ac",
+          "component": "btn",
+          "texte": "Demander un audit",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "title": "Audit SEO à Redon : référencement naturel, 500 € | Pas à page",
+  "robots": "all",
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Service\",\n  \"@id\": \"https://pasapage.fr/offre-seo-local/#service\",\n  \"name\": \"Audit SEO à Redon\",\n  \"serviceType\": \"Audit SEO et référencement naturel\",\n  \"description\": \"Audit SEO pour les artisans, indépendants et petites entreprises du Pays de Redon : analyse du site, des mots-clés et de la fiche Google, plan d'action classé par priorité et restitution en visio.\",\n  \"url\": \"https://pasapage.fr/offre-seo-local/\",\n  \"provider\": {\n    \"@id\": \"https://pasapage.fr/#business\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Pays de Redon\"\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Loire-Atlantique\"\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Ille-et-Vilaine\"\n    }\n  ],\n  \"offers\": {\n    \"@type\": \"Offer\",\n    \"url\": \"https://pasapage.fr/offre-seo-local/\",\n    \"priceCurrency\": \"EUR\",\n    \"price\": \"500\",\n    \"description\": \"Audit SEO : rapport écrit et rendez-vous de restitution, 500 €.\"\n  }\n}",
+  "ogImage": {
+   "id": 159022625319980,
+   "alt": "",
+   "name": "",
+   "focus": "",
+   "title": "",
+   "source": "",
+   "filename": "https://a.storyblok.com/f/291105974338146/150x150/4fa394fc34/logomark.svg",
+   "copyright": "",
+   "fieldtype": "asset",
+   "meta_data": {},
+   "is_external_url": false
+  },
+  "sitemap": true,
+  "canonical": {
+   "id": "",
+   "url": "",
+   "linktype": "story",
+   "fieldtype": "multilink",
+   "cached_url": ""
+  },
+  "component": "page",
+  "description": "Votre site ne ressort pas sur Google ? Audit SEO à Redon : site, mots-clés et fiche Google analysés, plan d'action par priorité et restitution en visio. 500 €."
+ }
+}

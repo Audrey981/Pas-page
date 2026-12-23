@@ -1,4 +1,4 @@
 {
-  "action": "lire",
-  "slugs": ["offre-seo-local", "referencement-naturel-seo"]
+  "action": "ecrire",
+  "fichier": "offre-seo-local.json"
 }
