@@ -1,4 +1,4 @@
 {
-  "action": "creer",
-  "fichier": "newsletter-entreprise.json"
+  "action": "lire",
+  "slugs": ["home"]
 }
