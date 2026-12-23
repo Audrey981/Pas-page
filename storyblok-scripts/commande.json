@@ -1,7 +1,4 @@
 {
-  "action": "modifier",
-  "modifications": [
-    { "slug": "realisations", "bloc": 0, "champ": "image",
-      "valeur": { "id": null, "alt": null, "name": "", "focus": null, "title": null, "source": null, "filename": "", "copyright": null, "fieldtype": "asset", "meta_data": {}, "is_external_url": false } }
-  ]
+  "action": "ecrire",
+  "fichier": "home.json"
 }

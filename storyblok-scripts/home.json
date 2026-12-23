@@ -1,0 +1,1516 @@
+{
+ "slug": "home",
+ "content": {
+  "_uid": "d57d054f-75f4-4e9a-ac72-4bd9f8c273a9",
+  "body": [
+   {
+    "_uid": "ec97af49-a864-4457-b7d4-8acbd94b16e4",
+    "image": {
+     "id": 198379312018070,
+     "alt": "chemin de halage dans la brume",
+     "name": "",
+     "focus": "",
+     "title": "halage",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291105974338146/800x600/6c5e4b7065/halage-2.webp",
+     "copyright": "Audrey Blondel",
+     "fieldtype": "asset",
+     "meta_data": {
+      "alt": "chemin de halage dans la brume",
+      "title": "halage",
+      "source": "",
+      "copyright": "Audrey Blondel"
+     },
+     "is_external_url": false
+    },
+    "layout": "center",
+    "content": {
+     "type": "doc",
+     "attrs": {
+      "backgroundColor": null
+     },
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 1,
+        "textAlign": null
+       },
+       "content": [
+        {
+         "text": "Création de site web et SEO local près de Redon",
+         "type": "text"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "attrs": {
+        "textAlign": null
+       }
+      },
+      {
+       "type": "paragraph",
+       "attrs": {
+        "textAlign": null
+       },
+       "content": [
+        {
+         "text": "Vous avez un vrai savoir-faire. Mais en ligne, on ne vous trouve pas, ou pire : on ne vous reconnaît pas.  Ensemble, traçons ce chemin, pas à pas et sans superflu.",
+         "type": "text",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "8aa88167-1b0d-4efa-b8d7-f1afca52b84b",
+        "body": [
+         {
+          "_uid": "i-e80c0d5e-9aff-45da-9ef9-a59ed444be14",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "style": "normal",
+          "texte": "Demander un devis",
+          "taille": "md",
+          "couleur": "accent",
+          "component": "btn"
+         },
+         {
+          "_uid": "i-804e65f8-66a5-4c6c-be1c-a59ef668135d",
+          "lien": {
+           "id": "aa0f3ee6-77ff-4062-9e8d-683fbbf5b6d7",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "creation-site-web-redon"
+          },
+          "style": "normal",
+          "texte": "Voir les offres",
+          "BOUTON": "",
+          "taille": "md",
+          "couleur": "accent",
+          "component": "btn"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "reversed": false,
+    "component": "hero",
+    "foregroundColorInvert": false
+   },
+   {
+    "tag": "h2",
+    "_uid": "e9a54e10-f686-4d84-b016-d80d054f62ea",
+    "title": "Développeuse web, rédactrice et consultante SEO, installée près de Redon",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Je crois qu'Internet peut respecter vos valeurs, refléter ce que vous faites vraiment et vous aider à être trouvé par les bonnes personnes.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Je suis Audrey et j'ai choisi ce métier car j'aime coder, écrire, et mettre en valeur le travail bien fait. J'accompagne les artisans, indépendants et petites entreprises qui peinent à faire exister leur savoir-faire en ligne : création de site, référencement local, fiche Google et infolettre.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Sans se perdre dans la technique, et sans renoncer à leur identité.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "tagline": "",
+    "component": "blocText"
+   },
+   {
+    "_uid": "796bf2a5-9146-4ca3-a1ae-248d31d4f747",
+    "quote": "",
+    "stats": [
+     {
+      "_uid": "58713e1b-a002-4a15-9096-51de9993765f",
+      "component": "stat",
+      "value": "Tout vous appartient",
+      "icon": {
+       "id": null,
+       "alt": "icône maison",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/53089da7bb/map-pin-house.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      },
+      "description": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Le site, le nom de domaine, l'hébergement et les comptes sont à votre nom. Si vous changez de prestataire, vous partez avec tout.",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "abc903e5-c128-4008-a202-95dcdbbe435b",
+      "component": "stat",
+      "value": "Sans abonnement",
+      "icon": {
+       "id": null,
+       "alt": "icône balance",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/9df2d88d69/scale.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      },
+      "description": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Pas de frais de maintenance ni d'abonnement à Pas à page : vous payez seulement votre nom de domaine et votre hébergement.",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "0eecdd40-3fc5-47c6-a04d-4d8920ea6330",
+      "component": "stat",
+      "value": "Un document de livraison",
+      "icon": {
+       "id": null,
+       "alt": "icône chemin",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/0736a2d076/route.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      },
+      "description": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "À la fin, vous recevez un document clair qui récapitule tout : vos accès, vos outils, et comment faire vivre votre site.",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "59edd858-c80b-4bb6-8d15-174dd17b80b7",
+      "component": "stat",
+      "value": "Sobre et sans cookie",
+      "icon": {
+       "id": 171156677518124,
+       "alt": "icône sobriété numérique",
+       "name": "",
+       "focus": "",
+       "title": "sobriété",
+       "source": "https://lucide.dev/icons/",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/8cb2d45124/sprout-1.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {
+        "alt": "icône sobriété numérique",
+        "title": "sobriété",
+        "source": "https://lucide.dev/icons/",
+        "copyright": ""
+       },
+       "is_external_url": false
+      },
+      "description": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Un site léger et rapide, sans cookie ni traceur : pas de bandeau à afficher, pas de gaspillage numérique.",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "title": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Un site qui vous ressemble, et qui vous appartient",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Pas un modèle tout fait, pas de modules inutiles : chaque site est codé sur mesure, avec seulement ce dont vous avez besoin.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "author": "",
+    "fonction": "",
+    "component": "testimonialStats"
+   },
+   {
+    "tag": "h2",
+    "_uid": "9c972bb0-84b2-4ca5-9781-a4effb27719a",
+    "title": "Quatre offres, des prix clairs",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 3
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Site vitrine",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "À partir de 850 €",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          },
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Un site d'une page sur mesure, textes et référencement local compris, mis en ligne à votre nom.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Découvrir la création de site web",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          },
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/creation-site-web-redon/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 3
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Audit SEO",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "500 €",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          },
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Votre site existe, mais on ne vous trouve pas ? J'analyse votre site et votre fiche Google, et je vous remets un plan d'action classé par priorité.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Découvrir l'audit SEO",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          },
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/offre-seo-local/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 3
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Premiers pas",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "350 €",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          },
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Pas encore prêt pour un site ? En 30 jours : fiche Google, page Facebook ou Instagram et un mois de publications prêtes à poster.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Découvrir Premiers pas",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          },
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/offre-premiers-pas/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 3
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Infolettre",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "300 € la mise en place, puis 100 € par numéro",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          },
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Une infolettre à votre image, rédigée et envoyée pour vous, pour garder le lien avec vos clients.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Découvrir l'infolettre",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          },
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/newsletter-entreprise/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Un site de plusieurs pages ? C'est sur devis : le prix dépend surtout des fonctionnalités, pas du nombre de pages. TVA non applicable, art. 293 B du CGI.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "tagline": "Pas à page propose…",
+    "component": "blocText"
+   },
+   {
+    "tag": "h2",
+    "_uid": "2a2ca026-bd8c-4268-8e26-f64eaeb5a858",
+    "title": "Votre site existe déjà, mais il ne vous correspond plus ?",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Vous n'avez pas forcément besoin de repartir de zéro. L'audit SEO vous dit ce qui freine votre visibilité et ce qu'il faut améliorer en premier : clarifier votre offre, réécrire les pages importantes, ajouter les contenus manquants.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "65f4ad21-8066-484e-a0dd-d1e95c734e70",
+        "body": [
+         {
+          "_uid": "1820e3e2-61cd-46d1-92a5-8b563e5405bf",
+          "component": "btn",
+          "texte": "Découvrir l'audit SEO",
+          "lien": {
+           "id": "",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "offre-seo-local"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "tagline": "",
+    "component": "blocText"
+   },
+   {
+    "tag": "h2",
+    "_uid": "e68c8e8d-3576-4d5b-8d58-5a290df0bbc7",
+    "title": "Témoignages",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Sites vitrines, fiches Google, audits : découvrez les projets menés avec eux.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "6e5d657e-8aed-49b0-9a79-b272d3a09339",
+        "body": [
+         {
+          "_uid": "9f2f0bb4-b325-4306-ad97-fe97eb0f9d26",
+          "component": "btn",
+          "texte": "Voir les réalisations",
+          "lien": {
+           "id": "",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "realisations"
+          },
+          "couleur": "primary",
+          "style": "outline",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "tagline": "Ils m'ont fait confiance...",
+    "component": "blocText"
+   },
+   {
+    "_uid": "4c9be567-d4f2-4554-b2f0-454082bf801e",
+    "component": "testimonialsMultiple",
+    "testimonials": [
+     {
+      "nom": "Christophe",
+      "url": "",
+      "_uid": "e08030cc-223f-40cc-9e2f-5faab530814f",
+      "image": {
+       "id": 190157988728159,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/2036x1660/a238e5cd89/capture-d-ecran-cjal.webp",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      },
+      "quote": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "J’ai confié la création de mon site Internet à Pas à page et je suis ravi du résultat. Audrey a très bien compris mon activité et a su la traduire avec les bons mots dans un site qui me correspond. Elle a aussi créé mes pages sur les réseaux sociaux ainsi que ma fiche Google, ce qui m’a permis d’avoir une présence en ligne claire, cohérente et pro.",
+           "type": "text"
+          }
+         ]
+        },
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "Entreprise CJAL Multiservices",
+           "type": "text",
+           "marks": [
+            {
+             "type": "link",
+             "attrs": {
+              "href": "https://cjalmultiservices.fr",
+              "uuid": null,
+              "anchor": null,
+              "target": "_blank",
+              "linktype": "url"
+             }
+            },
+            {
+             "type": "anchor",
+             "attrs": {
+              "id": "entreprise-cjal-multiservices"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "fonction": "",
+      "component": "testimonial"
+     },
+     {
+      "nom": "Natacha",
+      "url": "",
+      "_uid": "dfa9d134-a399-4aaf-be9f-8b170c4834b7",
+      "image": {
+       "id": 198379312001685,
+       "alt": "capture d'écran site Natacha Boxe thérapie",
+       "name": "",
+       "focus": "",
+       "title": "Capture d'écran site web Natacha",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/2542x1444/c08eb0f4fb/capture-ecran-natacha.webp",
+       "copyright": "Audrey Blondel",
+       "fieldtype": "asset",
+       "meta_data": {
+        "alt": "capture d'écran site Natacha Boxe thérapie",
+        "title": "Capture d'écran site web Natacha",
+        "source": "",
+        "copyright": "Audrey Blondel"
+       },
+       "is_external_url": false
+      },
+      "quote": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "Je recommande Audrey sans hésitation !!! Elle a su faire preuve d'une grande écoute et d'une réelle capacité d'adaptation tout au long de la création de mon site internet et de ma page google. Dès le départ, elle a pris le temps de comprendre mon activité, mes valeurs et la façon dont j'accompagne les personnes lors de mes accompagnement de Boxe Thérapie. Le résultat correspond parfaitement à ce que j'espérais. Mon site reflète mon image : il est simple, intuitif, authentique et accueillant. Audrey a su mettre en lumière mon approche humaine et bienveillante.  Merci Audrey pour ton professionnalisme, ta disponibilité et ta capacité à transformer mes idées en un outil qui me ressemble vraiment.  Un grand MERCI pour cette belle collaboration !",
+           "type": "text"
+          }
+         ]
+        },
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "Natacha Boxe Thérapie",
+           "type": "text",
+           "marks": [
+            {
+             "type": "link",
+             "attrs": {
+              "href": "https://www.natacha-boxetherapie.fr",
+              "uuid": null,
+              "anchor": null,
+              "target": "_blank",
+              "linktype": "url"
+             }
+            },
+            {
+             "type": "anchor",
+             "attrs": {
+              "id": "natacha-boxe-therapie"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "fonction": "",
+      "component": "testimonial"
+     },
+     {
+      "nom": "François Joly",
+      "url": "",
+      "_uid": "ac03584d-5a22-458a-b1fc-6eeb276ac8a5",
+      "image": {
+       "id": 190159568158174,
+       "alt": "fiche google de François Joly",
+       "name": "",
+       "focus": "",
+       "title": "fiche google françois",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/928x1262/3625da73b8/capture-d-ecran-francois.webp",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {
+        "alt": "fiche google de François Joly",
+        "title": "fiche google françois",
+        "source": "",
+        "copyright": ""
+       },
+       "is_external_url": false
+      },
+      "quote": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "J'ai eu le plaisir d'être accompagné par Audrey pour l'optimisation de ma page google. Très réactive, à l'écoute et de très bon conseils, pour développer son activité et être encore plus visible. Je recommande. Un vrai plus notamment lorsqu'on est indépendant. Merci",
+           "type": "text",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            },
+            {
+             "type": "anchor",
+             "attrs": {
+              "id": "TBiyHc"
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "Mandataire IAD",
+           "type": "text",
+           "marks": [
+            {
+             "type": "link",
+             "attrs": {
+              "href": "https://share.google/Lq0CEJ1El6ejy8IIV",
+              "uuid": null,
+              "anchor": null,
+              "target": "_blank",
+              "linktype": "url"
+             }
+            },
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            },
+            {
+             "type": "anchor",
+             "attrs": {
+              "id": "mandataire-iad"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "fonction": "Mandataire IAD",
+      "component": "testimonial"
+     },
+     {
+      "nom": "Manon Fayard",
+      "url": "",
+      "_uid": "0d1f0a04-7dcd-4976-a64d-7ec09cb55e96",
+      "image": {
+       "id": 190160774798865,
+       "alt": "capture d'écran site web annmof",
+       "name": "",
+       "focus": "",
+       "title": "Capture écran Anmof",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/2858x1188/76dc8d00dd/capture-d-ecran-annmof.webp",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {
+        "alt": "capture d'écran site web annmof",
+        "title": "Capture écran Anmof",
+        "source": "",
+        "copyright": ""
+       },
+       "is_external_url": false
+      },
+      "quote": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "J'ai eu l'immense chance de suivre le parcours de reconversion d'Audrey de l'enseignement à la communication digitale. Audrey a réalisé un travail exceptionnel tout au long de la formation. Les cours de marketing digital, de SEO et de rédaction optimisée pour le référencement naturel ont tous été suivis sérieusement, et les compétences acquises.",
+           "type": "text",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            }
+           ]
+          },
+          {
+           "type": "hard_break",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            }
+           ]
+          },
+          {
+           "text": "Aujourd'hui, je suis fière de compter son entreprise Pas à Page parmi les élèves de Pragma. Son site est un bel exemple d'actions qu'elle a consolidée à mes côtés, et prometteur pour la suite de son activité.",
+           "type": "text",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            }
+           ]
+          },
+          {
+           "type": "hard_break",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            }
+           ]
+          },
+          {
+           "text": "Si vous cherchez une professionnelle appliquée, attentive et compétente pour vous réaliser un site web sur mesure et optimisé pour le SEO : foncez ! Audrey est une perle rare !",
+           "type": "text",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "Formation Pragma",
+           "type": "text",
+           "marks": [
+            {
+             "type": "link",
+             "attrs": {
+              "href": "https://annmof.fr/",
+              "uuid": null,
+              "anchor": null,
+              "target": "_blank",
+              "linktype": "url"
+             }
+            },
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            },
+            {
+             "type": "anchor",
+             "attrs": {
+              "id": "formation-pragma"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "fonction": "",
+      "component": "testimonial"
+     },
+     {
+      "nom": "Sébastien Morice",
+      "_uid": "79e5e2c1-6374-44e5-b63c-530090fc8721",
+      "image": {
+       "id": 204348429409205,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/936x1294/3a19ac940b/capture-d-ecran-2026-08-01-a-12-12-40.webp",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {
+        "size": "936x1294"
+       },
+       "is_external_url": false
+      },
+      "quote": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "J'ai fait appel à pas à page pour un problème sur ma fiche google. Audrey a su trouver ce qui bloquait sur la fiche et m'a donné de nombreux conseils avec un rapport détaillé. Je ferai prochainement appel à elle pour la création de site internet, elle toute ma confiance.",
+           "type": "text",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "MS nuisible 35",
+           "type": "text",
+           "marks": [
+            {
+             "type": "link",
+             "attrs": {
+              "href": "https://share.google/ubjBhESrZWfFhOyvj",
+              "uuid": null,
+              "anchor": null,
+              "target": "_blank",
+              "linktype": "url"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "fonction": "",
+      "component": "testimonial"
+     },
+     {
+      "nom": "Pauline",
+      "_uid": "b958d9cf-3bd5-479f-8e33-b512504200f2",
+      "image": {
+       "id": 204348482177977,
+       "alt": "capture d'écran du site de Pauline Rébufat",
+       "name": "",
+       "focus": "",
+       "title": "capture d'écran du site de Pauline Rébufat",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/960x439/131cbc4907/capture-d-ecran-2026-08-01-a-12-13-34.webp",
+       "copyright": "Audrey Blondel",
+       "fieldtype": "asset",
+       "meta_data": {
+        "alt": "capture d'écran du site de Pauline Rébufat",
+        "size": "960x439",
+        "title": "capture d'écran du site de Pauline Rébufat",
+        "source": "",
+        "copyright": "Audrey Blondel"
+       },
+       "is_external_url": false
+      },
+      "quote": {
+       "type": "doc",
+       "attrs": {
+        "backgroundColor": null
+       },
+       "content": [
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "J'ai beaucoup apprécié l'accompagnement d'Audrey, très attentive et rigoureuse . Je suis très contente du site et du suivi sur les réseaux sociaux.",
+           "type": "text",
+           "marks": [
+            {
+             "type": "textStyle",
+             "attrs": {
+              "color": "#250933"
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "paragraph",
+         "attrs": {
+          "textAlign": null
+         },
+         "content": [
+          {
+           "text": "Pauline Rébufat Créations Céramiques",
+           "type": "text",
+           "marks": [
+            {
+             "type": "link",
+             "attrs": {
+              "href": "https://paulinerebufat.fr",
+              "uuid": null,
+              "anchor": null,
+              "target": "_blank",
+              "linktype": "url"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "fonction": "",
+      "component": "testimonial"
+     }
+    ]
+   },
+   {
+    "_uid": "e961bd04-88d0-4854-8373-b7340969cae2",
+    "image": {
+     "id": 190161913155171,
+     "alt": "photo d'Audrey, développeuse web Pas à page",
+     "name": "",
+     "focus": "",
+     "title": "Pas à pas",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291105974338146/250x167/67fc55a2a0/alpes.webp",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {
+      "alt": "photo d'Audrey, développeuse web Pas à page",
+      "title": "Pas à pas",
+      "source": "",
+      "copyright": ""
+     },
+     "is_external_url": false
+    },
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Et si on traçait votre chemin ensemble ?",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Si vous êtes arrivé jusqu'ici, c'est peut-être que quelque chose résonne.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Avec Pas à page, je construis des solutions simples, solides et à votre image. Pas de jargon, pas de promesses creuses : un travail sérieux, fait avec soin. Le premier échange est sans engagement.",
+         "marks": [
+          {
+           "type": "textStyle",
+           "attrs": {
+            "color": "#250933"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "51b11a53-36bc-4621-b439-026698528114",
+        "body": [
+         {
+          "_uid": "9a5d5558-ffde-4cb4-bfc2-4a10d756c718",
+          "component": "btn",
+          "texte": "Parlons de votre projet",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "component": "featureSimple"
+   }
+  ],
+  "title": "Création de site web et SEO local près de Redon | Pas à page",
+  "robots": "all",
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"ProfessionalService\",\n  \"@id\": \"https://pasapage.fr/#business\",\n  \"name\": \"Pas à Page\",\n  \"url\": \"https://pasapage.fr/\",\n  \"description\": \"Création de sites web sur mesure, référencement local et rédaction web pour artisans, indépendants et petites entreprises.\",\n  \"telephone\": \"+33650155498\",\n  \"areaServed\": [\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Pays de Redon\"\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Loire-Atlantique\"\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Ille-et-Vilaine\"\n    }\n  ],\n  \"founder\": {\n    \"@type\": \"Person\",\n    \"@id\": \"https://pasapage.fr/a-propos/#audrey-blondel\",\n    \"name\": \"Audrey Blondel\",\n    \"url\": \"https://pasapage.fr/a-propos/\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/Pasapage/\",\n    \"https://www.instagram.com/audrey.blondel/\",\n    \"https://www.linkedin.com/in/audrey-blondel-095696347/\"\n  ]\n}",
+  "ogImage": {
+   "id": 159022625328173,
+   "alt": "",
+   "name": "",
+   "focus": "",
+   "title": "",
+   "source": "",
+   "filename": "https://a.storyblok.com/f/291105974338146/150x150/6aa9d2e0dd/logotype.svg",
+   "copyright": "",
+   "fieldtype": "asset",
+   "meta_data": {},
+   "is_external_url": false
+  },
+  "sitemap": true,
+  "canonical": {
+   "id": "d2b9c6b8-cb9f-4e27-af2a-99679706f9ac",
+   "url": "",
+   "linktype": "story",
+   "fieldtype": "multilink",
+   "cached_url": "home"
+  },
+  "component": "page",
+  "description": "Sites vitrines dès 850 €, audit SEO, fiche Google et infolettre pour artisans et indépendants près de Redon. Tout vous appartient, sans abonnement."
+ }
+}
