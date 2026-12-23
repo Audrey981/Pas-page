@@ -28,8 +28,9 @@
   }
 }
 
-/* Premier écran avec photo en fond (#hero-bg, toujours le premier bloc) : la photo passe sous le menu
-   et prend tout l'écran ; le menu devient transparent par-dessus. Le menu mobile garde son fond crème. */
+/* Premier écran avec photo en fond (#hero-bg, toujours le premier bloc) : la photo passe sous le menu,
+   qui devient transparent par-dessus. Le menu mobile garde son fond crème.
+   La hauteur suit le texte (pas de plein écran forcé) : environ 3 rem entre le menu et le titre. */
 body:has(#hero-bg) > header {
   position: absolute;
   inset: 0 0 auto 0;
@@ -37,16 +38,23 @@ body:has(#hero-bg) > header {
   border-color: transparent;
 }
 body:has(#hero-bg) #hero-bg {
-  min-height: 100svh;
+  min-height: 0;
 }
-/* La photo suit la hauteur du bloc, même si le texte est long */
+/* La photo couvre tout le bloc, quelle que soit la longueur du texte */
 body:has(#hero-bg) #hero-bg > img {
   max-height: none;
   height: 100%;
 }
-/* Le texte commence sous le menu (logo de 90 px + marges) */
+/* Hauteur du menu (logo de 90 px + marges, environ 6,75 rem) + 3 rem d'air au-dessus du titre */
 body:has(#hero-bg) #hero-bg .hero-content {
-  padding-top: 7rem;
+  padding-top: 9.75rem;
+  padding-bottom: 4rem;
+}
+@media (min-width: 1024px) {
+  body:has(#hero-bg) #hero-bg .hero-content {
+    padding-top: 10.75rem;
+    padding-bottom: 5rem;
+  }
 }
 /* Sur ordinateur, le menu n'a pas de fond sur la photo (sur mobile, le menu déplié garde son fond crème) */
 @media (min-width: 768px) {
