@@ -25,10 +25,11 @@ const commande = JSON.parse(fs.readFileSync(new URL('./commande.json', import.me
 fs.mkdirSync('sortie-storyblok', { recursive: true })
 
 if (commande.action === 'lire') {
-  const espace = await api('')
-  console.log(`Jeton valide : espace « ${espace.space?.name} »`)
-  const composants = await api('/components')
-  fs.writeFileSync('sortie-storyblok/composants.json', JSON.stringify(composants.components, null, 1))
+  try {
+    const composants = await api('/components')
+    fs.writeFileSync('sortie-storyblok/composants.json', JSON.stringify(composants.components, null, 1))
+    console.log(`Composants lus : ${composants.components.length}`)
+  } catch (e) { console.log('Composants non lisibles avec ce jeton : ' + e.message) }
   for (const slug of commande.slugs) {
     const story = await storyParSlug(slug)
     fs.writeFileSync(`sortie-storyblok/${slug}.json`, JSON.stringify(story, null, 1))
