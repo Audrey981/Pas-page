@@ -58,7 +58,8 @@ const { blok } = Astro.props
             blok.stats &&
               blok.stats.map((stat, idx) => (
                 <li class="flex flex-col -m-0.5 p-4 sm:p-8">
-                  <div class="flex items-end gap-x-2 text-3xl sm:text-5xl font-bold text-base-content/75 mb-2">
+                  {/* Titres de plusieurs mots (« Sans abonnement ») : taille réduite, retour à la ligne et césure si besoin */}
+                  <div class="flex flex-wrap items-end gap-x-2 text-xl sm:text-3xl font-bold text-base-content/75 mb-2 hyphens-auto break-words">
                     {stat.icon?.filename.endsWith('.svg') ? (
                       <span class="text-accent">
                         <InlineSvg src={stat.icon.filename} />
