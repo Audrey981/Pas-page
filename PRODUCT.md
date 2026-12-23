@@ -59,7 +59,7 @@ et un aperçu des quatre avec leur prix sur l'accueil. Pas de TVA : prix nets, a
 | :-- | :-- | :-- | :-- |
 | **Site vitrine** | à partir de 850 € | Vous n'avez pas de site, ou il ne vous ressemble plus | Site une page sur mesure, textes rédigés, SEO local, fiche Google, mise en ligne à votre nom, document de livraison |
 | **Audit SEO** | 500 € | Vous avez un site, mais on ne vous trouve pas | Analyse du site et de la fiche Google, mots-clés, plan d'action classé par priorité |
-| **Infolettre** | À définir | Garder le lien avec vos clients | À définir (modèle, rédaction, envoi, outil) |
+| **Infolettre** | À définir (piste : mise en place 300 €, puis 100 € par numéro rédigé) | Garder le lien avec vos clients | Modèle aux couleurs du client, liste et formulaire d'inscription, rédaction et envoi (outil à définir, Brevo ?) |
 | **Premiers pas** | 350 € | Vous n'êtes pas prête pour un site | Fiche Google et page Facebook optimisées, un mois de publications prêtes à poster |
 
 - **Site de plusieurs pages, refonte, mise en œuvre de l'audit : sur devis**, « car tout dépend
@@ -161,9 +161,17 @@ les accroches, pas dans les boutons.
 
 ## Technique
 
-- Refonte à partir d'`astro-template` ; **Storyblok** conservé, éditeur en formulaire
-  (sans prévisualisation en ligne ; aperçu local avec `npm run dev`).
-- Images récupérées et optimisées à la construction ; aucune ressource externe.
-- Hébergement **OVH**, mise en ligne par GitHub Actions (comme CJAL) ; reconstruction
-  après publication dans Storyblok (manuelle ou chaque nuit).
-- Contrôles `check-externes`, `check-seo` et taille du site avant chaque mise en ligne.
+**On améliore le site actuel, on ne le refait pas.** Le travail se fait sur la branche
+`refonte`, à partir du code actuel (Astro + Storyblok), sans rien supprimer de `master`.
+
+- **Composants conservés** (dossier `src/storyblok/`) : étapes (`StepsRows`, `StepsCols`,
+  `Timeline`), icônes (`FeatureGalleryIcons`), témoignages, FAQ, formulaire, etc.
+  Ils sont réutilisés dans les nouvelles pages, et améliorés si besoin.
+- **Hero** : adapté aux règles du `GUIDE-DU-CODE.md` d'astro-template (section 8),
+  dans le style de CJAL et de brousseacupuncture.
+- **Allègement** : images en qualité raisonnable (au lieu de 100), animations réduites
+  (AOS, Lenis), Vercel Analytics et Speed Insights retirés.
+- **Storyblok** conservé, éditeur en formulaire (sans prévisualisation en ligne ;
+  aperçu local avec `npm run dev`).
+- **Plus tard** : hébergement OVH, mise en ligne par GitHub Actions (comme CJAL), contrôles
+  `check-externes`, `check-seo` et taille du site.
