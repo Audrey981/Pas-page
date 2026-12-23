@@ -48,3 +48,9 @@ body:has(#hero-bg) #hero-bg > img {
 body:has(#hero-bg) #hero-bg .hero-content {
   padding-top: 7rem;
 }
+/* Sur ordinateur, le menu n'a pas de fond sur la photo (sur mobile, le menu déplié garde son fond crème) */
+@media (min-width: 768px) {
+  body:has(#hero-bg) #hs-header-base {
+    background: transparent;
+  }
+}
