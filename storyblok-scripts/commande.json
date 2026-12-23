@@ -1,5 +1,7 @@
 {
-  "action": "colorer",
-  "couleur": "#250933",
-  "slugs": ["creation-site-web-redon", "offre-seo-local", "offre-premiers-pas", "newsletter-entreprise", "realisations"]
+  "action": "modifier",
+  "modifications": [
+    { "slug": "realisations", "bloc": 0, "champ": "image",
+      "valeur": { "id": null, "alt": null, "name": "", "focus": null, "title": null, "source": null, "filename": "", "copyright": null, "fieldtype": "asset", "meta_data": {}, "is_external_url": false } }
+  ]
 }

@@ -31,7 +31,8 @@ let first_image = true
 if (story.content.component != 'theme') {
   story.content.body.map((item) => {
     if (first_image) {
-      if ('image' in item) {
+      // Un bloc peut avoir un champ image vide (hero sans photo) : on passe au suivant
+      if (item.image?.filename) {
         first_image = false
         item.image.loading = 'eager'
       }
