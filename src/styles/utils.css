@@ -36,10 +36,13 @@ body:has(#hero-bg) > header {
   background: transparent;
   border-color: transparent;
 }
-body:has(#hero-bg) #hero-bg,
-body:has(#hero-bg) #hero-bg > img {
+body:has(#hero-bg) #hero-bg {
   min-height: 100svh;
-  max-height: 100svh;
+}
+/* La photo suit la hauteur du bloc, même si le texte est long */
+body:has(#hero-bg) #hero-bg > img {
+  max-height: none;
+  height: 100%;
 }
 /* Le texte commence sous le menu (logo de 90 px + marges) */
 body:has(#hero-bg) #hero-bg .hero-content {
