@@ -125,6 +125,33 @@ if (commande.action === 'lire') {
   console.log(`${toutes.length} pages examinées`)
   fs.writeFileSync('sortie-storyblok/liens.txt', `Pages examinées : ${toutes.map((s) => s.full_slug).join(', ')}\n\n` + lignes.join('\n') + '\n')
   lignes.forEach((l) => console.log(l))
+} else if (commande.action === 'relier') {
+  // Fait pointer les liens internes vers les nouvelles pages (brouillons seulement).
+  // commande : { slugs: [...pages à corriger], correspondances: { ancien: nouveau } }
+  const uuids = {}
+  for (const nouveau of new Set(Object.values(commande.correspondances))) uuids[nouveau] = (await storyParSlug(nouveau)).uuid
+  const nettoyer = (v) => (v || '').replace(/^\/|\/$/g, '')
+  for (const slug of commande.slugs) {
+    const story = await storyParSlug(slug)
+    fs.writeFileSync(`sortie-storyblok/${slug.replace(/\//g, '_')}-avant.json`, JSON.stringify(story, null, 1))
+    let n = 0
+    const walk = (o) => {
+      if (Array.isArray(o)) return o.forEach(walk)
+      if (!o || typeof o !== 'object') return
+      const ancien = nettoyer(o.cached_url)
+      if (o.fieldtype === 'multilink' && commande.correspondances[ancien]) {
+        const nv = commande.correspondances[ancien]; Object.assign(o, { id: uuids[nv], cached_url: nv, url: '', linktype: 'story' }); n++
+      }
+      if (o.type === 'link' && o.attrs) {
+        const h = nettoyer(o.attrs.href)
+        if (commande.correspondances[h]) { const nv = commande.correspondances[h]; o.attrs.href = `/${nv}/`; if (o.attrs.linktype === 'story') o.attrs.uuid = uuids[nv]; n++ }
+      }
+      Object.values(o).forEach(walk)
+    }
+    walk(story.content)
+    await api(`/stories/${story.id}`, { method: 'PUT', body: JSON.stringify({ story: { content: story.content }, force_update: 1 }) })
+    console.log(`${slug} : ${n} lien(s) corrigé(s), brouillon enregistré`)
+  }
 } else {
   throw new Error('Action inconnue : ' + commande.action)
 }

@@ -1,15 +1,12 @@
 {
   "trailingSlash": true,
   "redirects": [
-    {
-      "source": "/creation-site-web/blog/avantage-creation-site-web-professionnel/",
-      "destination": "/blog/avantage-creation-site-web-professionnel/",
-      "permanent": true
-    },
-    {
-      "source": "/creation-site-web/blog/numerique-responsable/",
-      "destination": "/blog/numerique-responsable/",
-      "permanent": true
-    }
+    { "source": "/creation-site-web/blog/:article/", "destination": "/blog/:article/", "permanent": true },
+    { "source": "/creation-site-web/", "destination": "/creation-site-web-redon/", "permanent": true },
+    { "source": "/presence-en-ligne-guemene-penfao/", "destination": "/creation-site-web-redon/", "permanent": true },
+    { "source": "/offre-accompagnement-premium/", "destination": "/creation-site-web-redon/", "permanent": true },
+    { "source": "/strategie-communication-digitale/", "destination": "/creation-site-web-redon/", "permanent": true },
+    { "source": "/referencement-naturel-seo/", "destination": "/offre-seo-local/", "permanent": true },
+    { "source": "/redaction-web-seo/", "destination": "/offre-seo-local/", "permanent": true }
   ]
 }

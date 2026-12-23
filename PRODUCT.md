@@ -102,7 +102,7 @@ mentions légales, politique de confidentialité.
 | `/strategie-communication-digitale` | `/creation-site-web-redon` |
 | `/redaction-web-seo` | `/offre-seo-local` (paragraphe « Rédaction web à Redon ») |
 | `/creation-site-web/blog/…` | `/blog/…` |
-| toute adresse avec « / » final | la même sans « / » |
+| ~~toute adresse avec « / » final → sans « / »~~ | **abandonné** : le site garde le « / » final partout (adresses déjà indexées ainsi, canoniques avec « / ») ; Vercel redirige déjà les adresses sans « / » |
 
 **Article phare** : « Les avantages d'un site Internet pour une entreprise » (le plus
 performant dans la Search Console) : même adresse, relié clairement à l'offre Site vitrine.

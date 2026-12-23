@@ -1,4 +1,21 @@
 {
-  "action": "chercher",
-  "adresses": ["creation-site-web", "presence-en-ligne-guemene-penfao", "offre-accompagnement-premium", "referencement-naturel-seo", "strategie-communication-digitale", "redaction-web-seo", "creation-site-web/blog/[a-z0-9-]+"]
+  "action": "relier",
+  "correspondances": {
+    "creation-site-web": "creation-site-web-redon",
+    "presence-en-ligne-guemene-penfao": "creation-site-web-redon",
+    "offre-accompagnement-premium": "creation-site-web-redon",
+    "strategie-communication-digitale": "creation-site-web-redon",
+    "referencement-naturel-seo": "offre-seo-local",
+    "redaction-web-seo": "offre-seo-local"
+  },
+  "slugs": [
+    "blog/bilan-fin-annee",
+    "blog/optimiser-fiche-google",
+    "blog/newsletter-petite-entreprise",
+    "blog/communication-digitale-par-ou-commencer-",
+    "blog/developper-sa-visibilite-en-ligne-cas-natacha",
+    "blog/numerique-responsable",
+    "blog/avantage-creation-site-web-professionnel",
+    "creation-site-web-redon"
+  ]
 }

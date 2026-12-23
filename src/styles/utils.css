@@ -27,3 +27,21 @@
     order: 2;
   }
 }
+
+/* Premier écran avec photo en fond (#hero-bg, toujours le premier bloc) : la photo passe sous le menu
+   et prend tout l'écran ; le menu devient transparent par-dessus. Le menu mobile garde son fond crème. */
+body:has(#hero-bg) > header {
+  position: absolute;
+  inset: 0 0 auto 0;
+  background: transparent;
+  border-color: transparent;
+}
+body:has(#hero-bg) #hero-bg,
+body:has(#hero-bg) #hero-bg > img {
+  min-height: 100svh;
+  max-height: 100svh;
+}
+/* Le texte commence sous le menu (logo de 90 px + marges) */
+body:has(#hero-bg) #hero-bg .hero-content {
+  padding-top: 7rem;
+}
