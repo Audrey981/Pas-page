@@ -48,48 +48,64 @@ moins d'offres, un message plus direct.
 Ce que Pas à page n'est pas : une agence qui vend des abonnements, un constructeur de sites
 à la chaîne, un prestataire d'e-commerce.
 
-## L'offre (proposition de refonte)
+## L'offre
 
-Aujourd'hui, le site affiche **10 tarifs différents** répartis sur 7 pages (350, 150, 560, 840,
-840, 1 190, 1 200, 3 000 € et 300 €/mois). Proposition : **trois offres**, présentées sur une
-seule page, avec le même style de prix (« à partir de »).
+Aujourd'hui, le site affiche **10 tarifs différents** répartis sur 7 pages. Proposition :
+**quatre offres**, chacune avec sa page (une page par recherche que font les clients),
+et un aperçu des quatre avec leur prix sur l'accueil. Pas de TVA : prix nets, avec la mention
+« TVA non applicable, art. 293 B du CGI ».
 
 | Offre | Prix | Pour qui | Compris |
 | :-- | :-- | :-- | :-- |
-| **Site vitrine** | à partir de 850 € HT | Vous n'avez pas de site, ou il ne vous ressemble plus | Site une page sur mesure, textes rédigés, SEO local, fiche Google, mise en ligne à votre nom, document de livraison |
-| **Audit SEO** | 500 € HT | Vous avez un site, mais on ne vous trouve pas | Analyse du site et de la fiche Google, mots-clés, plan d'action classé par priorité |
-| **Premiers pas** | 350 € HT | Vous n'êtes pas prête pour un site | Fiche Google et page Facebook optimisées, un mois de publications prêtes à poster |
+| **Site vitrine** | à partir de 850 € | Vous n'avez pas de site, ou il ne vous ressemble plus | Site une page sur mesure, textes rédigés, SEO local, fiche Google, mise en ligne à votre nom, document de livraison |
+| **Audit SEO** | 500 € | Vous avez un site, mais on ne vous trouve pas | Analyse du site et de la fiche Google, mots-clés, plan d'action classé par priorité |
+| **Infolettre** | À définir | Garder le lien avec vos clients | À définir (modèle, rédaction, envoi, outil) |
+| **Premiers pas** | 350 € | Vous n'êtes pas prête pour un site | Fiche Google et page Facebook optimisées, un mois de publications prêtes à poster |
 
-- **Besoin de plus ?** Site de plusieurs pages, refonte, rédaction, mise en œuvre de l'audit :
-  sur devis. (À définir : afficher un « à partir de » pour le site de plusieurs pages ?
-  L'accompagnement premium actuel est à 3 000 € HT.)
+- **Site de plusieurs pages, refonte, mise en œuvre de l'audit : sur devis**, « car tout dépend
+  des fonctionnalités, pas du nombre de pages ».
 - **Retirées comme offres à part entière** : stratégie digitale (1 200 €), rédaction web,
   suivi SEO mensuel (300 €/mois). La stratégie et la rédaction sont comprises dans le site
   vitrine ; le suivi mensuel contredit « pas d'abonnement ».
-- **À vérifier** : si Pas à page est en franchise de TVA, écrire « 850 € » et la mention
-  « TVA non applicable, art. 293 B du CGI » plutôt que « HT ».
 
 **Hors offre** : gros sites e-commerce, sites avec base de données, espaces membres ou comptes
 personnels, sites chargés d'animations JavaScript.
 
-## Plan du site (proposition)
+## Plan du site
 
-De 15 pages (+ blog) à **6 pages** :
+Règle : **une page par recherche que les clients tapent vraiment**. De 15 pages (+ blog)
+à 9 pages (+ blog, inscription à l'infolettre, pages légales).
 
-| Nouvelle page | Contenu | Reprend |
+| Page | Contenu | Adresse |
 | :-- | :-- | :-- |
-| **Accueil** | Hero, 3 offres résumées, « Tout vous appartient », réalisations, témoignages, contact | accueil actuel |
-| **Offres et tarifs** | Les 3 offres en détail, ce qui est compris, déroulé d'un projet, FAQ | création de site, SEO, rédaction, stratégie, les 3 pages d'offres |
-| **Réalisations** | CJAL, Natacha, Pauline, Sebastian Brousse, Lollivier TP… : avant/après, ce qui a été fait, témoignage | nouvelle page (aujourd'hui : captures sur l'accueil, cas Natacha dans le blog) |
-| **À propos** | Audrey, le manifeste, le parcours d'enseignante, la revue de presse | à propos actuel |
-| **Blog** | Les 7 articles actuels, à garder (référencement) | blog actuel |
-| **Contact** | Formulaire, téléphone, e-mail, Massérac | contact actuel (trop pauvre : 384 caractères) |
+| **Accueil** | Hero, aperçu des 4 offres et prix, « Tout vous appartient », réalisations, témoignages, contact | `/` |
+| **Site vitrine** | L'offre en détail, déroulé d'un projet, FAQ, zone (Redon, Guémené-Penfao…) | `/creation-site-web-redon` (gardée : 185 impressions) |
+| **Audit SEO** | L'offre en détail, exemple de plan d'action | `/referencement-naturel-seo` (gardée) |
+| **Infolettre** | L'offre pour les clients | À définir (lien avec l'article `newsletter-petite-entreprise`) |
+| **Premiers pas** | L'offre en détail | `/offre-premiers-pas` (gardée) |
+| **Réalisations** | CJAL, Natacha, Pauline, Sebastian Brousse, Lollivier TP… | `/realisations` (nouvelle) |
+| **À propos** | Audrey, manifeste, parcours, revue de presse | `/a-propos` |
+| **Blog** | Les 7 articles, mêmes adresses | `/blog/…` |
+| **Contact** | Formulaire, téléphone, e-mail, Massérac | `/contact` |
 
-- **Pages locales** (Redon, Guémené-Penfao) : à garder ou à fusionner selon ce que montre
-  la **Search Console** (si elles amènent des visites, les garder).
-- **Infolettre** : à garder seulement si elle est active.
-- **Chaque ancienne adresse redirige (301) vers la nouvelle page** qui reprend son contenu :
-  aucun lien ni référencement perdu.
+Pages conservées hors menu : `/inscription-infolettre` (infolettre d'Audrey, active),
+mentions légales, politique de confidentialité.
+
+**Redirections 301** (aucun lien ni référencement perdu) :
+
+| Ancienne adresse | Nouvelle adresse |
+| :-- | :-- |
+| `/creation-site-web` | `/creation-site-web-redon` |
+| `/presence-en-ligne-guemene-penfao` (4 impressions) | `/creation-site-web-redon` |
+| `/offre-accompagnement-premium` | `/creation-site-web-redon` |
+| `/offre-seo-local` | `/referencement-naturel-seo` |
+| `/strategie-communication-digitale` | `/creation-site-web-redon` |
+| `/redaction-web-seo` | à définir (page Infolettre ou Site vitrine) |
+| `/creation-site-web/blog/…` | `/blog/…` |
+| toute adresse avec « / » final | la même sans « / » |
+
+**Article phare** : « Les avantages d'un site Internet pour une entreprise » (le plus
+performant dans la Search Console) : même adresse, relié clairement à l'offre Site vitrine.
 
 ## Premier écran (Hero) : proposition
 
