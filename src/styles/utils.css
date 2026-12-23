@@ -30,7 +30,7 @@
 
 /* Premier écran avec photo en fond (#hero-bg, toujours le premier bloc) : la photo passe sous le menu,
    qui devient transparent par-dessus. Le menu mobile garde son fond crème.
-   La hauteur suit le texte (pas de plein écran forcé) : environ 3 rem entre le menu et le titre. */
+   Hauteur : 85 % de l'écran (ou plus si le texte est long), texte centré sous le menu. */
 body:has(#hero-bg) > header {
   position: absolute;
   inset: 0 0 auto 0;
@@ -47,7 +47,7 @@ body:has(#hero-bg) #hero-bg > .hero-overlay,
 body:has(#hero-bg) #hero-bg > .hero-content {
   position: relative;
 }
-/* La photo couvre tout le bloc sans en imposer la hauteur (c'est le texte qui la donne) */
+/* La photo couvre tout le bloc sans en imposer la hauteur */
 body:has(#hero-bg) #hero-bg > img {
   position: absolute;
   inset: 0;
