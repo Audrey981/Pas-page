@@ -54,6 +54,8 @@ jobs:
         run: |
           mkdir sortie && mv site contenu sortie/
           cd sortie
+          # Empêche Vercel d'essayer de déployer cette branche (elle ne contient pas le code du site)
+          echo '{ "git": { "deploymentEnabled": false } }' > vercel.json
           git init -q -b apercu-refonte-build
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
