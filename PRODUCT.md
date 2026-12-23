@@ -59,7 +59,7 @@ et un aperçu des quatre avec leur prix sur l'accueil. Pas de TVA : prix nets, a
 | :-- | :-- | :-- | :-- |
 | **Site vitrine** | à partir de 850 € | Vous n'avez pas de site, ou il ne vous ressemble plus | Site une page sur mesure, textes rédigés, SEO local, fiche Google, mise en ligne à votre nom, document de livraison |
 | **Audit SEO** | 500 € | Vous avez un site, mais on ne vous trouve pas | Analyse du site et de la fiche Google, mots-clés, plan d'action classé par priorité |
-| **Infolettre** | À définir (piste : mise en place 300 €, puis 100 € par numéro rédigé) | Garder le lien avec vos clients | Modèle aux couleurs du client, liste et formulaire d'inscription, rédaction et envoi (outil à définir, Brevo ?) |
+| **Infolettre** | 300 € la mise en place, puis 100 € par numéro (sans engagement, commandé à l'unité) | Garder le lien avec vos clients | Modèle aux couleurs du client, liste et formulaire d'inscription, rédaction et envoi (outil à définir, Brevo ?) |
 | **Premiers pas** | 350 € | Vous n'êtes pas prête pour un site | Fiche Google et page Facebook optimisées, un mois de publications prêtes à poster |
 
 - **Site de plusieurs pages, refonte, mise en œuvre de l'audit : sur devis**, « car tout dépend
@@ -231,5 +231,7 @@ les accroches, pas dans les boutons.
   (AOS, Lenis), Vercel Analytics et Speed Insights retirés.
 - **Storyblok** conservé, éditeur en formulaire (sans prévisualisation en ligne ;
   aperçu local avec `npm run dev`).
-- **Plus tard** : hébergement OVH, mise en ligne par GitHub Actions (comme CJAL), contrôles
+- **Plus tard** : hébergement OVH (site statique ; Storyblok reste utilisable en mode formulaire,
+  le jeton n'est lu que par GitHub au moment de la construction ; plus de prévisualisation en direct :
+  reconstruction par « Run workflow » ou chaque nuit, brouillons vus avec `npm run dev`) —, mise en ligne par GitHub Actions (comme CJAL), contrôles
   `check-externes`, `check-seo` et taille du site.
