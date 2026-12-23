@@ -1,0 +1,43 @@
+# Lit ou enregistre (en brouillon uniquement) des pages Storyblok pour la refonte.
+# Se lance quand storyblok-scripts/ change sur la branche refonte.
+# Le résultat (lecture, ou copie de la page avant modification) est rangé dans la branche « storyblok-lecture ».
+# Jeton : secret STORYBLOK_PERSONAL_TOKEN, à supprimer dans Storyblok à la fin de la refonte.
+name: Storyblok (refonte)
+
+on:
+  push:
+    branches: [refonte]
+    paths: ['storyblok-scripts/**']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: storyblok-refonte
+  cancel-in-progress: false
+
+jobs:
+  storyblok:
+    runs-on: ubuntu-latest
+    env:
+      STORYBLOK_PERSONAL_TOKEN: ${{ secrets.STORYBLOK_PERSONAL_TOKEN }}
+      STORYBLOK_SPACEID: "291105974338146"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lire ou enregistrer en brouillon
+        run: node storyblok-scripts/run.mjs
+      - name: Ranger le résultat dans la branche storyblok-lecture
+        if: always()
+        run: |
+          [ -d sortie-storyblok ] || exit 0
+          cd sortie-storyblok
+          echo '{ "git": { "deploymentEnabled": false } }' > vercel.json
+          git init -q -b storyblok-lecture
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Storyblok : résultat (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" storyblok-lecture

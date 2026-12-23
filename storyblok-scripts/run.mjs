@@ -1,0 +1,47 @@
+// Outil de la refonte : lit ou enregistre des pages Storyblok via l'API de gestion.
+// N'enregistre QUE des brouillons (jamais de publication).
+// Le jeton est lu dans la variable STORYBLOK_PERSONAL_TOKEN (secret GitHub), jamais écrit ailleurs.
+import fs from 'node:fs'
+
+const TOKEN = process.env.STORYBLOK_PERSONAL_TOKEN
+const SPACE = process.env.STORYBLOK_SPACEID
+const API = `https://mapi.storyblok.com/v1/spaces/${SPACE}`
+if (!TOKEN) { console.error('Secret STORYBLOK_PERSONAL_TOKEN absent'); process.exit(1) }
+
+async function api(path, options = {}) {
+  const r = await fetch(API + path, { ...options, headers: { Authorization: TOKEN, 'Content-Type': 'application/json', ...(options.headers || {}) } })
+  const text = await r.text()
+  if (!r.ok) throw new Error(`${options.method || 'GET'} ${path} → ${r.status} ${text.slice(0, 300)}`)
+  return text ? JSON.parse(text) : {}
+}
+
+async function storyParSlug(slug) {
+  const liste = await api(`/stories?with_slug=${encodeURIComponent(slug)}`)
+  if (!liste.stories?.length) throw new Error(`Page introuvable : ${slug}`)
+  return (await api(`/stories/${liste.stories[0].id}`)).story
+}
+
+const commande = JSON.parse(fs.readFileSync(new URL('./commande.json', import.meta.url)))
+fs.mkdirSync('sortie-storyblok', { recursive: true })
+
+if (commande.action === 'lire') {
+  const espace = await api('')
+  console.log(`Jeton valide : espace « ${espace.space?.name} »`)
+  const composants = await api('/components')
+  fs.writeFileSync('sortie-storyblok/composants.json', JSON.stringify(composants.components, null, 1))
+  for (const slug of commande.slugs) {
+    const story = await storyParSlug(slug)
+    fs.writeFileSync(`sortie-storyblok/${slug}.json`, JSON.stringify(story, null, 1))
+    console.log(`Lu : ${slug} (id ${story.id}, publiée : ${story.published}, modifications non publiées : ${story.unpublished_changes})`)
+  }
+} else if (commande.action === 'ecrire') {
+  // commande.fichier : JSON { slug, content } préparé dans storyblok-scripts/
+  const { slug, content } = JSON.parse(fs.readFileSync(new URL('./' + commande.fichier, import.meta.url)))
+  const story = await storyParSlug(slug)
+  fs.writeFileSync(`sortie-storyblok/${slug}-avant.json`, JSON.stringify(story, null, 1))
+  // Sans « publish » : Storyblok enregistre un brouillon, la version publiée ne change pas
+  const res = await api(`/stories/${story.id}`, { method: 'PUT', body: JSON.stringify({ story: { content }, force_update: 1 }) })
+  console.log(`Brouillon enregistré : ${slug} (id ${res.story.id}), page en ligne inchangée`)
+} else {
+  throw new Error('Action inconnue : ' + commande.action)
+}
