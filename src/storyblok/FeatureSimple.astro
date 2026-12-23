@@ -13,9 +13,9 @@ const { blok } = Astro.props
           <Image
             src={blok.image.filename}
             alt={blok.image.alt}
-            class="rounded-[var(--radius-box)]"
+            class="rounded-[var(--radius-box)] w-full h-auto"
             priority={blok.image.loading === 'eager' ? true : false}
-            layout="constrained"
+            layout="full-width"
             inferSize
           />
         </figure>
