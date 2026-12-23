@@ -237,6 +237,20 @@ les accroches, pas dans les boutons.
   reconstruction par « Run workflow » ou chaque nuit, brouillons vus avec `npm run dev`) —, mise en ligne par GitHub Actions (comme CJAL), contrôles
   `check-externes`, `check-seo` et taille du site.
 
+## Au lancement de la refonte
+
+- Publier dans Storyblok : accueil, Site vitrine, Audit SEO, Premiers pas, Infolettre
+  (`/newsletter-entreprise`), Réalisations, et les 7 articles dont les liens ont été corrigés
+  (bilan-fin-annee, optimiser-fiche-google, newsletter-petite-entreprise,
+  communication-digitale-par-ou-commencer-, developper-sa-visibilite-en-ligne-cas-natacha,
+  numerique-responsable, avantage-creation-site-web-professionnel).
+- Dépublier les anciennes pages redirigées (creation-site-web, presence-en-ligne-guemene-penfao,
+  offre-accompagnement-premium, strategie-communication-digitale, referencement-naturel-seo,
+  redaction-web-seo), pour qu'elles sortent du plan du site (sitemap).
+- Mettre à jour le menu (« Mes services ») avec les 4 offres et Réalisations.
+- Fusionner `refonte` dans `master` (les redirections 301 sont dans `vercel.json`).
+- Dans la Search Console : renvoyer le sitemap, puis surveiller les pages redirigées.
+
 ## À faire à la fin de la refonte
 
 - **Supprimer le jeton personnel Storyblok** (Storyblok → My account → Personal access tokens) et le secret
