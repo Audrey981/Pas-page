@@ -1,4 +1,4 @@
 {
-  "action": "ecrire",
-  "fichier": "home.json"
+  "action": "chercher",
+  "adresses": ["creation-site-web", "presence-en-ligne-guemene-penfao", "offre-accompagnement-premium", "referencement-naturel-seo", "strategie-communication-digitale", "redaction-web-seo", "creation-site-web/blog/[a-z0-9-]+"]
 }

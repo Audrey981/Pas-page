@@ -102,6 +102,29 @@ if (commande.action === 'lire') {
     await api(`/stories/${story.id}`, { method: 'PUT', body: JSON.stringify({ story: { content: story.content }, force_update: 1 }) })
     console.log(`${slug} : ${compte} textes passés en ${commande.couleur}, brouillon enregistré`)
   }
+} else if (commande.action === 'chercher') {
+  // Liste les pages qui contiennent des liens vers les adresses données (aucun contenu exporté, seulement où et combien).
+  // commande : { adresses: ["creation-site-web", ...] }
+  let page = 1, toutes = []
+  while (true) {
+    const r = await api(`/stories?per_page=100&page=${page}`)
+    toutes = toutes.concat(r.stories.filter((s) => !s.is_folder))
+    if (r.stories.length < 100) break
+    page++
+  }
+  const lignes = []
+  for (const s of toutes) {
+    const story = (await api(`/stories/${s.id}`)).story
+    const json = JSON.stringify(story.content)
+    for (const adresse of commande.adresses) {
+      const re = new RegExp(`"(cached_url|href|url)":"/?${adresse.replace(/[/-]/g, (c) => '\\' + c)}/?(#[^"]*)?"`, 'g')
+      const n = (json.match(re) || []).length
+      if (n) lignes.push(`${story.full_slug} (${story.published ? 'publiée' : 'non publiée'}) → ${adresse} : ${n} lien(s)`)
+    }
+  }
+  console.log(`${toutes.length} pages examinées`)
+  fs.writeFileSync('sortie-storyblok/liens.txt', `Pages examinées : ${toutes.map((s) => s.full_slug).join(', ')}\n\n` + lignes.join('\n') + '\n')
+  lignes.forEach((l) => console.log(l))
 } else {
   throw new Error('Action inconnue : ' + commande.action)
 }
