@@ -69,6 +69,14 @@ if (commande.action === 'lire') {
   }
   await api(`/stories/${story.id}`, { method: 'PUT', body: JSON.stringify({ story: { content: JSON.parse(json) }, force_update: 1 }) })
   console.log(`Brouillon enregistré : ${commande.slug}, page en ligne inchangée`)
+} else if (commande.action === 'creer') {
+  // Crée une nouvelle page, non publiée (brouillon) : elle n'apparaît pas sur le site en ligne.
+  // commande.fichier : JSON { slug, name, content } ; refuse si le slug existe déjà.
+  const { slug, name, content } = JSON.parse(fs.readFileSync(new URL('./' + commande.fichier, import.meta.url)))
+  const existe = await api(`/stories?with_slug=${encodeURIComponent(slug)}`)
+  if (existe.stories?.length) throw new Error(`La page ${slug} existe déjà : utiliser « ecrire »`)
+  const res = await api('/stories', { method: 'POST', body: JSON.stringify({ story: { name, slug, content, parent_id: 0 } }) })
+  console.log(`Page créée en brouillon : ${slug} (id ${res.story.id}), non publiée`)
 } else {
   throw new Error('Action inconnue : ' + commande.action)
 }

@@ -1,0 +1,866 @@
+{
+ "slug": "newsletter-entreprise",
+ "name": "Offre Infolettre",
+ "content": {
+  "_uid": "d59aa2aa-51ce-4e37-842a-5ca2532528ce",
+  "body": [
+   {
+    "_uid": "ae5dde97-c014-47da-aa35-971caaeab839",
+    "component": "hero",
+    "layout": "inline",
+    "reversed": false,
+    "foregroundColorInvert": false,
+    "image": {
+     "id": null,
+     "alt": "Exemple d'infolettre aux couleurs de Pas à page",
+     "name": "",
+     "focus": "",
+     "title": "",
+     "source": "",
+     "filename": "https://a.storyblok.com/f/291105974338146/800x2000/817633d1df/visuel-newsletter.webp",
+     "copyright": "",
+     "fieldtype": "asset",
+     "meta_data": {},
+     "is_external_url": false
+    },
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 1
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Newsletter pour petite entreprise : gardez le lien avec vos clients"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Une infolettre à votre image, rédigée et envoyée pour vous. Vos clients pensent à vous au bon moment, sans que vous y passiez vos soirées."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "300 € la mise en place, puis 100 € par numéro",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", sans engagement"
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "9fa624a1-e1c1-46c7-baef-e79cc9f15132",
+        "body": [
+         {
+          "_uid": "8fc570f7-c058-489c-a517-1ecf9f81cfeb",
+          "component": "btn",
+          "texte": "Parlons de votre infolettre",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "446f07f3-f184-4e3c-b94c-c9d42feff26a",
+    "component": "blocText",
+    "tagline": "Pour qui ?",
+    "title": "Vos clients vous apprécient, encore faut-il qu'ils pensent à vous",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Un client satisfait ne revient pas toujours, simplement parce qu'il vous a oublié. Une infolettre régulière lui rappelle votre savoir-faire, vos nouveautés et vos disponibilités, directement dans sa boîte mail."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Contrairement aux réseaux sociaux, "
+        },
+        {
+         "type": "text",
+         "text": "votre liste de contacts vous appartient",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " : aucun algorithme ne décide qui voit votre message."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "On est faits pour travailler ensemble si :",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "bullet_list",
+       "content": [
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous avez des clients fidèles, ou que vous aimeriez fidéliser ;"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous avez des nouvelles à partager : saison, nouveautés, chantiers, conseils ;"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous n'avez ni le temps ni l'envie d'écrire et de mettre en page vous-même."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Je ne suis sans doute pas la bonne personne si :",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "bullet_list",
+       "content": [
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous voulez envoyer des promotions chaque semaine à des milliers d'adresses ;"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "list_item",
+         "content": [
+          {
+           "type": "paragraph",
+           "content": [
+            {
+             "type": "text",
+             "text": "vous voulez acheter des fichiers d'adresses : je travaille uniquement avec des contacts qui ont choisi de vous lire."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "4f8813b6-efe1-4315-8ef8-52a1b028ec01",
+    "component": "featureGalleryIcons",
+    "images": [],
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "La mise en place : 300 €"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Une fois pour toutes. Je crée votre compte Brevo "
+        },
+        {
+         "type": "text",
+         "text": "à votre nom",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " : votre liste et vos infolettres vous appartiennent, et vous pouvez partir quand vous voulez."
+        }
+       ]
+      }
+     ]
+    },
+    "icons": [
+     {
+      "_uid": "0d62b2d8-5f8e-412f-aae4-4d391d9d6ef1",
+      "component": "icon",
+      "title": "Un modèle d'infolettre à vos couleurs",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/24e02fa59c/globe.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "29d2c89c-6f94-4a7a-8779-00ec4e305434",
+      "component": "icon",
+      "title": "Votre liste de contacts importée",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/551688a907/person-standing.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "9b853a16-027d-4f27-b118-409b0ced8c64",
+      "component": "icon",
+      "title": "Un formulaire d'inscription sur votre site",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/b5c63341d9/message-circle.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     },
+     {
+      "_uid": "7f720da9-a959-46ed-8dc2-63810a147fbb",
+      "component": "icon",
+      "title": "Les règles du RGPD respectées : consentement et désinscription",
+      "tag": "h3",
+      "image": {
+       "id": null,
+       "alt": "",
+       "name": "",
+       "focus": "",
+       "title": "",
+       "source": "",
+       "filename": "https://a.storyblok.com/f/291105974338146/24x24/9df2d88d69/scale.svg",
+       "copyright": "",
+       "fieldtype": "asset",
+       "meta_data": {},
+       "is_external_url": false
+      }
+     }
+    ]
+   },
+   {
+    "_uid": "fb4c62ec-5bc5-453a-99b9-dd33950127a6",
+    "component": "stepsRows",
+    "tag": "h3",
+    "title": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Chaque numéro : 100 €"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Vous commandez un numéro quand vous en avez besoin, sans abonnement. Le bon rythme pour une petite entreprise : une par mois, ou une par saison."
+        }
+       ]
+      }
+     ]
+    },
+    "steps": [
+     {
+      "_uid": "f949c6d6-f939-48a6-820f-cd4011710958",
+      "component": "step",
+      "title": "Vous me donnez vos nouvelles",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Quelques lignes, des photos, une date : ce que vous voulez partager avec vos clients."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "219ed398-f7df-4b44-8e40-bd01751907c2",
+      "component": "step",
+      "title": "Je rédige et je mets en page",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Un texte clair et chaleureux, à votre image, dans votre modèle."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "8496be65-8436-4f0d-9a7a-16aa8b80fda7",
+      "component": "step",
+      "title": "Vous validez",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Vous relisez et vous ajustez si besoin. Rien n'est envoyé sans votre accord."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "3f4e349f-f372-4f69-aa06-0baf22d328b9",
+      "component": "step",
+      "title": "J'envoie",
+      "content": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Votre infolettre part à vos contacts. Vous gardez une trace de chaque envoi dans votre compte."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "_uid": "0f2b0735-5ac3-42ff-a9c1-39bb8c270153",
+    "component": "blocText",
+    "tagline": "Tarif",
+    "title": "Combien coûte une infolettre ?",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Mise en place : 300 €",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", une seule fois."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Chaque numéro : 100 €",
+         "marks": [
+          {
+           "type": "bold"
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", rédaction, mise en page et envoi compris. Sans engagement : vous commandez à l'unité."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "TVA non applicable, art. 293 B du CGI."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "L'outil d'envoi, Brevo, est gratuit jusqu'à 300 envois par jour, ce qui suffit à la plupart des petites entreprises."
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "0f91aa6b-31ff-475d-8f85-086a329725a4",
+        "body": [
+         {
+          "_uid": "c17ee4f7-7b5c-49ae-8e0f-ea98c3d3fd12",
+          "component": "btn",
+          "texte": "Parlons de votre infolettre",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "a598348f-c6ce-4b45-afe2-337160bdc8a6",
+    "component": "blocText",
+    "tagline": "Exemple",
+    "title": "Un exemple ? Mon infolettre",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "J'envoie moi-même une infolettre à mes abonnés, avec le même outil et la même méthode. "
+        },
+        {
+         "type": "text",
+         "text": "Inscrivez-vous",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/inscription-infolettre/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": " pour voir à quoi elle ressemble."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Et pour aller plus loin, lisez mon article : "
+        },
+        {
+         "type": "text",
+         "text": "pourquoi créer une newsletter pour votre petite entreprise",
+         "marks": [
+          {
+           "type": "link",
+           "attrs": {
+            "href": "/blog/newsletter-petite-entreprise/",
+            "uuid": null,
+            "anchor": null,
+            "target": "_self",
+            "linktype": "url"
+           }
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "_uid": "54a329d8-63ba-45f1-826f-9f07337c0272",
+    "component": "faq",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "heading",
+       "attrs": {
+        "level": 2
+       },
+       "content": [
+        {
+         "type": "text",
+         "text": "Vos questions sur l'infolettre"
+        }
+       ]
+      }
+     ]
+    },
+    "faq": [
+     {
+      "_uid": "f816b815-d52a-46a1-97f7-b487969e3587",
+      "component": "faqItem",
+      "question": "Combien coûte une infolettre ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "300 € pour la mise en place, une seule fois, puis 100 € par numéro. TVA non applicable, art. 293 B du CGI."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "55394d4b-61e5-4f7a-8dc4-92f680db81a0",
+      "component": "faqItem",
+      "question": "Suis-je engagé sur plusieurs numéros ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Non. Vous commandez chaque numéro quand vous en avez besoin."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "3c5c2d49-04e8-4241-a552-5a4b2d0e1470",
+      "component": "faqItem",
+      "question": "À qui appartient ma liste de contacts ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "À vous. Le compte Brevo est à votre nom : vous gardez votre liste et vos infolettres, même si nous arrêtons de travailler ensemble."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "b68415f8-2e26-468b-8f6c-6d20a3e428e3",
+      "component": "faqItem",
+      "question": "Je n'ai pas encore de liste, est-ce un problème ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Non. Le formulaire d'inscription sur votre site, en boutique ou dans vos échanges avec vos clients permet de la construire petit à petit."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "6f671e11-16c2-4d41-91b5-940d64e528e3",
+      "component": "faqItem",
+      "question": "Mon site n'a pas été fait par vous, est-ce possible ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Oui. Je vous fournis le formulaire d'inscription, et votre prestataire peut l'ajouter à votre site."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "47593cec-f001-4600-84b1-5b3eb1b61c46",
+      "component": "faqItem",
+      "question": "Est-ce conforme au RGPD ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Oui. Vos contacts donnent leur accord pour recevoir l'infolettre, et chaque envoi contient un lien de désinscription."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "_uid": "f8eb407e-77ae-4543-b10a-3ee5a58e08b4",
+      "component": "faqItem",
+      "question": "À quelle fréquence envoyer une infolettre ?",
+      "reponse": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Pour une petite entreprise, une par mois ou une par saison suffit. Mieux vaut une infolettre utile de temps en temps que des messages trop fréquents."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "_uid": "2b6c5811-ef8e-4e0d-aa30-e7af5e5a8c57",
+    "component": "blocText",
+    "tagline": "",
+    "title": "Parlons de votre infolettre",
+    "tag": "h2",
+    "content": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Racontez-moi votre activité et ce que vous aimeriez partager avec vos clients. Le premier échange est sans engagement."
+        }
+       ]
+      },
+      {
+       "type": "blok",
+       "attrs": {
+        "id": "2461de8e-9b57-48fc-ab0f-5ff6e402d376",
+        "body": [
+         {
+          "_uid": "6d959001-9ad6-432a-bafa-6dc6f1bc2a23",
+          "component": "btn",
+          "texte": "Parlons de votre infolettre",
+          "lien": {
+           "id": "9ea99831-5458-401d-8e6d-04618ea35be1",
+           "url": "",
+           "linktype": "story",
+           "fieldtype": "multilink",
+           "cached_url": "contact"
+          },
+          "couleur": "accent",
+          "style": "normal",
+          "taille": "md",
+          "BOUTON": ""
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "title": "Newsletter pour petite entreprise près de Redon | Pas à page",
+  "robots": "all",
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Service\",\n  \"@id\": \"https://pasapage.fr/newsletter-entreprise/#service\",\n  \"name\": \"Infolettre pour petite entreprise\",\n  \"serviceType\": \"Création et envoi de newsletter\",\n  \"description\": \"Création et envoi d'infolettres pour les artisans, indépendants et petites entreprises du Pays de Redon : modèle aux couleurs du client, liste et formulaire d'inscription, rédaction et envoi de chaque numéro.\",\n  \"url\": \"https://pasapage.fr/newsletter-entreprise/\",\n  \"provider\": {\n    \"@id\": \"https://pasapage.fr/#business\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Pays de Redon\"\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Loire-Atlantique\"\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Ille-et-Vilaine\"\n    }\n  ],\n  \"offers\": [\n    {\n      \"@type\": \"Offer\",\n      \"price\": \"300\",\n      \"priceCurrency\": \"EUR\",\n      \"description\": \"Mise en place de l'infolettre\"\n    },\n    {\n      \"@type\": \"Offer\",\n      \"price\": \"100\",\n      \"priceCurrency\": \"EUR\",\n      \"description\": \"Rédaction, mise en page et envoi d'un numéro\"\n    }\n  ]\n}",
+  "ogImage": {
+   "id": 159022625319980,
+   "alt": "",
+   "name": "",
+   "focus": "",
+   "title": "",
+   "source": "",
+   "filename": "https://a.storyblok.com/f/291105974338146/150x150/4fa394fc34/logomark.svg",
+   "copyright": "",
+   "fieldtype": "asset",
+   "meta_data": {},
+   "is_external_url": false
+  },
+  "sitemap": true,
+  "canonical": {
+   "id": "",
+   "url": "",
+   "linktype": "story",
+   "fieldtype": "multilink",
+   "cached_url": ""
+  },
+  "component": "page",
+  "description": "Une infolettre à votre image pour garder le lien avec vos clients : mise en place 300 €, puis 100 € par numéro, rédigé et envoyé pour vous. Sans engagement."
+ }
+}
