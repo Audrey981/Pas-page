@@ -90,10 +90,16 @@ let foregroundColor = blok.foregroundColorInvert ? 'text-base-100' : 'text-base-
   }
   /* Voile violet de la charte (couleur « primary ») à 72 % : contraste du texte crème d'au moins 7:1
      sur les photos de paysage (AAA), même sur les zones les plus claires (ciel, brume) */
-  /* Voile crème (couleur « neutral ») à 70 % pour un texte violet foncé : contraste d'au moins 7:1
-     sur les photos de paysage (le voile par défaut de daisyUI, à 50 %, descend à 4,3:1 sur un ciel clair) */
+  /* Voile crème (couleur « neutral ») pour un texte violet foncé : dense au centre, derrière le texte
+     (85 %, contraste d'au moins 7:1), léger sur les bords pour que la photo reste visible,
+     et éclairci en haut pour que le menu posé sur la photo reste lisible */
   .hero-overlay-clair {
-    background-color: color-mix(in oklab, var(--color-neutral) 70%, transparent);
+    background:
+      radial-gradient(ellipse 60% 55% at 50% 58%,
+        color-mix(in oklab, var(--color-neutral) 85%, transparent) 0%,
+        color-mix(in oklab, var(--color-neutral) 55%, transparent) 55%,
+        color-mix(in oklab, var(--color-neutral) 15%, transparent) 100%),
+      linear-gradient(to bottom, color-mix(in oklab, var(--color-neutral) 75%, transparent) 0, transparent 9rem);
   }
   .hero-overlay-fonce {
     background-color: color-mix(in oklab, var(--color-primary) 72%, transparent);
