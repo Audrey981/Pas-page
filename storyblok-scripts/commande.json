@@ -1,4 +1,4 @@
 {
-  "action": "lire",
-  "slugs": ["offre-premiers-pas"]
+  "action": "ecrire",
+  "fichier": "offre-premiers-pas.json"
 }

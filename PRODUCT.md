@@ -60,7 +60,7 @@ et un aperçu des quatre avec leur prix sur l'accueil. Pas de TVA : prix nets, a
 | **Site vitrine** | à partir de 850 € | Vous n'avez pas de site, ou il ne vous ressemble plus | Site une page sur mesure, textes rédigés, SEO local, mise en ligne à votre nom, document de livraison (fiche Google non comprise : voir Premiers pas) |
 | **Audit SEO** | 500 € | Vous avez un site, mais on ne vous trouve pas | Analyse du site et de la fiche Google, mots-clés, plan d'action classé par priorité ; rapport écrit + restitution en visio (1 h environ). Tous les sites ; mise en œuvre sur devis, sites codés seulement (pas WordPress, Wix…) |
 | **Infolettre** | 300 € la mise en place, puis 100 € par numéro (sans engagement, commandé à l'unité) | Garder le lien avec vos clients | Modèle aux couleurs du client, liste et formulaire d'inscription, rédaction et envoi (outil à définir, Brevo ?) |
-| **Premiers pas** | 350 € | Vous n'êtes pas prête pour un site | Fiche Google et page Facebook optimisées, un mois de publications prêtes à poster |
+| **Premiers pas** | 350 € | Vous n'êtes pas prête pour un site | Fiche Google et page Facebook ou Instagram optimisées, calendrier d'un mois et 4 publications prêtes à poster, une série d'ajustements ; en 30 jours (option « mois supplémentaire » retirée) |
 
 - **Site de plusieurs pages, refonte, mise en œuvre de l'audit : sur devis**, « car tout dépend
   des fonctionnalités, pas du nombre de pages ».
