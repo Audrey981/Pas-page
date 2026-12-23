@@ -1,5 +1,6 @@
-# Aperçu de la refonte : construit le site avec le vrai contenu Storyblok et le met
-# à disposition (onglet Actions → l'exécution → « Artifacts »).
+# Aperçu de la refonte : construit le site avec le vrai contenu Storyblok (version publiée)
+# et le range dans la branche « apercu-refonte-build » (écrasée à chaque fois), où Claude peut le lire.
+# Les brouillons Storyblok ne sont pas exportés : le dépôt est public.
 # Ne met RIEN en ligne : le site public reste géré par Vercel depuis la branche master.
 # Le jeton Storyblok est lu dans le secret STORYBLOK_TOKEN (jamais écrit dans le dépôt).
 name: Aperçu de la refonte
@@ -10,7 +11,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: apercu-refonte
@@ -35,12 +36,10 @@ jobs:
       - name: Installer les dépendances
         run: npm ci --no-audit --no-fund
 
-      - name: Exporter le contenu Storyblok (publié et brouillons)
+      - name: Exporter le contenu Storyblok publié
         run: |
           mkdir -p contenu
-          for v in published draft; do
-            curl -sf "https://api.storyblok.com/v2/cdn/stories?version=$v&per_page=100&token=$STORYBLOK_TOKEN" -o "contenu/stories-$v.json"
-          done
+          curl -sf "https://api.storyblok.com/v2/cdn/stories?version=published&per_page=100&token=$STORYBLOK_TOKEN" -o contenu/stories.json
           ls -la contenu
 
       - name: Construire le site
@@ -51,10 +50,13 @@ jobs:
           if [ -d .vercel/output/static ]; then cp -r .vercel/output/static site; else cp -r dist site; fi
           du -sh site
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: apercu-refonte
-          path: |
-            site
-            contenu
-          retention-days: 14
+      - name: Ranger le résultat dans la branche apercu-refonte-build
+        run: |
+          mkdir sortie && mv site contenu sortie/
+          cd sortie
+          git init -q -b apercu-refonte-build
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Aperçu de la refonte (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" apercu-refonte-build
