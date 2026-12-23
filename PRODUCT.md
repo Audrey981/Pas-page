@@ -165,17 +165,18 @@ Pas à page » sur les sites clients, annuaires locaux (CCI, commune, office de 
 « it freelancing websites », « freelance web pages »…) ; ajouter « audit seo redon »,
 « agence seo redon », « site web freelance redon ».
 
-## Premier écran (Hero) : proposition
+## Premier écran (Hero) de l'accueil : validé (brouillon Storyblok, 23/12/2026)
 
-Règles du `GUIDE-DU-CODE.md` d'astro-template (section 8).
-
-- **Surtitre** : Pays de Redon
+- **Fond** : photo duotone du chemin de halage (`halage-2`), voile violet (`foregroundColorInvert` coché),
+  mise en page `center`, 80 % de la hauteur d'écran.
 - **H1** : Création de site web et SEO local près de Redon
-- **Phrase** : Un site sobre et rapide, livré avec ses textes et son référencement.
-  Tout vous appartient, sans abonnement.
-- **Boutons** : « Demander un devis » (plein) et « Voir les offres » (contour)
-- **Image** : la photo d'Audrey (pas le motif du logo), visible aussi sur mobile
-- **Mobile** : bouton téléphone dans l'en-tête
+- **Texte** : « Vous avez un vrai savoir-faire. Mais en ligne, on ne vous trouve pas, ou pire : on ne vous
+  reconnaît pas. » / « Ensemble, traçons ce chemin, pas à pas et sans superflu. »
+- **Boutons** : « Demander un devis » (accent, vers `/contact`) et « Voir les offres » (neutral outline,
+  vers `/creation-site-web-redon` en attendant la section des offres de l'accueil).
+- **À reprendre dans la section suivante** : « Je crois qu'Internet peut respecter vos valeurs, refléter ce
+  que vous faites vraiment et vous aider à être trouvé par les bonnes personnes. »
+- **À publier seulement au moment de la mise en ligne de la refonte.**
 
 ## Identité
 
