@@ -61,7 +61,7 @@ const { blok } = Astro.props
                   {/* Titres de plusieurs mots (« Sans abonnement ») : taille réduite, retour à la ligne et césure si besoin */}
                   <div class="flex flex-wrap items-end gap-x-2 text-xl sm:text-3xl font-bold text-base-content/75 mb-2 hyphens-auto break-words">
                     {stat.icon?.filename.endsWith('.svg') ? (
-                      <span class="text-accent">
+                      <span class="text-accent inline-flex shrink-0 [&_svg]:size-8 sm:[&_svg]:size-10">
                         <InlineSvg src={stat.icon.filename} />
                       </span>
                     ) : (
