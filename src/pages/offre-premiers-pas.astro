@@ -1,0 +1,133 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroPhoto from '../components/HeroPhoto.astro';
+import BlocTexte from '../components/BlocTexte.astro';
+import Atouts from '../components/Atouts.astro';
+import Etapes from '../components/Etapes.astro';
+import QuestionsFrequentes from '../components/QuestionsFrequentes.astro';
+import Action from '../components/Action.astro';
+import { withBase } from '../utils/url.ts';
+import { filAriane, service, faqPage } from '../utils/schema.ts';
+
+import mer from '../images/mer.webp';
+import local from '../icons/map-pin-house.svg?raw';
+import bulle from '../icons/message-circle.svg?raw';
+import calendrier from '../icons/square-chart-gantt.svg?raw';
+import pousse from '../icons/sprout.svg?raw';
+
+const chemin = 'offre-premiers-pas';
+const description = "Fiche Google optimisée, page Facebook ou Instagram claire et un mois de publications prêtes à poster : votre visibilité locale près de Redon en 30 jours, 350 €.";
+
+const faq = [
+  { question: "Combien coûte le pack Premiers pas ?", reponse: "350 €, pour 30 jours. TVA non applicable, art. 293 B du CGI." },
+  { question: "Dois-je déjà avoir une fiche Google et une page Facebook ou Instagram ?", reponse: "Non. Si vous ne les avez pas encore, nous les créons ensemble, à votre nom." },
+  { question: "Je n'ai aucune compétence en communication, est-ce fait pour moi ?", reponse: "Oui. Vous validez les textes, et je m'occupe de la rédaction, de la structure et des optimisations." },
+  { question: "Et après le mois de publications, je fais quoi ?", reponse: "Vous réutilisez les modèles et la logique des publications pour continuer seul. Et quand vous serez prêt, nous pourrons parler de votre site." },
+  { question: "Est-ce utile si j'ai déjà un site web ?", reponse: "Oui, si votre fiche Google est incomplète ou si vous êtes peu présent sur les réseaux : c'est souvent là que vos clients vous trouvent en premier." },
+  { question: "Pourquoi Facebook ou Instagram, et pas les deux ?", reponse: "Pour bien commencer, mieux vaut un seul réseau bien tenu que plusieurs abandonnés. On choisit ensemble celui où se trouvent vos clients." },
+];
+
+const schema = [
+  filAriane("Premiers pas : visibilité locale sans site web", chemin),
+  service("Premiers pas : fiche Google et réseaux sociaux", chemin, description),
+  faqPage(chemin, faq),
+];
+---
+
+<BaseLayout
+  title="Visibilité locale sans site web à Redon, 350 € | Pas à page"
+  description={description}
+  canonical={`/${chemin}`}
+  schema={schema}
+>
+  <HeroPhoto
+    titre="Votre visibilité locale autour de Redon, même sans site web"
+    image={mer}
+    lienLabel="Faire le premier pas"
+    lienHref={withBase('contact')}
+    lien2Label="Ce que comprend le pack"
+    lien2Href="#pack"
+  >
+    <Fragment slot="titre">Votre visibilité locale autour de Redon <span class="h1-suite">même sans site web</span></Fragment>
+    <p>En 30 jours, posez les bases : une fiche Google qui donne envie de vous choisir, une page Facebook ou Instagram claire, et des publications prêtes à poster.</p>
+    <p><strong>350 €</strong>, sans site web à créer</p>
+  </HeroPhoto>
+
+  <BlocTexte titre="Un vrai savoir-faire, mais en ligne, on ne vous voit presque pas">
+    <p>Pas de site web, une présence bricolée sur Google et les réseaux, et des clients qui vont naturellement vers ceux qui apparaissent avant vous.</p>
+    <p>Avec Premiers pas, vous devenez visible <strong>là où vos clients vous cherchent déjà</strong>, sans vous lancer tout de suite dans un site. On optimise ce que vous avez, on clarifie votre message, et vous repartez avec vos premiers contenus.</p>
+    <h3>On est faits pour travailler ensemble si :</h3>
+    <ul>
+      <li>vous démarrez votre activité, ou vous n'êtes pas encore prêt pour un site web ;</li>
+      <li>vous voulez une présence claire et cohérente sur Google et sur un réseau social ;</li>
+      <li>vous voulez un seul interlocuteur qui prépare tout, et vous gardez la main en validant.</li>
+    </ul>
+    <h3>Je ne suis sans doute pas la bonne personne si :</h3>
+    <ul>
+      <li>vous cherchez une visibilité instantanée et massive, sans vous impliquer ;</li>
+      <li>vous voulez être présent sur tous les réseaux à la fois ;</li>
+      <li>vous cherchez quelqu'un pour gérer vos réseaux sociaux chaque mois.</li>
+    </ul>
+  </BlocTexte>
+
+  <div id="pack">
+    <Atouts
+      titre="Ce que comprend le pack Premiers pas"
+      intro="Description, catégories, photos, informations clés : vos profils deviennent complets, professionnels et cohérents entre eux. Vous recevez aussi des modèles pour demander des avis à vos clients et y répondre."
+      fond
+      atouts={[
+        { icone: local, titre: "Votre fiche Google", texte: "Votre fiche Google Business Profile, créée ou optimisée." },
+        { icone: bulle, titre: "Votre page Facebook ou Instagram", texte: "Claire et cohérente avec votre fiche Google." },
+        { icone: calendrier, titre: "Un calendrier de publications", texte: "Pour un mois, pour savoir quoi publier et quand." },
+        { icone: pousse, titre: "Quatre publications", texte: "Rédigées pour vous, prêtes à poster." },
+      ]}
+    />
+  </div>
+
+  <Etapes
+    titre="Comment se déroulent ces 30 jours"
+    fond={false}
+    etapes={[
+      { titre: "On fait le point", texte: "Un échange pour comprendre votre activité, vos clients, vos valeurs et ce que vous avez déjà en ligne." },
+      { titre: "Je prépare vos profils", texte: "Fiche Google, page Facebook ou Instagram : je rédige, je structure et j'optimise. Vous validez avant toute mise en ligne." },
+      { titre: "Je rédige vos publications", texte: "Un calendrier d'un mois et quatre publications prêtes à poster, pour parler de votre activité sans y passer vos soirées." },
+      { titre: "Vous gardez le cap", texte: "Vous repartez avec vos profils à jour, des modèles réutilisables et des idées pour continuer à publier seul." },
+    ]}
+  />
+
+  <div class="fond-alterne">
+    <BlocTexte titre="« Je n'ai pas encore de site : est-ce que ça vaut le coup ? »">
+      <p>Justement, c'est là que tout commence. Avant d'investir dans un site, mieux vaut déjà être trouvé là où vos clients vous cherchent : sur Google et sur les réseaux.</p>
+      <p>Le jour où vous créerez votre site, il s'appuiera sur une visibilité déjà lancée.</p>
+      <h3>Vous gardez la main, du début à la fin</h3>
+      <ul>
+      <li>rien n'est publié sans votre validation ;</li>
+      <li>je prépare, vous validez, on ajuste : une série d'ajustements est comprise ;</li>
+      <li>vos comptes restent à votre nom, et les modèles sont à vous, réutilisables à volonté.</li>
+    </ul>
+    </BlocTexte>
+  </div>
+
+    <BlocTexte titre="Combien coûte Premiers pas ?" boutonTexte="Faire le premier pas" boutonLien={withBase('contact')}>
+      <p><strong>Pack Premiers pas : 350 €</strong>, pour 30 jours.<br /><em>TVA non applicable, art. 293 B du CGI.</em></p>
+      <p>Le pack comprend la création ou l'optimisation de votre fiche Google Business Profile, la mise à jour de votre page Facebook ou Instagram, un calendrier d'un mois avec quatre publications prêtes à poster, et une série d'ajustements après votre validation.</p>
+      <p>Les visuels sur mesure, les séances photo et la gestion régulière de vos réseaux ne sont pas compris.</p>
+      <p>Prêt pour un site ? Découvrez la <a href={withBase('creation-site-web-redon')}>création de site web à Redon</a>. Vous avez déjà un site, mais on ne le trouve pas ? Regardez l'<a href={withBase('offre-seo-local')}>audit SEO</a>.</p>
+    </BlocTexte>
+
+  <QuestionsFrequentes titre="Vos questions sur l'offre Premiers pas" questions={faq} />
+
+  <Action
+    titre="Faisons ensemble le premier pas"
+    texte="Racontez-moi votre activité et ce que vous avez déjà en ligne. Le premier échange est sans engagement."
+    lienLabel="Faire le premier pas"
+    lienHref={withBase('contact')}
+    motif
+  />
+</BaseLayout>
+
+<style>
+  .fond-alterne :global(.presentation) {
+    background: var(--color-bg2);
+  }
+</style>
