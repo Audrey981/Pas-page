@@ -18,28 +18,28 @@ AddType font/woff2 .woff2
   # Ne jamais servir de fichiers cachés (.git, .env…), hors .well-known : refus immédiat
   RewriteRule "(^|/)\.(?!well-known/)" - [F]
 
-  # Forcer HTTPS (et retirer « www. » dans la même redirection)
-  RewriteCond %{HTTPS} !=on
-  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
-  RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
-  RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
-
   # Anciennes pages du site Pas à page (avant la refonte) : redirection définitive (301)
   # vers la page qui les remplace, avec ou sans « / » final, en une seule étape (même depuis www.).
   RewriteRule ^creation-site-web/blog/([^/]+)/?$ https://pasapage.fr/blog/$1/ [R=301,L]
   RewriteRule ^(creation-site-web|presence-en-ligne-guemene-penfao|offre-accompagnement-premium|strategie-communication-digitale)/?$ https://pasapage.fr/creation-site-web-redon/ [R=301,L]
   RewriteRule ^(referencement-naturel-seo|redaction-web-seo)/?$ https://pasapage.fr/offre-seo-local/ [R=301,L]
 
+  # Forcer HTTPS (et retirer « www. » dans la même redirection)
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
   # Une seule adresse : www.pasapage.fr → pasapage.fr (comme sur l'ancien site)
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
 
   # Adresses avec « / » final : /contact → /contact/ (Apache le fait déjà pour les dossiers,
-  # cette règle le garantit). Les redirections des anciennes pages sont plus bas.
+  # cette règle le garantit). Les redirections des anciennes pages sont plus haut.
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_URI} !/$
   RewriteCond %{REQUEST_URI} !\.[a-z0-9]+$ [NC]
-  RewriteRule ^(.*)$ /$1/ [R=301,L]
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1/ [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>
