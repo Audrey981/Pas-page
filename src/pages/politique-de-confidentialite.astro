@@ -7,8 +7,8 @@ const h = siteConfig.hebergeur;
 ---
 
 <BaseLayout
-  title="Politique de confidentialité"
-  description={`Politique de confidentialité du site ${siteConfig.name} : aucun cookie, aucun traceur, données personnelles et droits des visiteurs.`}
+  title="Pas à page - Politique de confidentialité"
+  description="Politique de confidentialité et gestion des données personnelles du site Pas à page : aucun cookie, aucun traceur, infolettre et droits des visiteurs."
   canonical="/politique-de-confidentialite"
 >
   <section class="mentions">
@@ -18,14 +18,22 @@ const h = siteConfig.hebergeur;
       <div class="bloc" data-apparition>
         <h2>Responsable</h2>
         <p>Cette page décrit la manière dont le site {siteConfig.name} traite les données personnelles.<br />
-        Responsable : {l.raisonSociale}, {l.adresseSiege}<br />
-        {siteConfig.email && <>E-mail : <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></>}</p>
+        Responsable : Audrey Blondel, {l.raisonSociale}, {l.adresseSiege}<br />
+        E-mail : <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a><br />
+        Téléphone : <a href={`tel:${siteConfig.telephone}`}>{siteConfig.telephoneAffiche}</a></p>
       </div>
 
       <div class="bloc" data-apparition>
         <h2>Données collectées</h2>
-        <p>Ce site ne comporte ni formulaire, ni espace client : il ne collecte aucune donnée personnelle.
-        Si vous nous écrivez par e-mail ou nous appelez, vos coordonnées servent uniquement à vous répondre et ne sont pas transmises à des tiers.</p>
+        <p>Ce site ne comporte ni formulaire de contact, ni espace client.
+        Si vous m'écrivez par e-mail ou m'appelez, vos coordonnées et votre message servent uniquement à vous répondre et à suivre notre échange. Ils ne sont pas transmis à des tiers, et sont conservés au plus trois ans après notre dernier échange.</p>
+      </div>
+
+      <div class="bloc" data-apparition>
+        <h2>Infolettre</h2>
+        <p>Si vous vous inscrivez à l'infolettre, votre adresse e-mail est enregistrée dans l'outil d'envoi Brevo (Sendinblue SAS, France), qui l'héberge dans l'Union européenne. Le formulaire d'inscription est hébergé par Brevo, en dehors de ce site.
+        Votre adresse sert uniquement à vous envoyer l'infolettre, avec votre accord, et elle est conservée jusqu'à votre désinscription.
+        Chaque e-mail contient un lien de désinscription. Vous pouvez aussi demander la suppression de vos données par e-mail.</p>
       </div>
 
       <div class="bloc" data-apparition>
@@ -46,9 +54,9 @@ const h = siteConfig.hebergeur;
 
       <div class="bloc" data-apparition>
         <h2>Vos droits</h2>
-        <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression de vos données.
+        <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression de vos données.{' '}
         {siteConfig.email && <>Pour l'exercer : <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>. </>}
-        En cas de difficulté, vous pouvez contacter la <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">CNIL</a>.</p>
+        En cas de difficulté, vous pouvez contacter la <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">CNIL<span class="sr-only"> (nouvel onglet)</span></a>.</p>
       </div>
     </div>
   </section>

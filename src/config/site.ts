@@ -103,7 +103,7 @@ export const siteConfig = {
     tvaIntra: "", // n° de TVA intracommunautaire, si l'entreprise en a un
     adresseSiege: "44290 Massérac",
     directeurPublication: "Audrey Blondel",
-    identiteGraphique: "", // ex. « Prénom Nom, utilisée avec autorisation »
+    identiteGraphique: "huitquatre", // ex. « Prénom Nom, utilisée avec autorisation »
   },
   hebergeur: hebergeurs.ovh as { nom: string; adresse: string; site: string },
 

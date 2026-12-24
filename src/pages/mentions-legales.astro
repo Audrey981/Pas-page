@@ -8,8 +8,8 @@ const h = siteConfig.hebergeur;
 ---
 
 <BaseLayout
-  title="Mentions légales"
-  description={`Mentions légales du site ${siteConfig.name} : éditeur, directeur de la publication, hébergeur, propriété intellectuelle et crédits.`}
+  title="Pas à page - Mentions légales - Création site Internet"
+  description="Mentions légales du site Pas à page"
   canonical="/mentions-legales"
 >
   <section class="mentions">
@@ -18,19 +18,20 @@ const h = siteConfig.hebergeur;
 
       <div class="bloc" data-apparition>
         <h2>Éditeur du site</h2>
-        <p>{l.raisonSociale} ({l.formeJuridique})<br />
+        <p>Audrey Blondel, entrepreneure individuelle<br />
+        Nom commercial : {l.raisonSociale}<br />
         SIRET : {l.siret}<br />
         {l.tvaIntra && <>N° de TVA intracommunautaire : {l.tvaIntra}<br /></>}
         {l.adresseSiege}<br />
         {siteConfig.email && <>E-mail : <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a><br /></>}
         {siteConfig.telephone && <>Téléphone : <a href={`tel:${siteConfig.telephone}`}>{siteConfig.telephoneAffiche}</a><br /></>}
-        Directeur ou directrice de la publication : {l.directeurPublication}</p>
+        Directrice de la publication : {l.directeurPublication}</p>
       </div>
 
       {siteConfig.createur && (
         <div class="bloc" data-apparition>
           <h2>Réalisation du site</h2>
-          <p>Site réalisé par : {siteConfig.createur.nom}</p>
+          <p>Site conçu et réalisé par : {siteConfig.createur.nom}</p>
         </div>
       )}
 
@@ -38,16 +39,24 @@ const h = siteConfig.hebergeur;
         <h2>Hébergement</h2>
         <p>{h.nom}<br />
         {h.adresse}<br />
-        <a href={h.site} target="_blank" rel="noopener noreferrer">{h.site}</a></p>
+        <a href={h.site} target="_blank" rel="noopener noreferrer">{h.site}<span class="sr-only"> (nouvel onglet)</span></a></p>
       </div>
 
       <div class="bloc" data-apparition>
         <h2>Propriété intellectuelle</h2>
-        <p>Sauf mention contraire, les textes présents sur ce site sont la propriété de l'éditeur.<br />
+        <p>Sauf mention contraire, les textes et photographies présents sur ce site sont la propriété de l'éditeur.<br />
           {l.identiteGraphique && <>Identité graphique : {l.identiteGraphique}.<br /></>}
           {siteConfig.creditsPhotos && <>Photographies : {siteConfig.creditsPhotos.nom}, utilisées avec autorisation.<br /></>}
           Polices : Funnel Sans et Funnel Display (NORD ID, SIL Open Font License).<br />
           Toute reproduction, représentation ou utilisation sans autorisation préalable est interdite.</p>
+      </div>
+
+      <div class="bloc" data-apparition>
+        <h2>Médiation de la consommation</h2>
+        <p>Conformément aux articles L.616-1 et R.616-1 du Code de la consommation, nous proposons un dispositif de médiation de la consommation. En cas de litige non résolu à l'amiable, vous pouvez recourir gratuitement au médiateur suivant :<br />
+        La Médiation Professionnelle<br />
+        24 rue Albert de Mun, 33000 Bordeaux<br />
+        <a href="https://www.mediateur-consommation-smp.fr" target="_blank" rel="noopener noreferrer">www.mediateur-consommation-smp.fr<span class="sr-only"> (nouvel onglet)</span></a></p>
       </div>
 
       <div class="bloc" data-apparition>
