@@ -15,7 +15,7 @@ export const GET: APIRoute = () =>
           { src: withBase('web-app-manifest-512x512.png'), sizes: '512x512', type: 'image/png', purpose: 'maskable' }
         ],
         theme_color: siteConfig.themeColor,
-        background_color: '#ffffff',
+        background_color: siteConfig.themeColor,
         display: 'standalone'
       },
       null,
