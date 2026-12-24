@@ -1,0 +1,185 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Action from '../../components/Action.astro';
+import { Image } from 'astro:assets';
+import { getCollection, render } from 'astro:content';
+import { withBase, absoluteUrl } from '../../utils/url.ts';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('blog', ({ data }) => !data.brouillon);
+  return articles.map((article) => ({ params: { slug: article.id }, props: { article } }));
+}
+
+const { article } = Astro.props;
+const { data } = article;
+const { Content } = await render(article);
+
+const chemin = `blog/${article.id}`;
+const racine = absoluteUrl('');
+const url = `${racine}/${chemin}/`;
+const jour = data.date.toISOString().slice(0, 10);
+const dateFr = data.date.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": `${url}#breadcrumb`,
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": `${racine}/` },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": `${racine}/blog/` },
+      { "@type": "ListItem", "position": 3, "name": data.titre, "item": url },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `${url}#article`,
+    "mainEntityOfPage": { "@type": "WebPage", "@id": url },
+    "headline": data.titre,
+    "description": data.description,
+    "author": { "@type": "Person", "name": data.auteur, "url": `${racine}/a-propos/` },
+    "publisher": { "@id": `${racine}/#business` },
+    "datePublished": jour,
+    "inLanguage": "fr-FR",
+    "isPartOf": { "@id": `${racine}/blog/#blog` },
+  },
+];
+---
+
+<BaseLayout title={data.titreSeo} description={data.description} canonical={`/${chemin}`} schema={schema}>
+  <article class="article">
+    <header class="entete">
+      <div class="entete-texte">
+        <a class="retour" href={withBase('blog')}>← Tous les articles</a>
+        <h1>{data.titre}</h1>
+        <p class="meta">Par {data.auteur}, le <time datetime={jour}>{dateFr}</time></p>
+        <p class="chapeau">{data.resume}</p>
+      </div>
+      <Image src={data.image} alt={data.imageAlt} widths={[400, 800]} sizes="(max-width: 800px) 80vw, 340px" loading="eager" class="couverture" />
+    </header>
+
+    <div class="contenu">
+      <Content />
+    </div>
+  </article>
+
+  <Action
+    titre="Une question sur votre propre visibilité ?"
+    texte="Racontez-moi votre activité et votre projet. Le premier échange est sans engagement."
+    lienLabel="Échangeons sur votre projet"
+    lienHref={withBase('contact')}
+    motif
+  />
+</BaseLayout>
+
+<style>
+  .entete {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: var(--espace-section) var(--marge-page) calc(var(--espace-section) / 2);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: clamp(2rem, 5vw, 4rem);
+    align-items: center;
+  }
+
+  .retour {
+    display: inline-block;
+    margin-bottom: 1.25rem;
+    font-weight: 600;
+    color: var(--color-marque);
+  }
+
+  .retour:hover {
+    text-decoration: underline;
+  }
+
+  h1 {
+    margin: 0 0 1rem;
+    text-wrap: balance;
+  }
+
+  .meta {
+    margin: 0 0 1.25rem;
+    font-size: var(--text-sm);
+  }
+
+  .chapeau {
+    margin: 0;
+    font-size: var(--text-lg);
+  }
+
+  .entete :global(.couverture) {
+    width: auto;
+    max-width: 20rem;
+    max-height: 28rem;
+    height: auto;
+    object-fit: contain;
+    border-radius: 0.75rem;
+  }
+
+  /* Le texte de l'article : colonne de lecture confortable */
+  .contenu {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 0 var(--marge-page) var(--espace-section);
+    box-sizing: content-box;
+  }
+
+  .contenu :global(h2) {
+    margin: 2.75rem 0 1rem;
+  }
+
+  .contenu :global(h3) {
+    margin: 2rem 0 0.75rem;
+  }
+
+  .contenu :global(p),
+  .contenu :global(ul),
+  .contenu :global(ol) {
+    margin: 0 0 1.1rem;
+  }
+
+  .contenu :global(li) {
+    margin-bottom: 0.4rem;
+  }
+
+  .contenu :global(img) {
+    display: block;
+    width: auto;
+    max-width: min(100%, 30rem);
+    height: auto;
+    margin: 2rem auto;
+    border-radius: 0.75rem;
+  }
+
+  .contenu :global(blockquote) {
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+    border-left: 3px solid var(--color-marque);
+    background: var(--color-bg2);
+    border-radius: 0 0.5rem 0.5rem 0;
+    font-style: italic;
+  }
+
+  .contenu :global(blockquote p:last-child) {
+    margin-bottom: 0;
+  }
+
+  .contenu :global(.bouton-fonce) {
+    display: inline-block;
+    margin: 0.5rem 0 1rem;
+  }
+
+  @media (max-width: 800px) {
+    .entete {
+      grid-template-columns: 1fr;
+    }
+
+    .entete :global(.couverture) {
+      max-height: 20rem;
+      justify-self: center;
+    }
+  }
+</style>

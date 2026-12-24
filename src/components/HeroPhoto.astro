@@ -16,6 +16,8 @@ interface Props {
 }
 
 const { titre, image, imageAlt = '', lienLabel, lienHref, lien2Label, lien2Href } = Astro.props;
+// Lien vers un autre site (formulaire d'inscription…) : nouvel onglet, signalé aux lecteurs d'écran
+const externe = (href?: string) => !!href && /^https?:\/\//.test(href);
 ---
 
 <section class:list={["hero-photo", { "sans-photo motif": !image }]}>
@@ -34,7 +36,9 @@ const { titre, image, imageAlt = '', lienLabel, lienHref, lien2Label, lien2Href 
     <div class="hero-photo-intro"><slot /></div>
     {(lienLabel || lien2Label) && (
       <div class="boutons">
-        {lienLabel && lienHref && <a href={lienHref} class="bouton-fonce">{lienLabel}</a>}
+        {lienLabel && lienHref && (externe(lienHref)
+          ? <a href={lienHref} class="bouton-fonce" target="_blank" rel="noopener">{lienLabel}<span class="sr-only"> (nouvel onglet)</span></a>
+          : <a href={lienHref} class="bouton-fonce">{lienLabel}</a>)}
         {lien2Label && lien2Href && <a href={lien2Href} class="bouton-clair">{lien2Label}</a>}
       </div>
     )}

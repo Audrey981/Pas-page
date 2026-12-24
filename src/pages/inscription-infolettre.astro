@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroPhoto from '../components/HeroPhoto.astro';
+import BlocTexte from '../components/BlocTexte.astro';
+import { filAriane } from '../utils/schema.ts';
+
+// Formulaire d'inscription hébergé par Brevo (aucun script de Brevo sur le site)
+const formulaire = 'https://b5afa945.sibforms.com/serve/MUIFAEUDaeZFOfyH75RMfJSePCDZwc234-hX8BN9kRgqvxHe0-PRswsY2n5AgJilbzdrUybNLB9i-jodN1579z7crpFgfGNIubjV286WLW5BSBZU6OU_MHwqqWiyi0z3fWT2me2NAfyhhpGm_cNUwvyMf-Y-efaHuwBpDTNP9RoaFXlxi0hlK2Sd8ov1UEfkf6R8K7yp5kx7Dl_32A==';
+const chemin = 'inscription-infolettre';
+---
+
+<BaseLayout
+  title="Inscription à l'Infolettre Pas à page"
+  description="Recevez des conseils concrets en création web, SEO et sobriété numérique. Une infolettre utile, sans spam, pour transformer votre présence digitale."
+  canonical={`/${chemin}`}
+  schema={[filAriane("Inscription à l'infolettre", chemin)]}
+>
+  <HeroPhoto titre="Infolettre Pas à pas" lienLabel="Je commence le parcours" lienHref={formulaire}>
+    <Fragment slot="titre">Infolettre Pas à pas <span class="h1-suite">La newsletter de Pas à page pour une présence en ligne plus claire et plus visible</span></Fragment>
+    <p><strong>Faites le point sur votre présence en ligne, pas à pas.</strong></p>
+    <p>Votre activité mérite d'être comprise, trouvée et choisie. Pourtant, entre le site internet, la fiche Google, les réseaux sociaux, les textes à rédiger et le quotidien de votre entreprise, il n'est pas toujours facile de savoir par quoi commencer.</p>
+    <p>Je vous propose un court parcours par e-mail pour remettre les choses dans l'ordre, sans jargon et sans avoir besoin de tout refaire.</p>
+  </HeroPhoto>
+
+  <div class="fond-alterne">
+    <BlocTexte titre="Cinq e-mails pour y voir plus clair">
+      <p>En vous inscrivant, vous recevrez une série de cinq e-mails conçus pour vous aider à faire le point sur votre présence en ligne.</p>
+      <p>Au fil de ce parcours, nous verrons notamment comment :</p>
+      <ul>
+        <li>identifier ce qui doit être clair en priorité pour vos futurs clients ;</li>
+        <li>repérer les points qui peuvent freiner la confiance ou la prise de contact ;</li>
+        <li>mieux comprendre ce qui aide une activité locale à être trouvée ;</li>
+        <li>choisir une prochaine action réaliste, plutôt que vouloir tout améliorer d'un coup ;</li>
+        <li>savoir à quel moment il est pertinent de se faire accompagner.</li>
+      </ul>
+      <p>Ni recettes toutes faites ni formation technique, vous découvrirez des repères pour poser un regard plus clair sur votre communication et avancer avec davantage de confiance.</p>
+      <p><a href={formulaire} class="bouton-fonce" target="_blank" rel="noopener">Je reçois le guide et les 5 e-mails<span class="sr-only"> (nouvel onglet)</span></a></p>
+    </BlocTexte>
+  </div>
+
+  <BlocTexte titre="À qui s'adresse cette infolettre ?">
+    <p>Ce parcours est fait pour vous si vous êtes artisan, commerçant, indépendant ou à la tête d'une petite entreprise et que vous vous reconnaissez dans l'une de ces situations :</p>
+    <ul>
+      <li>Vous avez déjà une présence en ligne, mais vous ne savez pas vraiment si elle vous aide.</li>
+      <li>Votre site, vos textes ou votre fiche établissement ne reflètent plus tout à fait votre activité.</li>
+      <li>Vous aimeriez être plus facilement trouvé près de chez vous, mais ne savez pas quelle action mener en priorité.</li>
+      <li>Vous avez un projet de site ou de communication, mais il vous manque une vision claire avant de vous lancer.</li>
+    </ul>
+    <h3>Comment cela se passe ?</h3>
+    <ol>
+      <li>Vous cliquez sur le bouton et renseignez votre adresse e-mail.</li>
+      <li>Vous recevez votre guide gratuit dans le premier e-mail du parcours.</li>
+      <li>Pendant les jours qui suivent, vous recevez cinq e-mails courts, à lire à votre rythme.</li>
+      <li>Vous repartez avec des idées plus claires, quelques pistes d'action et une meilleure compréhension de ce qui peut faire avancer votre visibilité.</li>
+    </ol>
+    <p>Aucun engagement, aucune sollicitation insistante : vous pouvez vous désinscrire simplement à tout moment.</p>
+    <p><a href={formulaire} class="bouton-fonce" target="_blank" rel="noopener">Je commence le parcours<span class="sr-only"> (nouvel onglet)</span></a></p>
+  </BlocTexte>
+</BaseLayout>
+
+<style>
+  .fond-alterne :global(.presentation) {
+    background: var(--color-bg2);
+  }
+</style>

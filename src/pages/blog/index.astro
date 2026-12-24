@@ -1,0 +1,171 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HeroPhoto from '../../components/HeroPhoto.astro';
+import Action from '../../components/Action.astro';
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import { withBase, absoluteUrl } from '../../utils/url.ts';
+import { filAriane } from '../../utils/schema.ts';
+import vallee from '../../images/vallee.webp';
+
+const articles = (await getCollection('blog', ({ data }) => !data.brouillon))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+
+const dateFr = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+const racine = absoluteUrl('');
+
+const schema = [
+  filAriane("Blog", 'blog'),
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "@id": `${racine}/blog/#blog`,
+    "url": `${racine}/blog/`,
+    "name": "Blog Pas à page",
+    "publisher": { "@id": `${racine}/#business` },
+    "blogPost": articles.map((a) => ({ "@id": `${racine}/blog/${a.id}/#article` })),
+  },
+];
+---
+
+<BaseLayout
+  title="Blog - Conseils site web et SEO local près de Redon"
+  description="Découvrez les articles du blog Pas à page : conseils pour créer un site web sobre et efficace, améliorer votre SEO local et clarifier votre visibilité, près de Redon."
+  canonical="/blog"
+  schema={schema}
+>
+  <HeroPhoto titre="Bienvenue sur mon blog !" image={vallee}>
+    <p>Au fil des articles, je partage ici des conseils simples sur la création d'un site web, le référencement naturel, la stratégie de contenu et la rédaction web.</p>
+    <p>Pour que vous puissiez avancer pas à pas, en toute clarté.</p>
+  </HeroPhoto>
+
+  <section class="articles" aria-label="Articles du blog">
+    <ul class="grille">
+      {articles.map((a) => (
+        <li>
+          <article class="carte" data-apparition>
+            <Image src={a.data.image} alt="" widths={[400, 700]} sizes="(max-width: 700px) 90vw, 360px" class="carte-img" />
+            <div class="carte-texte">
+              <p class="date"><time datetime={a.data.date.toISOString().slice(0, 10)}>{dateFr(a.data.date)}</time></p>
+              <h2><a href={withBase(`blog/${a.id}`)} class="carte-lien">{a.data.titre}</a></h2>
+              <p class="resume">{a.data.resume}</p>
+              <span class="lire" aria-hidden="true">Lire l'article →</span>
+            </div>
+          </article>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <Action
+    titre="Envie d'aller plus loin pour votre activité ?"
+    texte="Racontez-moi votre projet. Le premier échange est sans engagement."
+    lienLabel="Échangeons sur votre projet"
+    lienHref={withBase('contact')}
+    motif
+  />
+</BaseLayout>
+
+<style>
+  .articles {
+    background: var(--color-bg2);
+    padding: var(--espace-section) var(--marge-page);
+  }
+
+  .grille {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  /* Toute la carte est cliquable (le lien du titre s'étend sur la carte) */
+  .carte {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    background: var(--color-bg1);
+    border-radius: 0.75rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .carte:hover,
+  .carte:focus-within {
+    transform: translateY(-3px);
+    box-shadow: 0 0.75rem 1.5rem color-mix(in oklab, var(--color-text) 12%, transparent);
+  }
+
+  .carte :global(.carte-img) {
+    width: 100%;
+    height: 13rem;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .carte-texte {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.25rem 1.5rem 1.5rem;
+  }
+
+  .date {
+    margin: 0 0 0.5rem;
+    font-size: var(--text-sm);
+  }
+
+  h2 {
+    margin: 0 0 0.75rem;
+    font-size: var(--text-lg);
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+
+  .carte-lien::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  .carte-lien:focus-visible {
+    outline: none;
+  }
+
+  .carte:has(.carte-lien:focus-visible) {
+    outline: 3px solid var(--color-marque);
+    outline-offset: 3px;
+  }
+
+  .resume {
+    margin: 0 0 1rem;
+    font-size: var(--text-sm);
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .lire {
+    margin-top: auto;
+    font-weight: 600;
+    color: var(--color-marque);
+  }
+
+  @media (max-width: 1000px) {
+    .grille { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 650px) {
+    .grille { grid-template-columns: 1fr; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .carte { transition: none; }
+    .carte:hover, .carte:focus-within { transform: none; }
+  }
+</style>
