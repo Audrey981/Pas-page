@@ -9,6 +9,7 @@ import Action from '../components/Action.astro';
 import { withBase } from '../utils/url.ts';
 import { filAriane, service, faqPage } from '../utils/schema.ts';
 
+import portRedon from '../images/port-redon.webp';
 import palette from '../icons/palette.svg?raw';
 import contacts from '../icons/users.svg?raw';
 import mail from '../icons/mail.svg?raw';
@@ -42,6 +43,7 @@ const schema = [
 >
   <HeroPhoto
     titre="Newsletter pour petite entreprise : gardez le lien avec vos clients"
+    image={portRedon}
     lienLabel="Parlons de votre infolettre"
     lienHref={withBase('contact')}
     lien2Label="Voir le tarif"
