@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroPhoto from '../components/HeroPhoto.astro';
+import Realisation from '../components/Realisation.astro';
+import Action from '../components/Action.astro';
+import { withBase } from '../utils/url.ts';
+import { filAriane } from '../utils/schema.ts';
+
+import cjal from '../images/avis/cjal.webp';
+import natacha from '../images/avis/natacha.webp';
+import pauline from '../images/avis/pauline.webp';
+import msNuisible from '../images/avis/ms-nuisible.webp';
+import francois from '../images/avis/francois.webp';
+
+const chemin = 'realisations';
+---
+
+<BaseLayout
+  title="Réalisations : sites web et fiches Google | Pas à page"
+  description="Sites vitrines et fiches Google pour artisans et indépendants : CJAL Multiservices à Massérac, Natacha Boxe Thérapie à Saumur, Pauline Rébufat céramiste…"
+  canonical={`/${chemin}`}
+  schema={[filAriane("Réalisations", chemin)]}
+>
+  <HeroPhoto
+    titre="Réalisations : sites web et visibilité locale pour artisans et indépendants"
+    lienLabel="Demander un devis"
+    lienHref={withBase('contact')}
+  >
+    <Fragment slot="titre">Réalisations <span class="h1-suite">Sites web et visibilité locale pour artisans et indépendants</span></Fragment>
+    <p>Des sites sobres et des fiches Google soignées, pour des professionnels qui ont un vrai savoir-faire. Voici quelques-uns des chemins tracés ensemble.</p>
+  </HeroPhoto>
+
+  <Realisation
+    type="Site vitrine"
+    titre="CJAL Multiservices, artisan multiservices à Massérac"
+    image={cjal}
+    imageAlt="Page d'accueil du site de CJAL Multiservices"
+    citation="Audrey a très bien compris mon activité et a su la traduire avec les bons mots dans un site qui me correspond."
+    auteur="Christophe"
+    liens={[{ label: "Voir le site de CJAL Multiservices", href: "https://cjalmultiservices.fr" }]}
+    fond
+  >
+    <p>Christophe réalise des petits travaux pour les particuliers, les entreprises et les collectivités, à 30 km autour de Massérac.</p>
+    <p>J'ai rédigé ses textes et créé son site, léger et sans cookie, puis sa fiche Google et ses pages sur les réseaux sociaux.</p>
+  </Realisation>
+
+  <Realisation
+    type="Site vitrine"
+    titre="Natacha Boxe Thérapie, à Saumur"
+    image={natacha}
+    imageAlt="Page d'accueil du site de Natacha Boxe Thérapie"
+    citation="Mon site reflète mon image : il est simple, intuitif, authentique et accueillant."
+    auteur="Natacha"
+    liens={[
+      { label: "Voir le site de Natacha", href: "https://www.natacha-boxetherapie.fr" },
+      { label: "Lire l'étude de cas", href: withBase('blog/developper-sa-visibilite-en-ligne-cas-natacha') },
+    ]}
+    inverse
+  >
+    <p>Natacha accompagne les personnes par la boxe thérapie. Son site devait refléter une approche humaine et bienveillante.</p>
+    <p>J'ai créé son site et sa fiche Google, en partant de son activité et de ses valeurs. Je travaille aussi à distance.</p>
+  </Realisation>
+
+  <Realisation
+    type="Site vitrine"
+    titre="Pauline Rébufat Créations Céramiques, Pays de Retz"
+    image={pauline}
+    imageAlt="Page d'accueil du site de Pauline Rébufat Créations Céramiques"
+    citation="J'ai beaucoup apprécié l'accompagnement d'Audrey, très attentive et rigoureuse. Je suis très contente du site et du suivi sur les réseaux sociaux."
+    auteur="Pauline"
+    liens={[{ label: "Voir le site de Pauline", href: "https://paulinerebufat.fr" }]}
+    fond
+  >
+    <p>Pauline est céramiste. Il lui fallait un site pour présenter ses créations, à son image.</p>
+    <p>J'ai créé son site, puis je l'ai accompagnée sur les réseaux sociaux.</p>
+  </Realisation>
+
+  <Realisation
+    type="Diagnostic de fiche Google"
+    titre="MS Nuisible 35, en Ille-et-Vilaine"
+    image={msNuisible}
+    imageAlt="Fiche Google de MS Nuisible 35"
+    citation="Audrey a su trouver ce qui bloquait sur la fiche et m'a donné de nombreux conseils avec un rapport détaillé."
+    auteur="Sébastien Morice"
+    inverse
+  >
+    <p>Sébastien avait un problème sur sa fiche Google, sans savoir d'où il venait.</p>
+    <p>J'ai trouvé ce qui bloquait et je lui ai remis un rapport détaillé, avec mes conseils. C'est le principe de l'<a href={withBase('offre-seo-local')}>audit SEO</a>.</p>
+  </Realisation>
+
+  <Realisation
+    type="Fiche Google"
+    titre="François Joly, mandataire immobilier IAD"
+    image={francois}
+    imageAlt="Fiche Google de François Joly, mandataire IAD"
+    citation="Très réactive, à l'écoute et de très bon conseils, pour développer son activité et être encore plus visible."
+    auteur="François Joly"
+    fond
+  >
+    <p>François voulait être plus visible auprès des personnes qui cherchent un mandataire près de chez elles.</p>
+    <p>J'ai optimisé sa fiche Google et je l'ai conseillé pour la faire vivre. C'est le cœur de l'offre <a href={withBase('offre-premiers-pas')}>Premiers pas</a>.</p>
+  </Realisation>
+
+  <Action
+    titre="Et si votre activité était la prochaine ?"
+    texte="Site vitrine, audit SEO, fiche Google ou infolettre : racontez-moi votre projet. Le premier échange est sans engagement."
+    lienLabel="Demander un devis"
+    lienHref={withBase('contact')}
+    motif
+  />
+</BaseLayout>
