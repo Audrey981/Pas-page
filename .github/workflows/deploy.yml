@@ -63,8 +63,7 @@ jobs:
   # ── Production (OVH, branche master) ──
   production:
     needs: controles
-    # Première mise en ligne : refonte-astro est aussi envoyée, en attendant sa fusion dans master.
-    if: vars.DEPLOIEMENT == 'true' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/refonte-astro' || github.event_name == 'workflow_dispatch')
+    if: vars.DEPLOIEMENT == 'true' && (github.ref == 'refs/heads/master' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     steps:
       - name: Récupération du code
