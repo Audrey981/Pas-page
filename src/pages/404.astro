@@ -6,7 +6,7 @@ import { siteConfig } from '../config/site.ts';
 import logoIcone from '../images/logo.svg';
 
 // Raccourcis pour retrouver son chemin : les pages principales du menu, sauf l'accueil
-const raccourcis = siteConfig.navigation.filter((l) => l.href !== '');
+const raccourcis = siteConfig.navigation.flatMap((l) => l.sousMenu ?? [l]).filter((l) => l.href !== '');
 ---
 
 <BaseLayout

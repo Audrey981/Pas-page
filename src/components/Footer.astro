@@ -18,7 +18,10 @@ interface Props {
 }
 
 const {
-  liens = siteConfig.navigation.map((l) => ({ ...l, href: withBase(l.href) })),
+  // Les sous-menus sont mis à plat : chaque offre a son lien dans le pied de page
+  liens = siteConfig.navigation
+    .flatMap((l) => l.sousMenu ?? [l])
+    .map((l) => ({ ...l, href: withBase(l.href) })),
   liensLegaux = [
     { label: "Mentions légales", href: withBase('mentions-legales') },
     { label: "Politique de confidentialité", href: withBase('politique-de-confidentialite') },

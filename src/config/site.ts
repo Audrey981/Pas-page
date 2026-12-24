@@ -24,6 +24,15 @@ export const hebergeurs = {
   },
 } as const;
 
+export type LienNavigation = {
+  label: string;
+  href: string;
+  court?: string;
+  accent?: boolean;
+  external?: boolean;
+  sousMenu?: { label: string; href: string }[];
+};
+
 export const siteConfig = {
   // Identité
   name: "Pas à page",
@@ -66,17 +75,21 @@ export const siteConfig = {
   // « court » : intitulé raccourci pour le menu horizontal de l'en-tête (le menu mobile et le pied
   //   de page gardent le label complet). « accent: true » : lien mis en avant (pastille).
   // « Accueil » n'apparaît pas dans le menu de l'en-tête : le logo ramène à l'accueil.
+  // « sousMenu » : liens regroupés sous un intitulé (menu déroulant sur ordinateur, liste en retrait
+  //   sur mobile, liens à plat dans le pied de page).
   navigation: [
     { label: "Accueil", href: "" },
-    { label: "Création de site vitrine", court: "Site vitrine", href: "creation-site-web-redon" },
-    { label: "Audit SEO local", court: "Audit SEO", href: "offre-seo-local" },
-    { label: "Premiers pas sur les réseaux", court: "Premiers pas", href: "offre-premiers-pas" },
-    { label: "Infolettre", href: "newsletter-entreprise" },
+    { label: "Mes offres", href: "", sousMenu: [
+      { label: "Création de site vitrine", href: "creation-site-web-redon" },
+      { label: "Audit SEO local", href: "offre-seo-local" },
+      { label: "Premiers pas sur les réseaux", href: "offre-premiers-pas" },
+      { label: "Infolettre", href: "newsletter-entreprise" },
+    ] },
     { label: "Réalisations", href: "realisations" },
     { label: "Blog", href: "blog" },
     { label: "À propos", href: "a-propos" },
     { label: "Contact", href: "contact", accent: true },
-  ] as { label: string; href: string; court?: string; accent?: boolean; external?: boolean }[],
+  ] as LienNavigation[],
 
   // Pages légales en plus de mentions légales et confidentialité (pied de page), ex. :
   //   { label: "CGV", href: "cgv" }   (gabarit : src/components/Cgv.astro, exemple : src/pages/cgv.astro)

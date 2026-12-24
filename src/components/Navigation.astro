@@ -3,6 +3,7 @@ import { withBase } from '../utils/url.ts';
 import { siteConfig } from '../config/site.ts';
 interface Lien {
   label: string;
+  sousMenu?: { label: string; href: string }[];
   /** Intitulé raccourci pour le menu horizontal (sinon label) */
   court?: string;
   href: string;
@@ -17,18 +18,37 @@ interface Props {
 const {
   // Sans « Accueil » (href vide) : le logo ramène déjà à l'accueil
   liens = siteConfig.navigation
-    .filter((l) => l.href !== '')
-    .map((l) => ({ ...l, href: withBase(l.href) }))
+    .filter((l) => l.href !== '' || l.sousMenu)
+    .map((l) => ({
+      ...l,
+      href: withBase(l.href),
+      sousMenu: l.sousMenu?.map((e) => ({ ...e, href: withBase(e.href) })),
+    }))
 } = Astro.props;
+
+const chemin = Astro.url.pathname;
 ---
 
 <nav class="nav" aria-label="Navigation principale">
   <ul class="desktop-links">
-    {liens.map((lien) => (
+    {liens.map((lien) => lien.sousMenu ? (
+      <li>
+        <!-- Menu déroulant sans JavaScript (details/summary) ; le script ferme le menu au clic ailleurs ou avec Échap -->
+        <details class="sous-menu">
+          <summary class:list={{ actif: lien.sousMenu.some((e) => e.href === chemin) }}>{lien.court ?? lien.label}</summary>
+          <ul>
+            {lien.sousMenu.map((e) => (
+              <li><a href={e.href} aria-current={e.href === chemin ? 'page' : undefined}>{e.label}</a></li>
+            ))}
+          </ul>
+        </details>
+      </li>
+    ) : (
       <li>
         <a
           class={lien.accent ? "lien-accent" : undefined}
           href={lien.href}
+          aria-current={lien.href === chemin ? 'page' : undefined}
           target={lien.external ? "_blank" : undefined}
           rel={lien.external ? "noopener noreferrer" : undefined}
         >
@@ -51,7 +71,16 @@ const {
   </button>
 
   <ul id="mobile-menu-panel" class="mobile-panel" hidden>
-    {liens.map((lien) => (
+    {liens.map((lien) => lien.sousMenu ? (
+      <li class="groupe">
+        <span class="groupe-titre">{lien.label}</span>
+        <ul>
+          {lien.sousMenu.map((e) => (
+            <li><a href={e.href} aria-current={e.href === chemin ? 'page' : undefined}>{e.label}</a></li>
+          ))}
+        </ul>
+      </li>
+    ) : (
       <li>
         <a
           class={lien.accent ? "lien-accent" : undefined}
@@ -68,6 +97,18 @@ const {
 
 <script>
   import "../scripts/menu.js";
+
+  // Menu déroulant : se ferme au clic en dehors et avec la touche Échap
+  const sousMenus = document.querySelectorAll<HTMLDetailsElement>('.sous-menu');
+  document.addEventListener('click', (e) => {
+    sousMenus.forEach((d) => { if (!d.contains(e.target as Node)) d.open = false; });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    sousMenus.forEach((d) => {
+      if (d.open) { d.open = false; d.querySelector('summary')?.focus(); }
+    });
+  });
 </script>
 
 
@@ -133,6 +174,89 @@ const {
 .mobile-panel a.lien-accent {
   color: var(--color-text-titre);
   font-weight: 600;
+}
+
+/* Menu déroulant (ordinateur) */
+.sous-menu {
+  position: relative;
+}
+
+.sous-menu summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+  white-space: nowrap;
+}
+
+.sous-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Petit chevron qui se retourne à l'ouverture */
+.sous-menu summary::after {
+  content: "";
+  width: 0.4em;
+  height: 0.4em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-0.15em) rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.sous-menu[open] summary::after {
+  transform: translateY(0.1em) rotate(-135deg);
+}
+
+.sous-menu summary:hover,
+.sous-menu summary:focus-visible {
+  color: var(--color-text-titre);
+}
+
+.sous-menu ul {
+  position: absolute;
+  top: 100%;
+  left: -1rem;
+  z-index: 30;
+  min-width: 17rem;
+  margin: 0;
+  padding: 0.5rem 0;
+  list-style: none;
+  background: var(--color-bg1);
+  border: 1px solid color-mix(in oklch, var(--color-marque) 25%, transparent);
+  border-radius: 0.9rem;
+  box-shadow: 0 10px 20px rgba(60, 40, 10, 0.08);
+}
+
+.sous-menu ul a {
+  display: flex;
+  padding: 0.25rem 1rem;
+}
+
+.desktop-links a[aria-current="page"],
+.sous-menu summary.actif,
+.mobile-panel a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: var(--color-marque);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+
+/* Groupe d'offres dans le menu mobile : intitulé puis liens en retrait */
+.groupe-titre {
+  display: block;
+  padding-top: 0.35rem;
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.groupe ul {
+  margin: 0;
+  padding: 0 0 0 0.9rem;
+  list-style: none;
+  border-left: 2px solid color-mix(in oklch, var(--color-marque) 35%, transparent);
 }
 
 /* Desktop par défaut */
