@@ -1,39 +1,41 @@
-# Déploiement de la préproduction sur GitHub Pages à chaque push sur main.
-# Activer dans le dépôt : Settings → Pages → Source : « GitHub Actions ».
-# Le site y est marqué « noindex » (PUBLIC_NOINDEX=true) : seule la version
-# hébergée chez OVH / Amen doit être indexée par les moteurs de recherche.
-name: Déploiement GitHub Pages
+# Construction, contrôles et mise en ligne de pasapage.fr chez OVH.
+#
+# - À chaque push (toutes branches) : le site est construit et contrôlé (ressources externes,
+#   SEO, sécurité, accessibilité WCAG 2.2 AA). Si un contrôle échoue, rien n'est mis en ligne.
+# - Sur master uniquement, et seulement une fois activé, le site est envoyé chez OVH en SFTP.
+#
+# Activation (Settings → Secrets and variables → Actions) :
+#     Variables : DEPLOIEMENT = true
+#                 FTP_HOST (ex. ssh.cluster0XX.hosting.ovh.net), FTP_DIR (ex. www)
+#                 FTP_PROTOCOL = sftp (par défaut) ou ftps
+#     Secrets :   FTP_USER, FTP_PASSWORD (identifiants SFTP de l'hébergement OVH)
+# Les identifiants ne sont jamais écrits dans le dépôt : uniquement dans les secrets GitHub.
+name: Construction et mise en ligne
 
 on:
   push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: true
+  group: deploiement-${{ github.ref }}
+  cancel-in-progress: false
 
 env:
   ASTRO_TELEMETRY_DISABLED: 1
 
 jobs:
-  build:
+  # ── Contrôles (avant tout envoi) ──
+  controles:
     runs-on: ubuntu-latest
     steps:
       - name: Récupération du code
-        uses: actions/checkout@v4
-
-      - name: Configuration de Pages
-        id: pages
-        uses: actions/configure-pages@v5
+        uses: actions/checkout@v7
 
       - name: Installation de Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -42,26 +44,77 @@ jobs:
         run: npm ci
 
       - name: Compilation
-        run: npm run build:github
-        env:
-          # « /nom-du-depot » pour un site de projet, vide pour un site utilisateur
-          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: npm run build
 
-      - name: Contrôle (aucune ressource externe, aucun traceur)
-        run: npm run check-externes
+      - name: Ressources externes, SEO et sécurité
+        run: |
+          npm run check-externes
+          npm run check-seo
+          npm run check-securite
 
-      - name: Envoi du site
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
+      - name: Installation du navigateur de test
+        run: npx playwright install --with-deps chromium
 
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      - name: Accessibilité (WCAG 2.2 AA, ordinateur et mobile)
+        run: npm run check-accessibilite
+
+  # ── Production (OVH, branche master) ──
+  production:
+    needs: controles
+    if: vars.DEPLOIEMENT == 'true' && github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
-    needs: build
     steps:
-      - name: Publication
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Récupération du code
+        uses: actions/checkout@v7
+
+      - name: Installation de Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Installation des dépendances
+        run: npm ci
+
+      - name: Compilation
+        run: npm run build
+
+      - name: Contrôles (ressources externes, SEO)
+        run: |
+          npm run check-externes
+          npm run check-seo
+
+      - name: Installation de lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: Envoi chez l'hébergeur
+        env:
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_HOST: ${{ vars.FTP_HOST }}
+          FTP_DIR: ${{ vars.FTP_DIR }}
+          FTP_PROTOCOL: ${{ vars.FTP_PROTOCOL || 'sftp' }}
+        run: |
+          set -euo pipefail
+          if [ -z "$FTP_HOST" ] || [ -z "$FTP_USER" ] || [ -z "$LFTP_PASSWORD" ] || [ -z "$FTP_DIR" ]; then
+            echo "::error::Réglages incomplets (FTP_HOST, FTP_DIR, FTP_USER, FTP_PASSWORD)"; exit 1
+          fi
+          if [ "$FTP_PROTOCOL" = "ftps" ]; then
+            URL="ftp://$FTP_HOST"
+            REGLAGES="set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate yes;"
+          else
+            URL="sftp://$FTP_HOST"
+            mkdir -p ~/.ssh && ssh-keyscan -H "$FTP_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+            REGLAGES="set sftp:auto-confirm no;"
+          fi
+          # Le mot de passe est lu dans LFTP_PASSWORD (--env-password) : il n'apparaît ni dans
+          # la commande ni dans les journaux. --delete retire les anciens fichiers du site,
+          # sauf les dossiers propres à l'hébergeur (.well-known, cgi-bin…).
+          lftp --env-password -u "$FTP_USER" "$URL" -e "
+            $REGLAGES
+            set net:max-retries 3; set net:timeout 30;
+            mirror --reverse --delete --verbose=1 --parallel=4 \
+              --exclude-glob .well-known/ --exclude-glob cgi-bin/ --exclude-glob .ftpquota \
+              --exclude-glob .user.ini --exclude-glob error_log \
+              dist/ $FTP_DIR/;
+            bye"

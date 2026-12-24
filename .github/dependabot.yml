@@ -1,0 +1,15 @@
+# Mises à jour automatiques : une pull request par semaine si une dépendance npm
+# ou une action GitHub a une nouvelle version (correctifs de sécurité en priorité).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      dependances:
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

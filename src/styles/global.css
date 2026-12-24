@@ -8,6 +8,7 @@
   /* Charte du site. Vérifier le contraste des titres et des boutons sur fond blanc
      (4,5:1 minimum) : prendre une version plus foncée de la couleur de marque si besoin. */
   --color-marque: #aa5757;           /* vieux rose : liserés, accents (4,6:1 sur le crème) */
+  --color-marque-texte: #9c4e4e;     /* vieux rose un peu plus soutenu pour du texte sur le crème soutenu (4,7:1) */
   --color-bg1: #fef5eb;              /* crème */
   --color-bg2: #f3e6da;              /* crème plus soutenu : fonds alternés, pied de page */
   --color-text: #250933;             /* violet foncé */
