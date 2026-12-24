@@ -125,6 +125,43 @@ if (commande.action === 'lire') {
   console.log(`${toutes.length} pages examinées`)
   fs.writeFileSync('sortie-storyblok/liens.txt', `Pages examinées : ${toutes.map((s) => s.full_slug).join(', ')}\n\n` + lignes.join('\n') + '\n')
   lignes.forEach((l) => console.log(l))
+} else if (commande.action === 'nettoyer') {
+  // Fin de la refonte : remet dans le brouillon le contenu PUBLIÉ de chaque page (la version en ligne
+  // ne change pas, rien n'est publié), puis supprime les pages créées pendant la refonte et jamais publiées.
+  // Aucun contenu n'est écrit dans la sortie (dépôt public) : seulement un compte rendu.
+  // commande : { restaurer: [slugs], supprimer: [slugs], creeesApres: "2026-12-22" }
+  const cles = (await api('/api_keys')).api_keys || []
+  const jeton = (cles.find((k) => k.access === 'public') || cles.find((k) => k.access === 'private'))?.token
+  if (!jeton) throw new Error('Aucune clé de lecture trouvée dans l\'espace')
+  async function publiee(id) {
+    for (const hote of ['api.storyblok.com', 'api-eu.storyblok.com']) {
+      const r = await fetch(`https://${hote}/v2/cdn/stories/${id}?version=published&token=${jeton}&cv=${Date.now()}`)
+      if (r.ok) return (await r.json()).story
+    }
+    throw new Error(`Version publiée introuvable pour la page ${id}`)
+  }
+  const rapport = []
+  for (const slug of commande.restaurer) {
+    const story = await storyParSlug(slug)
+    if (!story.published) throw new Error(`${slug} n'est pas publiée : rien à restaurer`)
+    if (!story.unpublished_changes) { rapport.push(`${slug} : déjà identique à la version publiée`); continue }
+    const pub = await publiee(story.id)
+    if (pub.content?._uid !== story.content?._uid && pub.content?.component !== story.content?.component) throw new Error(`${slug} : contenu publié inattendu`)
+    await api(`/stories/${story.id}`, { method: 'PUT', body: JSON.stringify({ story: { content: pub.content }, force_update: 1 }) })
+    const relue = (await api(`/stories/${story.id}`)).story
+    const identique = JSON.stringify(relue.content) === JSON.stringify(pub.content)
+    rapport.push(`${slug} : brouillon remis à la version publiée du ${String(story.published_at).slice(0, 10)}${identique ? '' : ' (à vérifier : différences de forme)'}`)
+  }
+  for (const slug of commande.supprimer) {
+    const liste = await api(`/stories?with_slug=${encodeURIComponent(slug)}`)
+    if (!liste.stories?.length) { rapport.push(`${slug} : déjà absente`); continue }
+    const story = (await api(`/stories/${liste.stories[0].id}`)).story
+    if (story.published || story.published_at || story.first_published_at) throw new Error(`${slug} a déjà été publiée : suppression refusée`)
+    if (story.created_at < commande.creeesApres) throw new Error(`${slug} existait avant la refonte : suppression refusée`)
+    await api(`/stories/${story.id}`, { method: 'DELETE' })
+    rapport.push(`${slug} : page de la refonte (jamais publiée) supprimée`)
+  }
+  rapport.forEach((l) => console.log(l))
 } else if (commande.action === 'relier') {
   // Fait pointer les liens internes vers les nouvelles pages (brouillons seulement).
   // commande : { slugs: [...pages à corriger], correspondances: { ancien: nouveau } }

@@ -5,9 +5,8 @@
 # Le jeton Storyblok est lu dans le secret STORYBLOK_TOKEN (jamais écrit dans le dépôt).
 name: Aperçu de la refonte
 
+# Désactivé à la fin de la refonte (le nouveau site est en ligne) : lancement manuel seulement.
 on:
-  push:
-    branches: [refonte]
   workflow_dispatch:
 
 permissions:

@@ -1,3 +1,21 @@
 {
-  "action": "exporter"
+ "action": "nettoyer",
+ "restaurer": [
+  "home",
+  "creation-site-web-redon",
+  "offre-seo-local",
+  "offre-premiers-pas",
+  "blog/avantage-creation-site-web-professionnel",
+  "blog/bilan-fin-annee",
+  "blog/communication-digitale-par-ou-commencer-",
+  "blog/developper-sa-visibilite-en-ligne-cas-natacha",
+  "blog/newsletter-petite-entreprise",
+  "blog/numerique-responsable",
+  "blog/optimiser-fiche-google"
+ ],
+ "supprimer": [
+  "newsletter-entreprise",
+  "realisations"
+ ],
+ "creeesApres": "2026-12-22"
 }
