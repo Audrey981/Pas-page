@@ -1,0 +1,121 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroPhoto from '../components/HeroPhoto.astro';
+import BlocTexte from '../components/BlocTexte.astro';
+import Atouts from '../components/Atouts.astro';
+import Etapes from '../components/Etapes.astro';
+import QuestionsFrequentes from '../components/QuestionsFrequentes.astro';
+import Action from '../components/Action.astro';
+import { withBase } from '../utils/url.ts';
+import { filAriane, service, faqPage } from '../utils/schema.ts';
+
+import palette from '../icons/palette.svg?raw';
+import contacts from '../icons/users.svg?raw';
+import mail from '../icons/mail.svg?raw';
+import rgpd from '../icons/shield-check.svg?raw';
+
+const chemin = 'newsletter-entreprise';
+const description = "Une infolettre à votre image pour garder le lien avec vos clients : mise en place 300 €, puis 100 € par numéro, rédigé et envoyé pour vous. Sans engagement.";
+
+const faq = [
+  { question: "Combien coûte une infolettre ?", reponse: "300 € pour la mise en place, une seule fois, puis 100 € par numéro. TVA non applicable, art. 293 B du CGI." },
+  { question: "Suis-je engagé sur plusieurs numéros ?", reponse: "Non. Vous commandez chaque numéro quand vous en avez besoin." },
+  { question: "À qui appartient ma liste de contacts ?", reponse: "À vous. Le compte Brevo est à votre nom : vous gardez votre liste et vos infolettres, même si nous arrêtons de travailler ensemble." },
+  { question: "Je n'ai pas encore de liste, est-ce un problème ?", reponse: "Non. Le formulaire d'inscription sur votre site, en boutique ou dans vos échanges avec vos clients permet de la construire petit à petit." },
+  { question: "Mon site n'a pas été fait par vous, est-ce possible ?", reponse: "Oui. Je vous fournis le formulaire d'inscription, et votre prestataire peut l'ajouter à votre site." },
+  { question: "Est-ce conforme au RGPD ?", reponse: "Oui. Vos contacts donnent leur accord pour recevoir l'infolettre, et chaque envoi contient un lien de désinscription." },
+  { question: "À quelle fréquence envoyer une infolettre ?", reponse: "Pour une petite entreprise, une par mois ou une par saison suffit. Mieux vaut une infolettre utile de temps en temps que des messages trop fréquents." },
+];
+
+const schema = [
+  filAriane("Newsletter pour petite entreprise", chemin),
+  service("Infolettre pour petite entreprise", chemin, description),
+  faqPage(chemin, faq),
+];
+---
+
+<BaseLayout
+  title="Newsletter pour petite entreprise près de Redon | Pas à page"
+  description={description}
+  canonical={`/${chemin}`}
+  schema={schema}
+>
+  <HeroPhoto
+    titre="Newsletter pour petite entreprise : gardez le lien avec vos clients"
+    lienLabel="Parlons de votre infolettre"
+    lienHref={withBase('contact')}
+    lien2Label="Voir le tarif"
+    lien2Href="#tarif"
+  >
+    <Fragment slot="titre">Newsletter pour petite entreprise <span class="h1-suite">Gardez le lien avec vos clients</span></Fragment>
+    <p>Une infolettre à votre image, rédigée et envoyée pour vous. Vos clients pensent à vous au bon moment, sans que vous y passiez vos soirées.</p>
+    <p><strong>300 € la mise en place, puis 100 € par numéro</strong>, sans engagement</p>
+  </HeroPhoto>
+
+  <div class="fond-alterne">
+    <BlocTexte titre="Vos clients vous apprécient, encore faut-il qu'ils pensent à vous">
+      <p>Un client satisfait ne revient pas toujours, simplement parce qu'il vous a oublié. Une infolettre régulière lui rappelle votre savoir-faire, vos nouveautés et vos disponibilités, directement dans sa boîte mail.</p>
+      <p>Contrairement aux réseaux sociaux, <strong>votre liste de contacts vous appartient</strong> : aucun algorithme ne décide qui voit votre message.</p>
+      <h3>On est faits pour travailler ensemble si :</h3>
+      <ul>
+        <li>vous avez des clients fidèles, ou que vous aimeriez fidéliser ;</li>
+        <li>vous avez des nouvelles à partager : saison, nouveautés, chantiers, conseils ;</li>
+        <li>vous n'avez ni le temps ni l'envie d'écrire et de mettre en page vous-même.</li>
+      </ul>
+      <h3>Je ne suis sans doute pas la bonne personne si :</h3>
+      <ul>
+        <li>vous voulez envoyer des promotions chaque semaine à des milliers d'adresses ;</li>
+        <li>vous voulez acheter des fichiers d'adresses : je travaille uniquement avec des contacts qui ont choisi de vous lire.</li>
+      </ul>
+    </BlocTexte>
+  </div>
+
+  <Atouts
+    titre="La mise en place : 300 €"
+    intro="Une fois pour toutes. Je crée votre compte Brevo <strong>à votre nom</strong> : votre liste et vos infolettres vous appartiennent, et vous pouvez partir quand vous voulez."
+    atouts={[
+      { icone: palette, titre: "Un modèle d'infolettre à vos couleurs" },
+      { icone: contacts, titre: "Votre liste de contacts importée" },
+      { icone: mail, titre: "Un formulaire d'inscription sur votre site" },
+      { icone: rgpd, titre: "Les règles du RGPD respectées", texte: "Consentement et désinscription." },
+    ]}
+  />
+
+  <Etapes
+    titre="Chaque numéro : 100 €"
+    intro="Vous commandez un numéro quand vous en avez besoin, sans abonnement. Le bon rythme pour une petite entreprise : une par mois, ou une par saison."
+    etapes={[
+      { titre: "Vous me donnez vos nouvelles", texte: "Quelques lignes, des photos, une date : ce que vous voulez partager avec vos clients." },
+      { titre: "Je rédige et je mets en page", texte: "Un texte clair et chaleureux, à votre image, dans votre modèle." },
+      { titre: "Vous validez", texte: "Vous relisez et vous ajustez si besoin. Rien n'est envoyé sans votre accord." },
+      { titre: "J'envoie", texte: "Votre infolettre part à vos contacts. Vous gardez une trace de chaque envoi dans votre compte." },
+    ]}
+  />
+
+  <div id="tarif">
+    <BlocTexte titre="Combien coûte une infolettre ?" boutonTexte="Parlons de votre infolettre" boutonLien={withBase('contact')}>
+      <p><strong>Mise en place : 300 €</strong>, une seule fois.</p>
+      <p><strong>Chaque numéro : 100 €</strong>, rédaction, mise en page et envoi compris. Sans engagement : vous commandez à l'unité.<br /><em>TVA non applicable, art. 293 B du CGI.</em></p>
+      <p>L'outil d'envoi, Brevo, est gratuit jusqu'à 300 envois par jour, ce qui suffit à la plupart des petites entreprises.</p>
+      <h3>Un exemple ? Mon infolettre</h3>
+      <p>J'envoie moi-même une infolettre à mes abonnés, avec le même outil et la même méthode. <a href={withBase('inscription-infolettre')}>Inscrivez-vous</a> pour voir à quoi elle ressemble.</p>
+      <p>Et pour aller plus loin, lisez mon article : <a href={withBase('blog/newsletter-petite-entreprise')}>pourquoi créer une newsletter pour votre petite entreprise</a>.</p>
+    </BlocTexte>
+  </div>
+
+  <QuestionsFrequentes titre="Vos questions sur l'infolettre" questions={faq} />
+
+  <Action
+    titre="Parlons de votre infolettre"
+    texte="Racontez-moi votre activité et ce que vous aimeriez partager avec vos clients. Le premier échange est sans engagement."
+    lienLabel="Parlons de votre infolettre"
+    lienHref={withBase('contact')}
+    motif
+  />
+</BaseLayout>
+
+<style>
+  .fond-alterne :global(.presentation) {
+    background: var(--color-bg2);
+  }
+</style>

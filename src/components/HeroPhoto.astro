@@ -7,7 +7,7 @@ import type { ImageMetadata } from 'astro';
 
 interface Props {
   titre: string;
-  image: ImageMetadata;
+  image?: ImageMetadata; // sans photo : fond crème avec le motif de la charte
   imageAlt?: string;     // vide si la photo est décorative
   lienLabel?: string;
   lienHref?: string;
@@ -18,8 +18,8 @@ interface Props {
 const { titre, image, imageAlt = '', lienLabel, lienHref, lien2Label, lien2Href } = Astro.props;
 ---
 
-<section class="hero-photo">
-  <Image
+<section class:list={["hero-photo", { "sans-photo motif": !image }]}>
+  {image && <Image
     src={image}
     alt={imageAlt}
     widths={[640, 1024, 1440, 1920]}
@@ -27,8 +27,8 @@ const { titre, image, imageAlt = '', lienLabel, lienHref, lien2Label, lien2Href 
     loading="eager"
     fetchpriority="high"
     class="hero-photo-img"
-  />
-  <div class="hero-photo-voile" aria-hidden="true"></div>
+  />}
+  {image && <div class="hero-photo-voile" aria-hidden="true"></div>}
   <div class="hero-photo-texte">
     <h1>{Astro.slots.has('titre') ? <slot name="titre" /> : titre}</h1>
     <div class="hero-photo-intro"><slot /></div>
@@ -42,6 +42,11 @@ const { titre, image, imageAlt = '', lienLabel, lienHref, lien2Label, lien2Href 
 </section>
 
 <style>
+/* Variante sans photo : moins haute, fond crème et motif */
+.hero-photo.sans-photo {
+  min-height: 70svh;
+  background-color: var(--color-bg1);
+}
 /* L'en-tête se pose sur la photo, sans fond */
 :global(body:has(.hero-photo) .site-header) {
   position: absolute;
