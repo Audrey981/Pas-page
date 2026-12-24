@@ -377,3 +377,23 @@ select:focus-visible {
     }
   }
 }
+
+/* Motif de la charte (logomark répété, très léger) : à ajouter sur une rubrique pour la texture,
+   ex. <section class="motif">. À garder pour une ou deux rubriques par page. */
+.motif {
+  background-image: url('../images/motif.svg');
+  background-size: 360px 360px;
+}
+
+/* Liens dans le texte courant : soulignés, pour qu'on les repère sans compter sur la couleur
+   (accessibilité). Les boutons et les liens de menu ont une classe et ne sont pas concernés. */
+:where(main) :where(p, li, dd, blockquote) a:not([class]) {
+  text-decoration: underline;
+  text-decoration-color: var(--color-marque);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+:where(main) :where(p, li, dd, blockquote) a:not([class]):hover {
+  text-decoration-thickness: 2px;
+}

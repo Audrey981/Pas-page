@@ -1,0 +1,143 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroPhoto from '../components/HeroPhoto.astro';
+import BlocTexte from '../components/BlocTexte.astro';
+import Atouts from '../components/Atouts.astro';
+import Etapes from '../components/Etapes.astro';
+import AvisUnique from '../components/AvisUnique.astro';
+import QuestionsFrequentes from '../components/QuestionsFrequentes.astro';
+import Action from '../components/Action.astro';
+import { withBase } from '../utils/url.ts';
+import { filAriane, service, faqPage } from '../utils/schema.ts';
+
+import montagne from '../images/montagne.webp';
+import avisCjal from '../images/avis/cjal.webp';
+import globe from '../icons/globe.svg?raw';
+import bulle from '../icons/message-circle.svg?raw';
+import loupe from '../icons/search.svg?raw';
+import mobile from '../icons/smartphone.svg?raw';
+import local from '../icons/map-pin-house.svg?raw';
+import route from '../icons/route.svg?raw';
+
+const chemin = 'creation-site-web-redon';
+const description = "Site vitrine sur mesure pour artisans et indépendants près de Redon, dès 850 €. Textes et SEO local compris, tout vous appartient, sans abonnement.";
+
+const faq = [
+  { question: "Combien coûte un site vitrine ?", reponse: "Un site d'une page commence à 850 €, textes et référencement local compris. Pour un site de plusieurs pages, je fais un devis : le prix dépend surtout des fonctionnalités." },
+  { question: "Y a-t-il des frais chaque mois ?", reponse: "Pas chez Pas à page : il n'y a ni abonnement ni frais de maintenance. Vous payez seulement votre nom de domaine et votre hébergement, directement à l'hébergeur (OVH par exemple), soit environ 10 à 20 € par an." },
+  { question: "Le site m'appartient-il vraiment ?", reponse: "Oui. Le code, le nom de domaine, l'hébergement et les comptes sont à votre nom. Vous recevez un document de livraison qui récapitule tous vos accès." },
+  { question: "Et si je veux changer de prestataire ?", reponse: "Vous partez avec tout. Votre site, vos accès et votre document de livraison vous appartiennent : un autre prestataire peut reprendre le travail sans difficulté." },
+  { question: "Puis-je modifier mon site moi-même ?", reponse: "Oui, si vous le souhaitez : selon votre projet, je peux prévoir un outil simple pour modifier vos textes et vos photos, et je vous montre comment l'utiliser." },
+  { question: "Et si le résultat ne me ressemble pas ?", reponse: "C'est pour l'éviter que vous validez chaque étape : d'abord les textes, puis le site. Rien n'est mis en ligne sans votre accord." },
+  { question: "Faut-il que j'écrive les textes ?", reponse: "Non. Je rédige les textes à partir de notre échange, en pensant à vos clients et au référencement. Vous les relisez et les validez." },
+  { question: "Travaillez-vous uniquement à Redon ?", reponse: "Non. J'interviens à Redon et dans les environs (Pays de Redon, Loire-Atlantique, Ille-et-Vilaine), et aussi à distance." },
+];
+
+const schema = [
+  filAriane("Création de site web à Redon", chemin),
+  service("Création de site vitrine", chemin, description),
+  faqPage(chemin, faq),
+];
+---
+
+<BaseLayout
+  title="Création de site web à Redon, dès 850 € | Pas à page"
+  description={description}
+  canonical={`/${chemin}`}
+  schema={schema}
+>
+  <HeroPhoto
+    titre="Création de site web à Redon : votre site vitrine, textes et référencement compris"
+    image={montagne}
+    lienLabel="Demander un devis"
+    lienHref={withBase('contact')}
+    lien2Label="Ce qui est compris"
+    lien2Href="#compris"
+  >
+    <Fragment slot="titre">Création de site web à Redon <span class="h1-suite">Votre site vitrine, textes et référencement compris</span></Fragment>
+    <p>Un site sobre et rapide, qui présente clairement votre savoir-faire et aide vos futurs clients à vous trouver. Tout vous appartient, sans abonnement.</p>
+    <p><strong>À partir de 850 €</strong></p>
+  </HeroPhoto>
+
+  <BlocTexte titre="Un site pour les artisans et indépendants qui ont mieux à faire">
+    <p>Vous avez un vrai savoir-faire, mais ni le temps, ni l'envie, ni les compétences pour vous occuper de votre site. Vous voulez être trouvé par vos futurs clients sans vous perdre dans la technique ni le jargon.</p>
+    <h3>On est faits pour travailler ensemble si :</h3>
+    <ul>
+      <li>vous êtes artisan, indépendant ou petite entreprise autour de Redon ;</li>
+      <li>vous voulez un site clair, à votre image, et un seul interlocuteur pour le site, les textes et le référencement ;</li>
+      <li>vous voulez rester propriétaire de votre site, sans abonnement.</li>
+    </ul>
+    <h3>Je ne suis sans doute pas la bonne personne si :</h3>
+    <ul>
+      <li>vous cherchez une boutique en ligne avec beaucoup de produits ;</li>
+      <li>vous avez besoin d'espaces clients, de comptes personnels ou d'une base de données ;</li>
+      <li>vous voulez un site chargé d'animations et d'effets.</li>
+    </ul>
+  </BlocTexte>
+
+  <div id="compris">
+    <Atouts
+      titre="Ce que comprend votre site vitrine"
+      intro="Un site d'une page, conçu sur mesure pour votre activité, avec tout ce qu'il faut pour être trouvé et compris."
+      colonnes={3}
+      fond
+      atouts={[
+        { icone: globe, titre: "Un site sur mesure, à votre image" },
+        { icone: bulle, titre: "Les textes rédigés pour vous" },
+        { icone: loupe, titre: "Le référencement local" },
+        { icone: mobile, titre: "Adapté au mobile" },
+        { icone: local, titre: "Mis en ligne à votre nom" },
+        { icone: route, titre: "Un document de livraison clair" },
+      ]}
+    />
+  </div>
+
+  <BlocTexte titre="Votre site vous appartient, entièrement">
+    <p>Le code, le nom de domaine, l'hébergement et les comptes sont <strong>à votre nom</strong>. Vous ne payez <strong>pas d'abonnement</strong> ni de frais de maintenance à Pas à page.</p>
+    <p>À la livraison, vous recevez un <strong>document qui récapitule tout</strong> : vos accès, les outils utilisés, comment modifier votre site et à qui vous adresser.</p>
+    <p>Et si un jour vous voulez travailler avec un autre prestataire, vous partez avec tout : je ne garde rien.</p>
+    <p>Je code uniquement ce dont votre site a besoin : <strong>sans cookie, sans traceur</strong>, léger et rapide. Pas de bandeau de cookies à afficher, pas de gaspillage numérique.</p>
+  </BlocTexte>
+
+  <Etapes
+    titre="Comment se déroule la création de votre site"
+    etapes={[
+      { titre: "On se rencontre", texte: "Autour d'un café ou en visio. Avant, vous remplissez un court formulaire pour préparer l'échange. Je prends le temps de comprendre votre activité, vos clients et vos objectifs." },
+      { titre: "On clarifie votre message", texte: "Ce que vous proposez, à qui, et les mots que vos clients tapent sur Google pour vous trouver. C'est la base des textes et du référencement." },
+      { titre: "Je rédige et je conçois votre site", texte: "Vous validez chaque étape : les textes, puis le site. Rien n'est mis en ligne sans votre accord." },
+      { titre: "Mise en ligne et livraison", texte: "Le site est mis en ligne à votre nom. Vous recevez le document de livraison, et je vous montre comment le faire vivre." },
+    ]}
+  />
+
+  <BlocTexte titre="Combien coûte un site vitrine ?" boutonTexte="Demander un devis" boutonLien={withBase('contact')}>
+    <p><strong>Site d'une page : à partir de 850 €</strong>, textes et référencement local compris.<br /><em>TVA non applicable, art. 293 B du CGI.</em></p>
+    <p><strong>Site de plusieurs pages : sur devis.</strong> Le prix dépend surtout des fonctionnalités, pas du nombre de pages. Après un premier échange, je vous envoie une proposition claire et détaillée.</p>
+    <p>Vous avez déjà un site ? Regardez plutôt l'<a href={withBase('offre-seo-local')}>audit SEO</a>.<br />Pas encore prêt pour un site ? L'offre <a href={withBase('offre-premiers-pas')}>Premiers pas</a> vous rend visible sur Google sans site web.</p>
+  </BlocTexte>
+
+  <AvisUnique
+    texte="<p>Audrey a très bien compris mon activité et a su la traduire avec les bons mots dans un site qui me correspond. Elle a aussi créé mes pages sur les réseaux sociaux ainsi que ma fiche Google, ce qui m'a permis d'avoir une présence en ligne claire, cohérente et pro.</p>"
+    nom="Christophe"
+    fonction="Entreprise CJAL Multiservices, Massérac"
+    image={avisCjal}
+    imageAlt="Site de CJAL Multiservices"
+    lien="https://cjalmultiservices.fr/"
+    fond
+  />
+
+  <BlocTexte titre="Développeuse web près de Redon">
+    <p>Installée à Massérac, j'accompagne les artisans, indépendants et petites entreprises de Redon et des environs : Saint-Nicolas-de-Redon, Guémené-Penfao, Pays de Redon, Loire-Atlantique et Ille-et-Vilaine.</p>
+    <p>Les échanges se font en rendez-vous ou en visio, selon ce qui vous convient. Je travaille aussi à distance.</p>
+    <p>À lire aussi : <a href={withBase('blog/developper-sa-visibilite-en-ligne-cas-natacha')}>comment j'ai aidé Natacha à présenter son activité</a> et <a href={withBase('blog/avantage-creation-site-web-professionnel')}>les avantages d'un site web pour votre entreprise</a>.</p>
+  </BlocTexte>
+
+  <QuestionsFrequentes titre="Vos questions sur la création de site web à Redon" questions={faq} />
+
+  <Action
+    titre="Parlons de votre futur site"
+    texte="Vous avez un projet de création ou de refonte de site autour de Redon ? Échangeons sur votre activité et vos besoins : le premier rendez-vous est sans engagement."
+    lienLabel="Demander un devis"
+    lienHref={withBase('contact')}
+    motif
+  />
+</BaseLayout>

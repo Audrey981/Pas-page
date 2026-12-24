@@ -86,7 +86,8 @@ const { titre, image, imageAlt = '', lienLabel, lienHref, lien2Label, lien2Href 
 /* Le texte commence sous l'en-tête (environ 7 rem) */
 .hero-photo-texte {
   position: relative;
-  max-width: 52rem;
+  max-width: 56rem;
+  hyphens: manual;
   padding: 8rem var(--marge-page) 3rem;
   text-align: center;
 }
@@ -94,6 +95,16 @@ const { titre, image, imageAlt = '', lienLabel, lienHref, lien2Label, lien2Href 
 h1 {
   margin: 0 0 1.25rem;
   text-wrap: balance;
+}
+
+/* Seconde partie du H1, en sous-titre (charte : Funnel Display normal) :
+   <Fragment slot="titre">Création de site web à Redon <span class="h1-suite">…</span></Fragment> */
+h1 :global(.h1-suite) {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: var(--text-lg);
+  font-weight: 500;
+  letter-spacing: 0;
 }
 
 .hero-photo-intro :global(p) {
