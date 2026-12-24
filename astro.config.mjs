@@ -13,16 +13,16 @@ const exclues = ['/404', '/composants'];
 export default defineConfig({
   site: siteConfig.url,
   base,
-  trailingSlash: 'never',
-  // « contact.html » plutôt que « contact/index.html » : URL sans « / » final
-  // sur GitHub Pages comme sur Apache (OVH, Amen), voir public/.htaccess.
-  build: { format: 'file' },
+  // Adresses avec « / » final (« /contact/ »), comme sur l'ancien site : on garde les mêmes URL
+  // pour ne rien perdre en référencement. Chaque page est un dossier avec un index.html.
+  trailingSlash: 'always',
+  build: { format: 'directory' },
   // Scripts toujours servis en fichiers .js (jamais intégrés dans le HTML),
   // pour respecter la politique de sécurité « script-src 'self' ».
   vite: { build: { assetsInlineLimit: 0 } },
   integrations: [
     sitemap({
-      filter: (page) => !exclues.some((p) => new URL(page).pathname.endsWith(p)),
+      filter: (page) => !exclues.some((p) => new URL(page).pathname.replace(/\/$/, '').endsWith(p)),
     }),
   ],
 });

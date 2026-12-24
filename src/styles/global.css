@@ -6,19 +6,19 @@
 
   /* Charte du site. Vérifier le contraste des titres et des boutons sur fond blanc
      (4,5:1 minimum) : prendre une version plus foncée de la couleur de marque si besoin. */
-  --color-marque: #4f7894;           /* liserés, accents */
-  --color-bg1: #ffffff;
-  --color-bg2: #d8edf6;              /* fonds alternés des rubriques, pied de page */
-  --color-text: #111111;
-  --color-text-titre: #4f7894;
-  --color-text-inverse: #ffffff;
-  --color-button: #b5921b;
-  --color-button-text: var(--color-text); /* texte sur les boutons pleins */
+  --color-marque: #aa5757;           /* vieux rose : liserés, accents (4,6:1 sur le crème) */
+  --color-bg1: #fef5eb;              /* crème */
+  --color-bg2: #f3e6da;              /* crème plus soutenu : fonds alternés, pied de page */
+  --color-text: #250933;             /* violet foncé */
+  --color-text-titre: #250933;
+  --color-text-inverse: #fef5eb;
+  --color-button: #aa5757;
+  --color-button-text: #fef5eb;      /* crème sur vieux rose : 4,6:1 */
 
-  /* Texte : Satoshi (ITF Free Font License, fontshare.com).
-     Titres : Bricolage Grotesque (SIL Open Font License, voir src/fonts/BricolageGrotesque-OFL.txt). */
-  --font-body: 'Satoshi', system-ui, sans-serif;
-  --font-display: 'Bricolage Grotesque', 'Satoshi', system-ui, sans-serif;
+  /* Funnel Sans (texte) et Funnel Display (titres) : SIL Open Font License, polices variables
+     (graisses 300 à 800), jeu latin, servies par le site. */
+  --font-body: 'Funnel Sans', system-ui, sans-serif;
+  --font-display: 'Funnel Display', 'Funnel Sans', system-ui, sans-serif;
 
   /* Alias utilisés par certains composants */
   --color-blanc-lin: var(--color-bg1);
@@ -58,41 +58,19 @@
 
 /* Polices servies par le site lui-même (aucun appel à un service tiers). */
 @font-face {
-  font-family: 'Satoshi';
-  src: url('../fonts/Satoshi.woff2') format('woff2');
-  font-weight: 400;
+  font-family: 'Funnel Sans';
+  src: url('../fonts/FunnelSans.woff2') format('woff2-variations');
+  font-weight: 300 800;
   font-style: normal;
   font-display: swap;
 }
 
-/* Kenzo (Frank Hemmekam, usage personnel et commercial gratuit) : disponible, non utilisée.
-   Pour l'utiliser : font-family: 'Kenzo'; */
 @font-face {
-  font-family: 'Kenzo';
-  src: url('../fonts/Kenzo.woff2') format('woff2');
-  font-weight: 400;
+  font-family: 'Funnel Display';
+  src: url('../fonts/FunnelDisplay.woff2') format('woff2-variations');
+  font-weight: 300 800;
   font-style: normal;
   font-display: swap;
-}
-
-/* Bricolage Grotesque (police variable, graisses 200 à 800) : titres.
-   Jeu « latin » pour le français ; « latin-ext » chargé seulement si un caractère l'exige. */
-@font-face {
-  font-family: 'Bricolage Grotesque';
-  src: url('../fonts/BricolageGrotesque-latin.woff2') format('woff2-variations');
-  font-weight: 200 800;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Bricolage Grotesque';
-  src: url('../fonts/BricolageGrotesque-latin-ext.woff2') format('woff2-variations');
-  font-weight: 200 800;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
 *,

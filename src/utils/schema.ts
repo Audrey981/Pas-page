@@ -8,10 +8,10 @@ const racine = absoluteUrl(siteConfig.url);
 export function filAriane(nom: string, chemin: string) {
   return {
     "@type": "BreadcrumbList",
-    "@id": `${racine}/${chemin}#breadcrumb`,
+    "@id": `${racine}/${chemin}/#breadcrumb`,
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": racine },
-      { "@type": "ListItem", "position": 2, "name": nom, "item": `${racine}/${chemin}` }
+      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": `${racine}/` },
+      { "@type": "ListItem", "position": 2, "name": nom, "item": `${racine}/${chemin}/` }
     ]
   };
 }
@@ -20,10 +20,10 @@ export function filAriane(nom: string, chemin: string) {
 export function service(nom: string, chemin: string, description: string) {
   return {
     "@type": "Service",
-    "@id": `${racine}/${chemin}#service`,
+    "@id": `${racine}/${chemin}/#service`,
     "name": nom,
     "description": description,
-    "url": `${racine}/${chemin}`,
+    "url": `${racine}/${chemin}/`,
     "provider": { "@id": `${racine}/#business` },
     "areaServed": siteConfig.zoneIntervention
   };
@@ -33,7 +33,7 @@ export function service(nom: string, chemin: string, description: string) {
 export function faqPage(chemin: string, faq: { question: string; reponse: string }[]) {
   return {
     "@type": "FAQPage",
-    "@id": `${racine}/${chemin}#faq`,
+    "@id": `${racine}/${chemin}/#faq`,
     "mainEntity": faq.map((item) => ({
       "@type": "Question",
       "name": item.question,

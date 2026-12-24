@@ -13,8 +13,8 @@ const racine = absoluteUrl(siteConfig.url);
 const schema = [
   {
     "@type": "ContactPage",
-    "@id": `${racine}/contact#webpage`,
-    "url": `${racine}/contact`,
+    "@id": `${racine}/contact/#webpage`,
+    "url": `${racine}/contact/`,
     "name": "Contact",
     "isPartOf": { "@id": `${racine}/#website` },
     "mainEntity": { "@id": `${racine}/#business` },
@@ -22,10 +22,10 @@ const schema = [
   },
   {
     "@type": "BreadcrumbList",
-    "@id": `${racine}/contact#breadcrumb`,
+    "@id": `${racine}/contact/#breadcrumb`,
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": racine },
-      { "@type": "ListItem", "position": 2, "name": "Contact", "item": `${racine}/contact` }
+      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": `${racine}/` },
+      { "@type": "ListItem", "position": 2, "name": "Contact", "item": `${racine}/contact/` }
     ]
   }
 ];
@@ -86,6 +86,6 @@ const schema = [
   <Action
     titre="Envie d'en savoir plus sur l'entreprise ?"
     lienLabel="Découvrir l'entreprise"
-    lienHref={withBase('apropos')}
+    lienHref={withBase('a-propos')}
   />
 </BaseLayout>

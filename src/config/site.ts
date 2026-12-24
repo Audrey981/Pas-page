@@ -26,31 +26,31 @@ export const hebergeurs = {
 
 export const siteConfig = {
   // Identité
-  name: "Nom de l'entreprise",
-  tagline: "Activité principale, en quelques mots",
+  name: "Pas à page",
+  tagline: "Création de site web et SEO local près de Redon",
   description:
-    "Description du site en une ou deux phrases (150 à 160 caractères) : activité, zone géographique, ce qui distingue l'entreprise.",
+    "Création de site web et SEO local près de Redon : sites vitrines clairs et rapides pour artisans, commerçants et indépendants, accompagnement pas à pas.",
   // Domaine définitif, sans « / » final. Sert aux liens canoniques, au plan du site et au robots.txt.
-  url: "https://www.exemple.fr",
+  url: "https://pasapage.fr",
   defaultOgImage: "/og-image.jpg", // image de partage (1200 × 630), dans public/
-  themeColor: "#d8edf6",
+  themeColor: "#fef5eb",
   langue: "fr-FR",
 
   // Coordonnées (laisser une chaîne vide pour masquer un champ)
-  telephone: "+33600000000",
-  telephoneAffiche: "06 00 00 00 00",
-  email: "contact@exemple.fr",
-  facebook: "",
+  telephone: "+33650155498",
+  telephoneAffiche: "06 50 15 54 98",
+  email: "contact@pasapage.fr",
+  facebook: "https://www.facebook.com/Pasapage/",
   instagram: "",
   adresse: {
     rue: "",
-    ville: "Ville",
-    codePostal: "00000",
+    ville: "Massérac",
+    codePostal: "44290",
     pays: "FR",
   },
   // Lien vers la fiche Google de l'entreprise (bouton « Partager » de la fiche) :
   // s'ouvre dans un nouvel onglet, rien n'est chargé sur le site
-  carteUrl: "",
+  carteUrl: "https://share.google/uY2YE19ugiBWMAP6t",
   geo: null as null | { latitude: number; longitude: number },
   horaires: {
     jours: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -58,9 +58,9 @@ export const siteConfig = {
     fermeture: "18:00",
   },
   // Horaires en clair (pied de page) ; chaîne vide pour masquer
-  horairesAffiches: "Du lundi au vendredi, de 8 h à 18 h",
+  horairesAffiches: "",
   // Zone d'intervention (données structurées des pages de service)
-  zoneIntervention: ["Département 1", "Département 2"],
+  zoneIntervention: ["Redon", "Loire-Atlantique", "Ille-et-Vilaine", "Morbihan"],
 
   // Navigation principale (en-tête, menu mobile, pied de page). Chemins sans le préfixe de base.
   // « court » : intitulé raccourci pour le menu horizontal de l'en-tête (le menu mobile et le pied
@@ -68,27 +68,31 @@ export const siteConfig = {
   // « Accueil » n'apparaît pas dans le menu de l'en-tête : le logo ramène à l'accueil.
   navigation: [
     { label: "Accueil", href: "" },
-    { label: "À propos", href: "apropos" },
-    { label: "Contact", href: "contact" },
+    { label: "Création de site vitrine", court: "Site vitrine", href: "creation-site-web-redon" },
+    { label: "Audit SEO local", court: "Audit SEO", href: "offre-seo-local" },
+    { label: "Premiers pas sur les réseaux", court: "Premiers pas", href: "offre-premiers-pas" },
+    { label: "Infolettre", href: "newsletter-entreprise" },
+    { label: "Réalisations", href: "realisations" },
+    { label: "Blog", href: "blog" },
+    { label: "À propos", href: "a-propos" },
+    { label: "Contact", href: "contact", accent: true },
   ] as { label: string; href: string; court?: string; accent?: boolean; external?: boolean }[],
 
   // Pages légales en plus de mentions légales et confidentialité (pied de page), ex. :
   //   { label: "CGV", href: "cgv" }   (gabarit : src/components/Cgv.astro, exemple : src/pages/cgv.astro)
-  pagesLegales: [
-    { label: "CGV", href: "cgv" },
-  ] as { label: string; href: string }[],
+  pagesLegales: [] as { label: string; href: string }[],
 
   // Mentions légales
   legal: {
-    raisonSociale: "À COMPLÉTER",
-    formeJuridique: "À COMPLÉTER (EI, SARL, SAS…)",
-    siret: "À COMPLÉTER",
+    raisonSociale: "Pas à page",
+    formeJuridique: "Entreprise individuelle (EI)",
+    siret: "102 649 365 00016",
     tvaIntra: "", // n° de TVA intracommunautaire, si l'entreprise en a un
-    adresseSiege: "À COMPLÉTER",
-    directeurPublication: "À COMPLÉTER",
+    adresseSiege: "44290 Massérac",
+    directeurPublication: "Audrey Blondel",
     identiteGraphique: "", // ex. « Prénom Nom, utilisée avec autorisation »
   },
-  hebergeur: hebergeurs.githubPages as { nom: string; adresse: string; site: string },
+  hebergeur: hebergeurs.ovh as { nom: string; adresse: string; site: string },
 
   // Crédits affichés dans le pied de page
   creditsPhotos: null as null | { nom: string; url?: string },

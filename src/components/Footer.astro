@@ -20,8 +20,8 @@ interface Props {
 const {
   liens = siteConfig.navigation.map((l) => ({ ...l, href: withBase(l.href) })),
   liensLegaux = [
-    { label: "Mentions légales", href: withBase('mentionslegales') },
-    { label: "Politique de confidentialité", href: withBase('politiqueconfidentialite') },
+    { label: "Mentions légales", href: withBase('mentions-legales') },
+    { label: "Politique de confidentialité", href: withBase('politique-de-confidentialite') },
     // Pages légales en plus (ex. CGV) : à déclarer dans siteConfig.pagesLegales
     ...siteConfig.pagesLegales.map((l) => ({ ...l, href: withBase(l.href) }))
   ],
