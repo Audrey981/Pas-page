@@ -104,6 +104,7 @@ export const siteConfig = {
     adresseSiege: "44290 Massérac",
     directeurPublication: "Audrey Blondel",
     identiteGraphique: "huitquatre", // ex. « Prénom Nom, utilisée avec autorisation »
+    identiteGraphiqueUrl: "https://huitquatre.fr", // site du graphiste, facultatif
   },
   hebergeur: hebergeurs.ovh as { nom: string; adresse: string; site: string },
 

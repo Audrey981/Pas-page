@@ -45,7 +45,9 @@ const h = siteConfig.hebergeur;
       <div class="bloc" data-apparition>
         <h2>Propriété intellectuelle</h2>
         <p>Sauf mention contraire, les textes et photographies présents sur ce site sont la propriété de l'éditeur.<br />
-          {l.identiteGraphique && <>Identité graphique : {l.identiteGraphique}.<br /></>}
+          {l.identiteGraphique && <>Identité graphique : {l.identiteGraphiqueUrl
+            ? <a href={l.identiteGraphiqueUrl} target="_blank" rel="noopener">{l.identiteGraphique}<span class="sr-only"> (nouvel onglet)</span></a>
+            : l.identiteGraphique}.<br /></>}
           {siteConfig.creditsPhotos && <>Photographies : {siteConfig.creditsPhotos.nom}, utilisées avec autorisation.<br /></>}
           Polices : Funnel Sans et Funnel Display (NORD ID, SIL Open Font License).<br />
           Toute reproduction, représentation ou utilisation sans autorisation préalable est interdite.</p>
