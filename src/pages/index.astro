@@ -1,146 +1,114 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Hero from '../components/Hero.astro';
-import HeroLeft from '../components/HeroLeft.astro';
-import ImageBg from '../components/ImageBg.astro';
+import HeroPhoto from '../components/HeroPhoto.astro';
+import BlocTexte from '../components/BlocTexte.astro';
+import Atouts from '../components/Atouts.astro';
+import Offres from '../components/Offres.astro';
 import Avis from '../components/Avis.astro';
-import Galerie from '../components/Galerie.astro';
-import QuestionsFrequentes from '../components/QuestionsFrequentes.astro';
-import Action from '../components/Action.astro';
-import { siteConfig } from '../config/site.ts';
-import { withBase, absoluteUrl } from '../utils/url.ts';
+import BlocTexteImage from '../components/BlocTexteImage.astro';
+import { withBase } from '../utils/url.ts';
 
-import imageHero from '../images/hero.webp';
-import imageSection1 from '../images/section-1.webp';
-import imageSection2 from '../images/section-2.webp';
-import imageFond from '../images/fond.webp';
+import halage from '../images/halage.webp';
+import alpes from '../images/alpes.webp';
+import avisCjal from '../images/avis/cjal.webp';
+import avisNatacha from '../images/avis/natacha.webp';
+import avisFrancois from '../images/avis/francois.webp';
+import avisPragma from '../images/avis/pragma.webp';
+import avisMs from '../images/avis/ms-nuisible.webp';
+import avisPauline from '../images/avis/pauline.webp';
 
-// Galerie : toutes les images src/images/galerie-*.webp, dans l'ordre des noms
-const fichiersGalerie = import.meta.glob<{ default: ImageMetadata }>('../images/galerie-*.webp', { eager: true });
-const realisations = Object.keys(fichiersGalerie).sort().map((cle, i) => {
-  const img = fichiersGalerie[cle].default;
-  return {
-    image: img,
-    imageAlt: `Réalisation d'exemple n° ${i + 1}`,
-    imageWidth: img.width,
-    imageHeight: img.height
-  };
-});
-
-const faq = [
-  {
-    question: "Première question fréquente ?",
-    reponse: "Réponse claire et courte, rédigée avec les mots que les clients utilisent réellement. Elle alimente aussi les données structurées FAQ."
-  },
-  {
-    question: "Quelle est votre zone d'intervention ?",
-    reponse: "Indiquer ici les communes ou le rayon d'intervention, et les éventuels déplacements au-delà."
-  },
-  {
-    question: "Comment obtenir un devis ?",
-    reponse: "Expliquer la démarche : appel, e-mail, visite sur place, délai de réponse."
-  }
-];
-
-const faqSchema = {
-  "@type": "FAQPage",
-  "@id": `${absoluteUrl(siteConfig.url)}/#faq`,
-  "mainEntity": faq.map((item) => ({
-    "@type": "Question",
-    "name": item.question,
-    "acceptedAnswer": { "@type": "Answer", "text": item.reponse }
-  }))
-};
+import cle from '../icons/key-round.svg?raw';
+import euro from '../icons/badge-euro.svg?raw';
+import document from '../icons/file-check.svg?raw';
+import feuille from '../icons/leaf.svg?raw';
 ---
 
 <BaseLayout
-  title={`${siteConfig.name} | ${siteConfig.tagline}`}
-  description={siteConfig.description}
+  title="Création de site web et SEO local près de Redon | Pas à page"
+  description="Sites vitrines dès 850 €, audit SEO, fiche Google et infolettre pour artisans et indépendants près de Redon. Tout vous appartient, sans abonnement."
   canonical="/"
-  schema={faqSchema}
 >
-  <Hero
-    titre="Titre principal de la page d'accueil"
-    image={imageHero}
-    imageAlt="Image d'exemple"
-    lienLabel={`Appeler le ${siteConfig.telephoneAffiche}`}
-    lienHref={`tel:${siteConfig.telephone}`}
-    lien2Label="Demander un devis"
-    lien2Href={withBase('contact')}
-  >
-    <h2>Sous-titre : l'activité et la zone géographique</h2>
-    <p>
-      Paragraphe d'introduction : qui est l'entreprise, ce qu'elle propose et pour qui.
-      Mettre en <strong>gras</strong> les deux ou trois expressions importantes.
-    </p>
-  </Hero>
-
-  <ImageBg
-    titre="Une section sur image de fond"
-    lienLabel="En savoir plus"
-    lienHref={withBase('a-propos')}
-    image={imageFond}
-  >
-    <p>
-      Texte court mis en valeur sur une image pleine largeur.<br />
-      Idéal pour un engagement, une valeur ou un chiffre clé.
-    </p>
-  </ImageBg>
-
-  <HeroLeft
-    titre="Nos savoir-faire"
-    lienLabel="Découvrir l'entreprise"
-    lienHref={withBase('a-propos')}
-    image={imageSection1}
-    imageAlt="Image d'exemple"
-  >
-    <p>Présentation d'un domaine d'activité, avec une liste des points forts :</p>
-    <ul>
-      <li>Premier point fort de l'entreprise</li>
-      <li>Deuxième point fort, avec un <strong>mot-clé</strong></li>
-      <li>Troisième point fort</li>
-    </ul>
-  </HeroLeft>
-
-  <ImageBg
-    titre="Une deuxième section sur image"
-    lienLabel="Nous contacter"
-    lienHref={withBase('contact')}
-    image={imageFond}
-  >
-    <p>Autre message court : type de chantiers, clientèle, garanties…</p>
-  </ImageBg>
-
-  <HeroLeft
-    titre="Un autre domaine d'activité"
+  <HeroPhoto
+    titre="Création de site web et SEO local près de Redon"
+    image={halage}
     lienLabel="Demander un devis"
     lienHref={withBase('contact')}
-    image={imageSection2}
-    imageAlt="Image d'exemple"
+    lien2Label="Voir les offres"
+    lien2Href="#offres"
   >
-    <p>Description du service, des étapes et de ce que le client peut attendre.</p>
-  </HeroLeft>
+    <p>Vous avez un vrai savoir-faire. Mais en ligne, on ne vous trouve pas, ou pire : on ne vous reconnaît pas.</p>
+    <p>Ensemble, traçons ce chemin, pas à pas et sans superflu.</p>
+  </HeroPhoto>
 
-  <Galerie
-    titre="Réalisations"
-    intro="Quelques exemples de réalisations (images d'exemple à remplacer)."
-    creations={realisations}
-  />
+  <BlocTexte titre="Développeuse web, rédactrice et consultante SEO, installée près de Redon">
+    <p>Je crois qu'Internet peut respecter vos valeurs, refléter ce que vous faites vraiment et vous aider à être trouvé par les bonnes personnes.</p>
+    <p>Je suis Audrey et j'ai choisi ce métier car j'aime coder, écrire, et mettre en valeur le travail bien fait. J'accompagne les artisans, indépendants et petites entreprises qui peinent à faire exister leur savoir-faire en ligne : <strong>création de site, référencement local, fiche Google et infolettre</strong>.</p>
+    <p>Sans se perdre dans la technique, et sans renoncer à leur identité.</p>
+  </BlocTexte>
 
-  <Avis
-    titre="Témoignages"
-    avis={[
-      { texte: "Exemple de témoignage client. Remplacer par de vrais avis, avec l'accord de leurs auteurs.", auteur: "Prénom" },
-      { texte: "Deuxième témoignage d'exemple, plus court.", auteur: "Prénom" }
+  <Atouts
+    titre="Un site qui vous ressemble, et qui vous appartient"
+    intro="Pas un modèle tout fait, pas de modules inutiles : chaque site est codé sur mesure, avec seulement ce dont vous avez besoin."
+    fond
+    atouts={[
+      { icone: cle, titre: "Tout vous appartient", texte: "Le site, le nom de domaine, l'hébergement et les comptes sont à votre nom. Si vous changez de prestataire, vous partez avec tout." },
+      { icone: euro, titre: "Sans abonnement", texte: "Pas de frais de maintenance ni d'abonnement à Pas à page : vous payez seulement votre nom de domaine et votre hébergement." },
+      { icone: document, titre: "Un document de livraison", texte: "À la fin, vous recevez un document clair qui récapitule tout : vos accès, vos outils, et comment faire vivre votre site." },
+      { icone: feuille, titre: "Sobre et sans cookie", texte: "Un site léger et rapide, sans cookie ni traceur : pas de bandeau à afficher, pas de gaspillage numérique." },
     ]}
   />
 
-  <QuestionsFrequentes questions={faq} />
+  <div id="offres">
+    <Offres
+      surtitre="Pas à page propose…"
+      titre="Quatre offres, des prix clairs"
+      offres={[
+        { titre: "Site vitrine", prix: "À partir de 850 €", texte: "Un site d'une page sur mesure, textes et référencement local compris, mis en ligne à votre nom.", lien: withBase('creation-site-web-redon'), action: "Découvrir la création de site web" },
+        { titre: "Audit SEO", prix: "500 €", texte: "Votre site existe, mais on ne vous trouve pas ? J'analyse votre site et votre fiche Google, et je vous remets un plan d'action classé par priorité.", lien: withBase('offre-seo-local'), action: "Découvrir l'audit SEO" },
+        { titre: "Premiers pas", prix: "350 €", texte: "Pas encore prêt pour un site ? En 30 jours : fiche Google, page Facebook ou Instagram et un mois de publications prêtes à poster.", lien: withBase('offre-premiers-pas'), action: "Découvrir Premiers pas" },
+        { titre: "Infolettre", prix: "300 € la mise en place, puis 100 € par numéro", texte: "Une infolettre à votre image, rédigée et envoyée pour vous, pour garder le lien avec vos clients.", lien: withBase('newsletter-entreprise'), action: "Découvrir l'infolettre" },
+      ]}
+      note="Un site de plusieurs pages ? C'est sur devis : le prix dépend surtout des fonctionnalités, pas du nombre de pages.<br />TVA non applicable, art. 293 B du CGI."
+    />
+  </div>
 
-  <Action
-    titre="Un projet ? Parlons-en."
-    texte="Phrase d'appel à l'action : délai de réponse, déplacement, devis gratuit…"
-    lienLabel="Nous contacter"
+  <BlocTexte
+    titre="Votre site existe déjà, mais il ne vous correspond plus ?"
+    boutonTexte="Découvrir l'audit SEO"
+    boutonLien={withBase('offre-seo-local')}
+  >
+    <p>Vous n'avez pas forcément besoin de repartir de zéro. L'audit SEO vous dit ce qui freine votre visibilité et ce qu'il faut améliorer en premier : clarifier votre offre, réécrire les pages importantes, ajouter les contenus manquants.</p>
+  </BlocTexte>
+
+  <Avis
+    titre="Ils m'ont fait confiance"
+    avis={[
+      { texte: "J'ai confié la création de mon site Internet à Pas à page et je suis ravi du résultat. Audrey a très bien compris mon activité et a su la traduire avec les bons mots dans un site qui me correspond. Elle a aussi créé mes pages sur les réseaux sociaux ainsi que ma fiche Google, ce qui m'a permis d'avoir une présence en ligne claire, cohérente et pro.", auteur: "Christophe", fonction: "Entreprise CJAL Multiservices", image: avisCjal, imageAlt: "Capture du site de CJAL Multiservices", etoiles: 0 },
+      { texte: "Je recommande Audrey sans hésitation !!! Elle a su faire preuve d'une grande écoute et d'une réelle capacité d'adaptation tout au long de la création de mon site internet et de ma page google. Dès le départ, elle a pris le temps de comprendre mon activité, mes valeurs et la façon dont j'accompagne les personnes lors de mes accompagnement de Boxe Thérapie. Le résultat correspond parfaitement à ce que j'espérais. Mon site reflète mon image : il est simple, intuitif, authentique et accueillant. Audrey a su mettre en lumière mon approche humaine et bienveillante. Merci Audrey pour ton professionnalisme, ta disponibilité et ta capacité à transformer mes idées en un outil qui me ressemble vraiment. Un grand MERCI pour cette belle collaboration !", auteur: "Natacha", fonction: "Natacha Boxe Thérapie", image: avisNatacha, imageAlt: "Capture du site de Natacha Boxe Thérapie", etoiles: 0 },
+      { texte: "J'ai eu le plaisir d'être accompagné par Audrey pour l'optimisation de ma page google. Très réactive, à l'écoute et de très bon conseils, pour développer son activité et être encore plus visible. Je recommande. Un vrai plus notamment lorsqu'on est indépendant.", auteur: "François Joly", fonction: "Mandataire IAD", image: avisFrancois, imageAlt: "Capture de la fiche Google de François Joly", etoiles: 0 },
+      { texte: "J'ai fait appel à pas à page pour un problème sur ma fiche google. Audrey a su trouver ce qui bloquait sur la fiche et m'a donné de nombreux conseils avec un rapport détaillé. Je ferai prochainement appel à elle pour la création de site internet, elle toute ma confiance.", auteur: "Sébastien Morice", fonction: "MS Nuisible 35", image: avisMs, imageAlt: "Capture de la fiche Google de MS Nuisible 35", etoiles: 0 },
+      { texte: "J'ai beaucoup apprécié l'accompagnement d'Audrey, très attentive et rigoureuse . Je suis très contente du site et du suivi sur les réseaux sociaux.", auteur: "Pauline", fonction: "Pauline Rébufat Créations Céramiques", image: avisPauline, imageAlt: "Capture du site de Pauline Rébufat", etoiles: 0 },
+      { texte: "J'ai eu l'immense chance de suivre le parcours de reconversion d'Audrey de l'enseignement à la communication digitale. Audrey a réalisé un travail exceptionnel tout au long de la formation. Les cours de marketing digital, de SEO et de rédaction optimisée pour le référencement naturel ont tous été suivis sérieusement, et les compétences acquises. Aujourd'hui, je suis fière de compter son entreprise Pas à Page parmi les élèves de Pragma. Son site est un bel exemple d'actions qu'elle a consolidée à mes côtés, et prometteur pour la suite de son activité. Si vous cherchez une professionnelle appliquée, attentive et compétente pour vous réaliser un site web sur mesure et optimisé pour le SEO : foncez ! Audrey est une perle rare !", auteur: "Manon Fayard", fonction: "Formation Pragma", image: avisPragma, imageAlt: "Capture du site de Pragma", etoiles: 0 },
+    ]}
+  />
+  <p class="suite-avis"><a href={withBase('realisations')} class="bouton-clair">Voir les réalisations</a></p>
+
+  <BlocTexteImage
+    titre="Et si on traçait votre chemin ensemble ?"
+    texte="<p>Si vous êtes arrivé jusqu'ici, c'est peut-être que quelque chose résonne.</p><p>Avec Pas à page, je construis des solutions simples, solides et à votre image. Pas de jargon, pas de promesses creuses : un travail sérieux, fait avec soin. Le premier échange est sans engagement.</p>"
+    lienLabel="Parlons de votre projet"
     lienHref={withBase('contact')}
+    image={alpes}
+    imageAlt=""
+    fond
   />
 </BaseLayout>
+
+<style>
+  .suite-avis {
+    margin: 0;
+    padding: 0 var(--marge-page) var(--espace-section);
+    text-align: center;
+    background: var(--color-bg1);
+  }
+</style>

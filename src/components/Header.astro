@@ -11,7 +11,7 @@ const {
 ---
 <header class="site-header">
   <a class="header-logo" href={withBase('')} aria-label="Accueil">
-    <Image src={logo} alt={altLogo} height={60} loading="eager" />
+    <Image src={logo} alt={altLogo} height={90} loading="eager" />
   </a>
 
   {siteConfig.telephone && (
@@ -57,7 +57,7 @@ const {
 
 .header-logo img {
   width: auto;
-  height: 60px;
+  height: 90px;
 }
 
 /* Bouton « Appeler » : affiché avec le menu replié (même seuil que dans Navigation.astro) */
@@ -99,13 +99,13 @@ const {
   }
 
   .header-logo img {
-    height: 46px;
+    height: 70px;
   }
 }
 
 @media (max-width: 420px) {
   .header-logo img {
-    height: 38px;
+    height: 60px;
   }
 
   .appel {

@@ -1,0 +1,124 @@
+---
+// Cartes d'offres : nom, prix, phrase, lien. 4 colonnes sur grand écran, 2 puis 1.
+interface Offre {
+  titre: string;
+  prix: string;
+  texte: string;
+  lien: string;
+  action: string;   // texte du lien, qui dit où il mène
+}
+
+interface Props {
+  surtitre?: string;
+  titre: string;
+  offres: Offre[];
+  note?: string;    // HTML autorisé : mentions sous les cartes
+}
+
+const { surtitre, titre, offres, note } = Astro.props;
+---
+
+<section class="offres">
+  {surtitre && <p class="surtitre" data-apparition>{surtitre}</p>}
+  <h2 data-apparition>{titre}</h2>
+  <ul>
+    {offres.map((o) => (
+      <li data-apparition>
+        <h3>{o.titre}</h3>
+        <p class="prix">{o.prix}</p>
+        <p class="texte">{o.texte}</p>
+        <a href={o.lien}>{o.action}<span aria-hidden="true"> →</span></a>
+      </li>
+    ))}
+  </ul>
+  {note && <p class="note" set:html={note} data-apparition />}
+</section>
+
+<style>
+.offres {
+  padding: var(--espace-section) var(--marge-page);
+  background: var(--color-bg2);
+  color: var(--color-text);
+  text-align: center;
+}
+
+.surtitre {
+  margin: 0 0 0.25rem;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-marque);
+}
+
+h2 {
+  margin: 0 0 2rem;
+}
+
+ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  border-top: 4px solid var(--color-marque);
+  background: var(--color-bg1);
+  box-shadow: var(--shadow-soft);
+}
+
+h3,
+li p {
+  margin: 0;
+}
+
+h3 {
+  font-size: var(--text-lg);
+}
+
+.prix {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--color-marque);
+}
+
+.texte {
+  flex-grow: 1;
+  font-size: var(--text-sm);
+}
+
+li a {
+  margin-top: 0.5rem;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text);
+  text-decoration-color: var(--color-marque);
+  text-underline-offset: 0.2em;
+}
+
+.note {
+  max-width: 60ch;
+  margin: 2rem auto 0;
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 1050px) {
+  ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+</style>
