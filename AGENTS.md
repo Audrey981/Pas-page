@@ -39,7 +39,7 @@ liens externes en nouvel onglet avec `.sr-only`, icônes SVG en trait, aucune re
 
 - Canonique et plan du site sur le domaine définitif (`url` de `src/config/site.ts`), jamais `localhost`.
 - Pas de `noindex` ni de `robots.txt` bloquant, sauf 404 et vitrine des composants (et préproduction).
-- Une seule adresse par page : HTTPS forcé, redirection `www.` (dans `public/.htaccess`), URL sans `.html` ni `/` final.
+- Une seule adresse par page : HTTPS forcé, redirection `www.` (dans `public/.htaccess`), URL sans `.html`, toujours avec `/` final (comme l’ancien site : à ne pas changer, sinon perte de référencement).
 - Un seul H1 par page ; `<title>` et meta description uniques (120 à 160 caractères).
 - Images : `<Image>` d'Astro (dimensions automatiques), attribut `alt` toujours présent.
 - Données structurées dans `<script type="application/ld+json">` (via `Head.astro` / `src/utils/schema.ts`),
