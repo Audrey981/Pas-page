@@ -1,0 +1,150 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroPhoto from '../components/HeroPhoto.astro';
+import BlocTexte from '../components/BlocTexte.astro';
+import Atouts from '../components/Atouts.astro';
+import Etapes from '../components/Etapes.astro';
+import QuestionsFrequentes from '../components/QuestionsFrequentes.astro';
+import Action from '../components/Action.astro';
+import { withBase } from '../utils/url.ts';
+import { filAriane, service, faqPage } from '../utils/schema.ts';
+
+import foret from '../images/foret.webp';
+import globe from '../icons/globe.svg?raw';
+import loupe from '../icons/search.svg?raw';
+import local from '../icons/map-pin-house.svg?raw';
+import mobile from '../icons/smartphone.svg?raw';
+import balance from '../icons/scale.svg?raw';
+import zoom from '../icons/zoom-in.svg?raw';
+import rapport from '../icons/file-text.svg?raw';
+import plan from '../icons/list-ordered.svg?raw';
+import visio from '../icons/video.svg?raw';
+
+const chemin = 'offre-seo-local';
+const description = "Votre site ne ressort pas sur Google ? Audit SEO à Redon : site, mots-clés et fiche Google analysés, plan d'action par priorité et restitution en visio. 500 €.";
+
+const faq = [
+  { question: "Combien coûte l'audit SEO ?", reponse: "500 €, rapport écrit et rendez-vous de restitution en visio compris. TVA non applicable, art. 293 B du CGI." },
+  { question: "Mon site n'a pas été fait par vous, est-ce possible ?", reponse: "Oui. L'audit convient à tous les sites : WordPress, Wix, Squarespace ou site codé. Seule la mise en œuvre, sur devis, est réservée aux sites codés sur mesure." },
+  { question: "Puis-je appliquer le plan d'action moi-même ?", reponse: "Oui, il est écrit pour ça : chaque action est expliquée simplement et classée par priorité. Vous pouvez aussi le confier à votre prestataire." },
+  { question: "Est-ce que je vais être premier sur Google ?", reponse: "Personne ne peut honnêtement le promettre, car cela dépend aussi de vos concurrents. L'audit vous montre ce qui vous freine et ce qui aura le plus d'effet." },
+  { question: "La fiche Google fait-elle partie de l'audit ?", reponse: "Oui. Elle joue un rôle important dans la visibilité locale, notamment sur Google Maps : je l'analyse avec votre site." },
+  { question: "Mon site doit-il être refait ?", reponse: "Pas forcément. Souvent, des améliorations ciblées suffisent. Si une refonte est plus pertinente, l'audit vous le dira clairement." },
+  { question: "Au bout de combien de temps voit-on les résultats ?", reponse: "Le référencement naturel est un travail de fond : une fois les actions appliquées, les effets apparaissent progressivement, en général en quelques semaines à quelques mois." },
+];
+
+const schema = [
+  filAriane("Audit SEO à Redon", chemin),
+  service("Audit SEO local", chemin, description),
+  faqPage(chemin, faq),
+];
+---
+
+<BaseLayout
+  title="Audit SEO à Redon : référencement naturel, 500 € | Pas à page"
+  description={description}
+  canonical={`/${chemin}`}
+  schema={schema}
+>
+  <HeroPhoto
+    titre="Audit SEO à Redon : comprenez pourquoi on ne vous trouve pas sur Google"
+    image={foret}
+    lienLabel="Demander un audit"
+    lienHref={withBase('contact')}
+    lien2Label="Ce que j'analyse"
+    lien2Href="#analyse"
+  >
+    <Fragment slot="titre">Audit SEO à Redon <span class="h1-suite">Comprenez pourquoi on ne vous trouve pas sur Google</span></Fragment>
+    <p>J'analyse le référencement naturel de votre site et votre fiche Google, puis je vous remets un plan d'action clair, classé par priorité. Vous savez enfin quoi faire, et dans quel ordre.</p>
+    <p><strong>500 €</strong>, rapport écrit et rendez-vous de restitution compris</p>
+  </HeroPhoto>
+
+  <BlocTexte titre="Votre site existe, mais il reste difficile à trouver">
+    <p>Vous avez un site, mais il ne ressort pas quand vos futurs clients cherchent vos services autour de chez vous. Vos pages sont peu visitées, votre fiche Google est incomplète, et vous ne savez pas par quoi commencer.</p>
+    <p>Pas besoin de tout refaire, ni de tout faire d'un coup. L'audit sert à identifier <strong>ce qui bloque</strong> et <strong>ce qui aura le plus d'effet</strong>, pour avancer pas à pas.</p>
+    <h3>On est faits pour travailler ensemble si :</h3>
+    <ul>
+      <li>vous êtes artisan, indépendant ou petite entreprise, avec un site déjà en ligne ;</li>
+      <li>vous voulez comprendre ce qui freine votre visibilité, expliqué simplement ;</li>
+      <li>vous voulez un plan concret, que vous pourrez appliquer vous-même ou confier.</li>
+    </ul>
+    <h3>Je ne suis sans doute pas la bonne personne si :</h3>
+    <ul>
+      <li>vous cherchez un suivi SEO mensuel ou des rapports automatiques chaque mois ;</li>
+      <li>vous avez une grosse boutique en ligne avec des centaines de produits ;</li>
+      <li>vous attendez une promesse de première place sur Google : personne ne peut honnêtement la faire.</li>
+    </ul>
+  </BlocTexte>
+
+  <div id="analyse">
+    <Atouts
+      titre="Ce que j'analyse"
+      intro="Tout ce qui compte pour qu'un site local soit trouvé et choisi, rien de superflu."
+      colonnes={3}
+      fond
+      atouts={[
+        { icone: globe, titre: "Votre site", texte: "Contenus, titres et structure des pages." },
+        { icone: loupe, titre: "Vos mots-clés", texte: "Les mots que vos clients tapent sur Google près de chez vous." },
+        { icone: local, titre: "Votre fiche Google", texte: "Votre fiche Google Business Profile." },
+        { icone: mobile, titre: "Le mobile", texte: "La vitesse et l'affichage sur mobile." },
+        { icone: balance, titre: "Vos concurrents", texte: "Vos concurrents locaux sur Google." },
+        { icone: zoom, titre: "La technique", texte: "Les bases : indexation, erreurs, liens." },
+      ]}
+    />
+  </div>
+
+  <Atouts
+    titre="Ce que vous recevez"
+    colonnes={3}
+    atouts={[
+      { icone: rapport, titre: "Un rapport écrit", texte: "Clair et sans jargon : ce qui fonctionne, ce qui freine votre visibilité, et les mots-clés à viser pour votre activité et votre secteur." },
+      { icone: plan, titre: "Un plan d'action classé par priorité", texte: "Ce qu'il faut corriger en premier, ce qui peut attendre, et pour chaque action, ce qu'elle va changer." },
+      { icone: visio, titre: "Un rendez-vous de restitution en visio", texte: "D'environ une heure : je vous explique le rapport, et vous posez toutes vos questions." },
+    ]}
+  />
+
+  <Etapes
+    titre="Comment se déroule l'audit"
+    etapes={[
+      { titre: "On fait connaissance", texte: "Un premier échange, sans engagement : votre activité, vos clients, votre secteur et ce que vous attendez de votre site." },
+      { titre: "J'analyse votre visibilité", texte: "Votre site, votre fiche Google, les recherches de vos futurs clients et vos concurrents locaux." },
+      { titre: "Je rédige le rapport", texte: "Un document clair, avec le plan d'action classé par priorité. Il vous appartient : vous en faites ce que vous voulez." },
+      { titre: "On en parle ensemble", texte: "Lors du rendez-vous de restitution en visio, je vous explique chaque point et on choisit ensemble par où commencer." },
+    ]}
+  />
+
+  <BlocTexte titre="« J'ai peur d'investir dans le SEO et que rien ne change. »">
+    <p>C'est une crainte légitime : personne ne peut promettre une position précise dans les résultats de Google. Mais on peut mettre toutes les chances de votre côté, en répondant à ce que Google attend d'un bon résultat local : un site clair, des informations complètes et cohérentes, une fiche Google à jour.</p>
+    <p>L'audit vous dit exactement où agir, pour ne pas dépenser votre temps ou votre argent au mauvais endroit.</p>
+  </BlocTexte>
+
+  <div class="fond-alterne">
+    <BlocTexte titre="Et après l'audit ?">
+      <p><strong>Vous appliquez le plan vous-même</strong>, ou avec votre prestataire actuel : il est écrit pour ça.</p>
+      <p><strong>Ou je le mets en œuvre pour vous, sur devis</strong>, si votre site est codé sur mesure. Je n'interviens pas sur WordPress, Wix ou Squarespace, mais l'audit, lui, convient à tous les sites.</p>
+      <p>Souvent, l'audit montre que des pages sont trop vagues ou ne répondent pas à ce que cherchent vos clients. Dans le cadre de la mise en œuvre, je peux <strong>réécrire vos pages</strong> ou en créer de nouvelles : des textes clairs, à votre image, pensés pour vos clients et pour le référencement.</p>
+      <p>Votre site a besoin d'être entièrement repensé ? Découvrez la <a href={withBase('creation-site-web-redon')}>création de site web à Redon</a>.</p>
+    </BlocTexte>
+  </div>
+
+  <BlocTexte titre="Un exemple concret de visibilité locale">
+    <p>Le référencement local ne consiste pas seulement à ajouter des mots-clés : il commence souvent par une fiche Google bien renseignée, des informations cohérentes et des contenus clairs.</p>
+    <p>Découvrez <a href={withBase('blog/developper-sa-visibilite-en-ligne-cas-natacha')}>comment j'ai accompagné Natacha, praticienne en boxe thérapie</a>, pour clarifier sa présence en ligne et développer sa visibilité locale.</p>
+  </BlocTexte>
+
+  <QuestionsFrequentes titre="Vos questions sur l'audit SEO" questions={faq} />
+
+  <Action
+    titre="Faisons le point sur votre visibilité"
+    texte="Racontez-moi votre activité et ce qui vous préoccupe. Le premier échange est sans engagement."
+    lienLabel="Demander un audit"
+    lienHref={withBase('contact')}
+    motif
+  />
+</BaseLayout>
+
+<style>
+  .fond-alterne :global(.presentation) {
+    background: var(--color-bg2);
+  }
+</style>
