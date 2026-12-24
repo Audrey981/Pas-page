@@ -152,6 +152,35 @@ if (commande.action === 'lire') {
     await api(`/stories/${story.id}`, { method: 'PUT', body: JSON.stringify({ story: { content: story.content }, force_update: 1 }) })
     console.log(`${slug} : ${n} lien(s) corrigé(s), brouillon enregistré`)
   }
+} else if (commande.action === 'exporter') {
+  // Lecture seule : toutes les pages (version de l'éditeur, brouillons compris) et toutes les images
+  // qu'elles utilisent, pour passer le site sur astro-template. Rien n'est modifié dans Storyblok.
+  const stories = []
+  for (let page = 1; ; page++) {
+    const r = await api(`/stories?per_page=100&page=${page}`)
+    stories.push(...r.stories)
+    if (r.stories.length < 100) break
+  }
+  fs.mkdirSync('sortie-storyblok/pages', { recursive: true })
+  const urls = new Set()
+  for (const s of stories) {
+    if (s.is_folder) continue
+    const story = (await api(`/stories/${s.id}`)).story
+    const json = JSON.stringify(story, null, 1)
+    fs.writeFileSync(`sortie-storyblok/pages/${story.full_slug.replace(/\//g, '__')}.json`, json)
+    for (const m of json.matchAll(/https:\/\/a\.storyblok\.com\/f\/[^"\s?)]+/g)) urls.add(m[0])
+  }
+  console.log(`Pages exportées : ${stories.filter(s => !s.is_folder).length}`)
+  let ok = 0
+  for (const url of urls) {
+    const chemin = 'sortie-storyblok/images/' + url.replace('https://a.storyblok.com/f/', '')
+    fs.mkdirSync(chemin.replace(/\/[^/]*$/, ''), { recursive: true })
+    const r = await fetch(url)
+    if (!r.ok) { console.log(`Image non récupérée (${r.status}) : ${url}`); continue }
+    fs.writeFileSync(chemin, Buffer.from(await r.arrayBuffer()))
+    ok++
+  }
+  console.log(`Images récupérées : ${ok} / ${urls.size}`)
 } else {
   throw new Error('Action inconnue : ' + commande.action)
 }
