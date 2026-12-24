@@ -1,70 +1,302 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import FilAriane from '../components/FilAriane.astro';
-import Hero from '../components/Hero.astro';
+import HeroPhoto from '../components/HeroPhoto.astro';
 import BlocTexte from '../components/BlocTexte.astro';
+import BlocTexteImage from '../components/BlocTexteImage.astro';
 import Action from '../components/Action.astro';
+import { Image } from 'astro:assets';
 import { siteConfig } from '../config/site.ts';
 import { withBase, absoluteUrl } from '../utils/url.ts';
-import imagePortrait from '../images/portrait.webp';
+import { filAriane } from '../utils/schema.ts';
 
-const racine = absoluteUrl(siteConfig.url);
+import halage from '../images/halage-brume.webp';
+import audrey from '../images/audrey.webp';
+import presseOcean from '../images/presse/presse-ocean.webp';
+import ouestFrance from '../images/presse/ouest-france.webp';
+import eclaireur from '../images/presse/eclaireur.webp';
+import infosRedon from '../images/presse/infos-pays-redon.webp';
+
+const chemin = 'a-propos';
+const racine = absoluteUrl('');
+
 const schema = [
+  filAriane("À propos", chemin),
   {
+    "@context": "https://schema.org",
     "@type": "AboutPage",
-    "@id": `${racine}/a-propos/#webpage`,
-    "url": `${racine}/a-propos/`,
-    "name": `À propos de ${siteConfig.name}`,
+    "@id": `${racine}/${chemin}/#webpage`,
+    "url": `${racine}/${chemin}/`,
+    "name": "À propos de Pas à page",
     "isPartOf": { "@id": `${racine}/#website` },
     "about": { "@id": `${racine}/#business` },
-    "inLanguage": siteConfig.langue
-  },
-  {
-    "@type": "BreadcrumbList",
-    "@id": `${racine}/a-propos/#breadcrumb`,
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": `${racine}/` },
-      { "@type": "ListItem", "position": 2, "name": "À propos", "item": `${racine}/a-propos/` }
-    ]
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Audrey Blondel",
+      "jobTitle": "Développeuse web et consultante SEO",
+      "worksFor": { "@id": `${racine}/#business` },
+      "sameAs": [
+        "https://www.linkedin.com/in/audrey-blondel-095696347/",
+        "https://www.jesuisnumerique.fr"
+      ]
+    }
   }
+];
+
+const presse = [
+  { image: presseOcean, journal: "Presse Océan", date: "15 mai 2026" },
+  { image: ouestFrance, journal: "Ouest-France", date: "21 mai 2026" },
+  { image: eclaireur, journal: "L'Éclaireur", date: "22 mai 2026" },
+  { image: infosRedon, journal: "Les Infos du Pays de Redon", date: "27 mai 2026" },
+];
+
+const reseaux = [
+  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61588847377097" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/audrey-blondel-095696347/" },
+  { label: "Fiche Google", href: "https://maps.app.goo.gl/vXCn2CpJBNAMwLyc9" },
+  { label: "Je suis numérique : fiche profil", href: "https://www.jesuisnumerique.fr" },
 ];
 ---
 
 <BaseLayout
-  title={`À propos de ${siteConfig.name}`}
-  description={`Découvrez ${siteConfig.name} : histoire, équipe et savoir-faire.`}
-  canonical="/a-propos"
+  title="Audrey Blondel, développeuse web et consultante SEO"
+  description="Création de site web 100% codé, léger et sur-mesure pour artisans, indépendants et TPE de Loire-Atlantique et autour de Redon. Découvrez mon parcours."
+  canonical={`/${chemin}`}
   schema={schema}
 >
-  <FilAriane items={[
-    { label: "Accueil", href: withBase('') },
-    { label: "À propos" }
-  ]} />
-
-  <Hero
-    titre="À propos"
-    image={imagePortrait}
-    imageAlt="Image d'exemple"
-    lienLabel="Nous contacter"
+  <HeroPhoto
+    titre="Pas à page"
+    image={halage}
+    lienLabel="Échangeons sur votre projet"
     lienHref={withBase('contact')}
+    lien2Label="Mon parcours"
+    lien2Href="#parcours"
   >
-    <h2>Notre histoire</h2>
-    <p>Date de création, parcours, origine de l'entreprise. Quelques phrases suffisent.</p>
-    <h2>Notre façon de travailler</h2>
-    <p>Méthode, valeurs, engagements, certifications éventuelles.</p>
-  </Hero>
+    <Fragment slot="titre">Pas à page <span class="h1-suite">Votre expertise enfin révélée</span></Fragment>
+    <p>Je crois qu'il est possible d'être visible en ligne sans se perdre dans le digital et sans renoncer à son identité.</p>
+  </HeroPhoto>
 
-  <BlocTexte
-    titre="Un bloc de texte libre"
-    boutonTexte="Retour à l'accueil"
-    boutonLien={withBase('')}
-  >
-    <p>Texte complémentaire : équipe, matériel, zone d'intervention, partenaires.</p>
-    <ul>
-      <li>Élément de liste</li>
-      <li>Autre élément de liste</li>
-    </ul>
+  <BlocTexte titre="Un vrai savoir-faire, mais trop peu de visibilité">
+    <p>Vous avez un vrai savoir-faire et des valeurs fortes. Pourtant, vous manquez de visibilité.</p>
+    <p>Le numérique peut être vécu comme une contrainte : complexe, prenant et parfois en contradiction avec vos valeurs.</p>
+    <p>Résultat : votre expertise reste dans l'ombre.</p>
   </BlocTexte>
 
-  <Action />
+  <section class="manifeste" aria-labelledby="manifeste-titre">
+    <div class="manifeste-interieur" data-apparition>
+      <p class="surtitre">Manifeste</p>
+      <h2 id="manifeste-titre">Pas à page</h2>
+      <ul>
+        <li>Chaque entreprise, même petite, mérite d'exister sur internet.</li>
+        <li>Je pense que la complexité du numérique ne doit pas être un frein.</li>
+        <li>Le temps est une ressource précieuse : mes solutions sont conçues pour être pratiques et performantes.</li>
+        <li>Je choisis la sincérité et la transparence, loin des promesses creuses. Parce que votre activité mérite une image claire, fidèle et authentique.</li>
+      </ul>
+      <p class="conclusion">Ensemble, avançons pas à pas pour faire du web un espace accessible, humain et à votre image.</p>
+    </div>
+  </section>
+
+  <div id="parcours">
+    <BlocTexteImage
+      titre="Je suis Audrey Blondel, développeuse de sites web et consultante en stratégie digitale"
+      texte={`<p>Mon parcours d'enseignante a profondément marqué ma manière de travailler. Je m'attache à rendre chaque projet compréhensible, accessible, et adapté à chaque personne.</p>
+<p>Curieuse et passionnée par le numérique, je me suis formée au développement web, au SEO et au contenu stratégique afin de proposer des solutions actuelles, durables et cohérentes. Lorsque je ne me suis plus sentie alignée avec les valeurs de mon ancien métier, j'ai choisi la reconversion, un choix guidé par le sens, l'authenticité et l'envie d'accompagner autrement.</p>
+<p>Aujourd'hui, je propose une offre globale qui associe site web, contenus et accompagnement. Je suis votre interlocutrice unique pour que vous puissiez avancer pas à pas vers un site qui vous ressemble vraiment.</p>`}
+      lienLabel="Échangeons sur votre projet"
+      lienHref={withBase('contact')}
+      image={audrey}
+      imageAlt="Audrey Blondel, développeuse web Pas à page"
+      inverse
+    />
+  </div>
+
+  <section class="presse" aria-labelledby="presse-titre">
+    <p class="surtitre">Dans le journal</p>
+    <h2 id="presse-titre">Revue de presse</h2>
+    <ul class="presse-liste" data-apparition>
+      {presse.map((a) => (
+        <li>
+          <a class="article" href={a.image.src} target="_blank" rel="noopener">
+            <Image src={a.image} alt={`Article de ${a.journal} sur Pas à page`} widths={[320, 560]} sizes="(max-width: 700px) 45vw, 260px" />
+            <span class="legende"><strong>{a.journal}</strong>, {a.date}<span class="sr-only"> (ouvre l'article en grand, nouvel onglet)</span></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <p class="reseaux-titre">Retrouvez-moi également sur :</p>
+    <ul class="reseaux">
+      {reseaux.map((r) => (
+        <li><a href={r.href} target="_blank" rel="noopener">{r.label}<span class="sr-only"> (nouvel onglet)</span></a></li>
+      ))}
+    </ul>
+  </section>
+
+  <Action
+    titre="Et si on avançait pas à pas, ensemble ?"
+    texte={`Racontez-moi votre activité et votre projet. Le premier échange est sans engagement.`}
+    lienLabel="Échangeons sur votre projet"
+    lienHref={withBase('contact')}
+    motif
+  />
 </BaseLayout>
+
+<style>
+  .surtitre {
+    margin: 0 0 0.5rem;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-marque);
+  }
+
+  /* Manifeste : seule rubrique sur fond violet foncé, pour marquer les valeurs */
+  .manifeste {
+    background: var(--color-text);
+    color: var(--color-text-inverse);
+    padding: var(--espace-section) var(--marge-page);
+  }
+
+  .manifeste-interieur {
+    max-width: 48rem;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .manifeste .surtitre {
+    color: #e0b3b3;
+  }
+
+  .manifeste h2 {
+    margin: 0 0 2rem;
+    color: inherit;
+  }
+
+  .manifeste ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .manifeste li {
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+
+  .manifeste li::before {
+    content: "";
+    display: block;
+    width: 2rem;
+    height: 2px;
+    margin: 0 auto 1.25rem;
+    background: var(--color-marque);
+  }
+
+  .manifeste li:first-child::before {
+    display: none;
+  }
+
+  .conclusion {
+    margin: 2.5rem 0 0;
+    font-weight: 600;
+    font-size: var(--text-lg);
+  }
+
+  .presse {
+    background: var(--color-bg2);
+    padding: var(--espace-section) var(--marge-page);
+    text-align: center;
+  }
+
+  .presse h2 {
+    margin: 0 0 2rem;
+  }
+
+  .presse-liste {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .presse-liste a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    height: 100%;
+    padding: 0.75rem;
+    background: var(--color-bg1);
+    border-radius: 0.75rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .presse-liste a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.75rem 1.5rem color-mix(in oklab, var(--color-text) 12%, transparent);
+  }
+
+  .presse-liste :global(img) {
+    width: 100%;
+    height: 16rem;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 0.4rem;
+  }
+
+  .legende {
+    font-size: var(--text-sm);
+  }
+
+  .reseaux-titre {
+    margin: 3rem 0 0.75rem;
+    font-weight: 600;
+  }
+
+  .reseaux {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .reseaux a {
+    text-decoration: underline;
+    text-decoration-color: var(--color-marque);
+    text-underline-offset: 0.2em;
+  }
+
+  .reseaux a:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  @media (max-width: 900px) {
+    .presse-liste {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .presse-liste a { transition: none; }
+    .presse-liste a:hover { transform: none; }
+  }
+</style>
+<style>
+  /* Les paragraphes ont une largeur et un alignement par défaut (global.css) : on les centre ici */
+  .manifeste p,
+  .presse > p {
+    text-align: center;
+    margin-inline: auto;
+    hyphens: manual;
+  }
+</style>
