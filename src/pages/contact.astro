@@ -1,91 +1,164 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import FilAriane from '../components/FilAriane.astro';
-import Hero from '../components/Hero.astro';
-import Zone from '../components/Zone.astro';
 import Action from '../components/Action.astro';
+import { Image } from 'astro:assets';
 import { siteConfig } from '../config/site.ts';
 import { withBase, absoluteUrl } from '../utils/url.ts';
-import imageContact from '../images/contact.webp';
-import carteZone from '../images/zone.webp';
+import { filAriane } from '../utils/schema.ts';
 
-const racine = absoluteUrl(siteConfig.url);
+import maison from '../images/maison.webp';
+import mail from '../icons/mail.svg?raw';
+import tel from '../icons/phone.svg?raw';
+import lieu from '../icons/map-pin.svg?raw';
+
+const chemin = 'contact';
+const racine = absoluteUrl('');
 const schema = [
+  filAriane("Contact", chemin),
   {
+    "@context": "https://schema.org",
     "@type": "ContactPage",
-    "@id": `${racine}/contact/#webpage`,
-    "url": `${racine}/contact/`,
+    "@id": `${racine}/${chemin}/#webpage`,
+    "url": `${racine}/${chemin}/`,
     "name": "Contact",
     "isPartOf": { "@id": `${racine}/#website` },
     "mainEntity": { "@id": `${racine}/#business` },
     "inLanguage": siteConfig.langue
-  },
-  {
-    "@type": "BreadcrumbList",
-    "@id": `${racine}/contact/#breadcrumb`,
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": `${racine}/` },
-      { "@type": "ListItem", "position": 2, "name": "Contact", "item": `${racine}/contact/` }
-    ]
   }
 ];
+const sujet = encodeURIComponent("Demande de devis");
 ---
 
 <BaseLayout
-  title={`Contacter ${siteConfig.name}`}
-  description={`Contactez ${siteConfig.name} par téléphone ou par e-mail.`}
-  canonical="/contact"
+  title="Contactez Pas à Page – Devis gratuit création site web"
+  description="Besoin d’un site web ou de référencement local ? Contactez Audrey Blondel, développeuse web freelance en Loire-Atlantique, près de Redon. Réponse rapide."
+  canonical={`/${chemin}`}
   schema={schema}
 >
-  <FilAriane items={[
-    { label: "Accueil", href: withBase('') },
-    { label: "Contact" }
-  ]} />
+  <section class="contact">
+    <div class="contact-interieur">
+      <div class="contact-texte" data-apparition>
+        <h1>Me contacter</h1>
+        <p class="intro">Vous cherchez un développeur web près de Redon, vous avez besoin de booster votre SEO local, ou bien vous souhaitez un devis ?</p>
 
-  <Hero
-    titre="Infos pratiques et contact"
-    image={imageContact}
-    imageAlt="Image d'exemple"
-    lienLabel="Envoyer ma demande par e-mail"
-    lienHref={`mailto:${siteConfig.email}?subject=${encodeURIComponent("Demande de devis")}`}
-  >
-    <h2>Une question, un projet ?</h2>
-    <p>Phrase d'accueil : horaires de disponibilité, délai de réponse habituel.</p>
-    <div class="coordonnees">
-      {siteConfig.telephone && (
-        <a href={`tel:${siteConfig.telephone}`}><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> {siteConfig.telephoneAffiche}</a>
-      )}
-      {siteConfig.email && (
-        <a href={`mailto:${siteConfig.email}`}><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> {siteConfig.email}</a>
-      )}
-      {siteConfig.horairesAffiches && (
-        <span><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> {siteConfig.horairesAffiches}</span>
-      )}
-      {siteConfig.instagram && (
-        <a href={siteConfig.instagram} target="_blank" rel="noopener noreferrer">
-          <img src={withBase('icons/instagram.svg')} alt="" width="22" height="22" />
-          Instagram
-        </a>
-      )}
-      {siteConfig.facebook && (
-        <a href={siteConfig.facebook} target="_blank" rel="noopener noreferrer">
-          <img src={withBase('icons/facebook.svg')} alt="" width="22" height="22" />
-          Facebook
-        </a>
-      )}
+        <div class="moyen">
+          <h2>Par écrit</h2>
+          <p>Pour un premier contact par écrit&nbsp;:</p>
+          <a class="coordonnee" href={`mailto:${siteConfig.email}?subject=${sujet}`}>
+            <span class="icone" aria-hidden="true" set:html={mail} />{siteConfig.email}
+          </a>
+        </div>
+
+        <div class="moyen">
+          <h2>Ou en face à face</h2>
+          <p>Si vous préférez parler de votre projet en face à face, il est aussi possible de se rencontrer.</p>
+          <a class="coordonnee" href={`tel:${siteConfig.telephone}`}>
+            <span class="icone" aria-hidden="true" set:html={tel} />{siteConfig.telephoneAffiche}
+          </a>
+          <a class="coordonnee" href={siteConfig.carteUrl} target="_blank" rel="noopener">
+            <span class="icone" aria-hidden="true" set:html={lieu} />{siteConfig.adresse.ville} ({siteConfig.adresse.codePostal})<span class="sr-only"> : voir sur la carte, nouvel onglet</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-photo" data-apparition>
+        <Image src={maison} alt="La maison de Pas à page, à Massérac" widths={[480, 800, 1200]} sizes="(max-width: 900px) 90vw, 520px" loading="eager" />
+      </div>
     </div>
-  </Hero>
-
-  <Zone
-    titre="Zone d'intervention"
-    image={carteZone}
-    imageAlt="Carte de la zone d'intervention"
-    carteUrl={siteConfig.carteUrl || undefined}
-  />
+  </section>
 
   <Action
-    titre="Envie d'en savoir plus sur l'entreprise ?"
-    lienLabel="Découvrir l'entreprise"
+    titre="Envie d'en savoir plus sur Pas à page ?"
+    lienLabel="Découvrir mon parcours"
     lienHref={withBase('a-propos')}
+    motif
   />
 </BaseLayout>
+
+<style>
+  .contact {
+    padding: var(--espace-section) var(--marge-page);
+    background: var(--color-bg1);
+  }
+
+  .contact-interieur {
+    max-width: 72rem;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: center;
+  }
+
+  h1 {
+    margin: 0 0 1rem;
+  }
+
+  .intro {
+    hyphens: manual;
+    font-size: var(--text-lg);
+    margin: 0 0 2rem;
+  }
+
+  .moyen {
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+    background: var(--color-bg2);
+    border-radius: 0.75rem;
+    border-top: 4px solid var(--color-marque);
+  }
+
+  .moyen h2 {
+    margin: 0 0 0.5rem;
+    font-size: var(--text-lg);
+  }
+
+  .moyen p {
+    margin: 0 0 1rem;
+  }
+
+  .coordonnee {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    width: fit-content;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    font-size: var(--text-lg);
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 0.2em;
+  }
+
+  .coordonnee:hover {
+    text-decoration-color: var(--color-marque);
+  }
+
+  .icone {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    flex: none;
+    border-radius: 50%;
+    background: var(--color-bg1);
+    color: var(--color-marque);
+  }
+
+  .icone :global(svg) {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .contact-photo :global(img) {
+    width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+  }
+
+  @media (max-width: 900px) {
+    .contact-interieur {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
