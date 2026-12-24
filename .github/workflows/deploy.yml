@@ -2,13 +2,15 @@
 #
 # - À chaque push (toutes branches) : le site est construit et contrôlé (ressources externes,
 #   SEO, sécurité, accessibilité WCAG 2.2 AA). Si un contrôle échoue, rien n'est mis en ligne.
-# - Sur master uniquement, et seulement une fois activé, le site est envoyé chez OVH en SFTP.
+# - Sur master uniquement, et seulement une fois activé, le site est envoyé chez OVH.
+#   Envoi manuel possible depuis n'importe quelle branche : Actions → « Construction et mise
+#   en ligne » → Run workflow (utile pour la première mise en ligne, avant la fusion dans master).
 #
 # Activation (Settings → Secrets and variables → Actions) :
 #     Variables : DEPLOIEMENT = true
-#                 FTP_HOST (ex. ssh.cluster0XX.hosting.ovh.net), FTP_DIR (ex. www)
-#                 FTP_PROTOCOL = sftp (par défaut) ou ftps
-#     Secrets :   FTP_USER, FTP_PASSWORD (identifiants SFTP de l'hébergement OVH)
+#                 FTP_HOST = ftp.cluster121.hosting.ovh.net, FTP_DIR = www
+#                 FTP_PROTOCOL = ftps (hébergement gratuit OVH : pas de SFTP)
+#     Secrets :   FTP_USER, FTP_PASSWORD (identifiants FTP de l'hébergement OVH)
 # Les identifiants ne sont jamais écrits dans le dépôt : uniquement dans les secrets GitHub.
 name: Construction et mise en ligne
 
@@ -61,7 +63,7 @@ jobs:
   # ── Production (OVH, branche master) ──
   production:
     needs: controles
-    if: vars.DEPLOIEMENT == 'true' && github.ref == 'refs/heads/master'
+    if: vars.DEPLOIEMENT == 'true' && (github.ref == 'refs/heads/master' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     steps:
       - name: Récupération du code
