@@ -51,6 +51,11 @@ export const siteConfig = {
   email: "contact@pasapage.fr",
   facebook: "https://www.facebook.com/Pasapage/",
   instagram: "",
+  linkedin: "https://www.linkedin.com/in/audrey-blondel-095696347/",
+  // Type schema.org de l'entreprise (LocalBusiness, ProfessionalService, HomeAndConstructionBusiness…)
+  typeEntreprise: "ProfessionalService",
+  // Fondatrice ou fondateur, relié à la page À propos dans les données structurées
+  fondateur: { nom: "Audrey Blondel", page: "a-propos" },
   adresse: {
     rue: "",
     ville: "Massérac",
@@ -69,7 +74,7 @@ export const siteConfig = {
   // Horaires en clair (pied de page) ; chaîne vide pour masquer
   horairesAffiches: "",
   // Zone d'intervention (données structurées des pages de service)
-  zoneIntervention: ["Redon", "Loire-Atlantique", "Ille-et-Vilaine", "Morbihan"],
+  zoneIntervention: ["Pays de Redon", "Loire-Atlantique", "Ille-et-Vilaine", "Morbihan"],
 
   // Navigation principale (en-tête, menu mobile, pied de page). Chemins sans le préfixe de base.
   // « court » : intitulé raccourci pour le menu horizontal de l'en-tête (le menu mobile et le pied

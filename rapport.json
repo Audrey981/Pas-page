@@ -1,0 +1,1434 @@
+[
+ [
+  "/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Création de site web à Redon & SEO local - Pas à page",
+    "Création de site web et SEO local près de Redon | Pas à page",
+    false
+   ],
+   [
+    "description",
+    "Structure locale près de Redon : obtenez un site web codé sur‑mesure et une visibilité renforcée : SEO local, stratégie digitale et contenus optimisés.",
+    "Sites vitrines dès 850 €, audit SEO, fiche Google et infolettre pour artisans et indépendants près de Redon. Tout vous appartient, sans abonnement.",
+    false
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/",
+    "https://pasapage.fr/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Création de site web et SEO local près de Redon",
+    "Création de site web et SEO local près de Redon",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "AdministrativeArea",
+     "Person",
+     "ProfessionalService"
+    ],
+    [
+     "AdministrativeArea",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    1091,
+    794,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/a-propos/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Audrey Blondel, développeuse web et consultante SEO",
+    "Audrey Blondel, développeuse web et consultante SEO",
+    true
+   ],
+   [
+    "description",
+    "Création de site web 100% codé, léger et sur-mesure pour artisans, indépendants et TPE de Loire-Atlantique et autour de Redon. Découvrez mon parcours. ",
+    "Création de site web 100% codé, léger et sur-mesure pour artisans, indépendants et TPE de Loire-Atlantique et autour de Redon. Découvrez mon parcours.",
+    false
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/a-propos/",
+    "https://pasapage.fr/a-propos/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Pas à page",
+    "Pas à page Votre expertise enfin révélée",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "AboutPage",
+     "Person",
+     "WebSite"
+    ],
+    [
+     "AboutPage",
+     "AdministrativeArea",
+     "BreadcrumbList",
+     "ListItem",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    300,
+    395,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/blog/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Blog - Conseils site web et SEO local près de Redon",
+    "Blog - Conseils site web et SEO local près de Redon",
+    true
+   ],
+   [
+    "description",
+    "Découvrez les articles du blog Pas à page : conseils pour créer un site web sobre et efficace, améliorer votre SEO local et clarifier votre visibilité, près de Redon.",
+    "Découvrez les articles du blog Pas à page : conseils pour créer un site web sobre et efficace, améliorer votre SEO local et clarifier votre visibilité, près de Redon.",
+    true
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/blog/",
+    "https://pasapage.fr/blog/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Bienvenue sur mon blog !",
+    "Bienvenue sur mon blog !",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "Blog",
+     "Organization"
+    ],
+    [
+     "AdministrativeArea",
+     "Blog",
+     "BreadcrumbList",
+     "ListItem",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    false
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    504,
+    532,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/blog/avantage-creation-site-web-professionnel/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Avantages d'un site web : 4 bénéfices concrets pour artisans",
+    "Avantages d'un site web : 4 bénéfices concrets pour artisans",
+    true
+   ],
+   [
+    "description",
+    "Un site web, est-ce vraiment utile quand on vit du bouche à oreille ? Les 4 avantages concrets pour un artisan ou une TPE, et un exemple client.\n",
+    "Un site web, est-ce vraiment utile quand on vit du bouche à oreille ? Les 4 avantages concrets pour un artisan ou une TPE, et un exemple client.",
+    false
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/blog/avantage-creation-site-web-professionnel/",
+    "https://pasapage.fr/blog/avantage-creation-site-web-professionnel/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Les avantages d’un site web pour une entreprise : 4 bénéfices concrets",
+    "Les avantages d’un site web pour une entreprise : 4 bénéfices concrets",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "Blog",
+     "BlogPosting",
+     "Person",
+     "WebPage"
+    ],
+    [
+     "AdministrativeArea",
+     "Blog",
+     "BlogPosting",
+     "BreadcrumbList",
+     "ListItem",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    1947,
+    1972,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/blog/bilan-fin-annee/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Bilan de fin d'année : check-list pour mettre à jour son site",
+    "Bilan de fin d'année : check-list pour mettre à jour son site",
+    true
+   ],
+   [
+    "description",
+    "Coordonnées, prestations, formulaire, mobile… 8 vérifications simples pour faire le bilan de votre site internet en 30 minutes et bien démarrer l'année.",
+    "Coordonnées, prestations, formulaire, mobile… 8 vérifications simples pour faire le bilan de votre site internet en 30 minutes et bien démarrer l'année.",
+    true
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/blog/bilan-fin-annee/",
+    "https://pasapage.fr/blog/bilan-fin-annee/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Bilan de fin d'année : la check-list pour préparer votre site à 2027",
+    "Bilan de fin d'année : la check-list pour préparer votre site à 2027",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "Blog",
+     "BlogPosting",
+     "Person",
+     "WebPage"
+    ],
+    [
+     "AdministrativeArea",
+     "Blog",
+     "BlogPosting",
+     "BreadcrumbList",
+     "ListItem",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    2072,
+    2102,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/blog/communication-digitale-par-ou-commencer-/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Communication digitale : par où commencer ? | Pas à page",
+    "Communication digitale : par où commencer ? | Pas à page",
+    true
+   ],
+   [
+    "description",
+    "Communication digitale : par où commencer quand on est artisan, indépendant ou TPE ? Découvrez 5 étapes simples pour structurer votre communication et gagner en visibilité.",
+    "Communication digitale : par où commencer quand on est artisan, indépendant ou TPE ? Découvrez 5 étapes simples pour structurer votre communication et gagner en visibilité.",
+    true
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/blog/communication-digitale-par-ou-commencer-/",
+    "https://pasapage.fr/blog/communication-digitale-par-ou-commencer-/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Communication digitale : par où commencer ?",
+    "Communication digitale : par où commencer ?",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "Blog",
+     "BlogPosting",
+     "Person",
+     "WebPage"
+    ],
+    [
+     "AdministrativeArea",
+     "Blog",
+     "BlogPosting",
+     "BreadcrumbList",
+     "ListItem",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    2101,
+    2122,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/blog/developper-sa-visibilite-en-ligne-cas-natacha/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Développer sa visibilité en ligne - cas client Natacha",
+    "Développer sa visibilité en ligne - cas client Natacha",
+    true
+   ],
+   [
+    "description",
+    "Découvrez comment Natacha a amélioré sa visibilité en ligne : site web, stratégie digitale, premières actions de SEO local, et résultats.",
+    "Découvrez comment Natacha a amélioré sa visibilité en ligne : site web, stratégie digitale, premières actions de SEO local, et résultats.",
+    true
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/blog/developper-sa-visibilite-en-ligne-cas-natacha/",
+    "https://pasapage.fr/blog/developper-sa-visibilite-en-ligne-cas-natacha/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Étude de cas : visibilité locale et site web sur‑mesure pour une boxe thérapeute",
+    "Étude de cas : visibilité locale et site web sur-mesure pour une boxe thérapeute",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "Blog",
+     "BlogPosting",
+     "Person",
+     "WebPage"
+    ],
+    [
+     "AdministrativeArea",
+     "Blog",
+     "BlogPosting",
+     "BreadcrumbList",
+     "ListItem",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    1437,
+    1466,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/blog/newsletter-petite-entreprise/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "newsletter petite entreprise : créer du lien avec ses clients",
+    "newsletter petite entreprise : créer du lien avec ses clients",
+    true
+   ],
+   [
+    "description",
+    "La newsletter : découvrez comment une petite entreprise locale peut fidéliser ses clients, valoriser son savoir-faire et créer un lien authentique et durable.",
+    "La newsletter : découvrez comment une petite entreprise locale peut fidéliser ses clients, valoriser son savoir-faire et créer un lien authentique et durable.",
+    true
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/blog/newsletter-petite-entreprise/",
+    "https://pasapage.fr/blog/newsletter-petite-entreprise/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Newsletter pour petite entreprise : créer un lien authentique avec vos clients",
+    "Newsletter pour petite entreprise : créer un lien authentique avec vos clients",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "Blog",
+     "BlogPosting",
+     "Person",
+     "WebPage"
+    ],
+    [
+     "AdministrativeArea",
+     "Blog",
+     "BlogPosting",
+     "BreadcrumbList",
+     "ListItem",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    2525,
+    2556,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/blog/numerique-responsable/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Le numérique responsable: définitions et bonnes pratiques",
+    "Le numérique responsable: définitions et bonnes pratiques",
+    true
+   ],
+   [
+    "description",
+    "Sobriété numérique, éco-conception web, bonnes pratiques…Tout ce que vous devez savoir pour engager votre entreprise vers un numérique responsable.\n\n",
+    "Sobriété numérique, éco-conception web, bonnes pratiques…Tout ce que vous devez savoir pour engager votre entreprise vers un numérique responsable.",
+    false
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/blog/numerique-responsable/",
+    "https://pasapage.fr/blog/numerique-responsable/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Numérique responsable et sobriété numérique : enjeux et bonnes pratiques pour un site éco‑conçu",
+    "Numérique responsable et sobriété numérique : enjeux et bonnes pratiques pour un site éco-conçu",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "Blog",
+     "BlogPosting",
+     "Person",
+     "WebPage"
+    ],
+    [
+     "AdministrativeArea",
+     "Blog",
+     "BlogPosting",
+     "BreadcrumbList",
+     "ListItem",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    1185,
+    1215,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/blog/optimiser-fiche-google/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Optimiser sa fiche Google : 7 points à vérifier | Pas à page",
+    "Optimiser sa fiche Google : 7 points à vérifier | Pas à page",
+    true
+   ],
+   [
+    "description",
+    "Catégorie, horaires, services, photos et avis : découvrez 7 points à vérifier pour optimiser votre fiche Google et améliorer votre visibilité locale.",
+    "Catégorie, horaires, services, photos et avis : découvrez 7 points à vérifier pour optimiser votre fiche Google et améliorer votre visibilité locale.",
+    true
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/blog/optimiser-fiche-google/",
+    "https://pasapage.fr/blog/optimiser-fiche-google/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Comment optimiser sa fiche Google pour gagner en visibilité locale ?",
+    "Comment optimiser sa fiche Google pour gagner en visibilité locale ?",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "Blog",
+     "BlogPosting",
+     "Person",
+     "WebPage"
+    ],
+    [
+     "AdministrativeArea",
+     "Blog",
+     "BlogPosting",
+     "BreadcrumbList",
+     "ListItem",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    2150,
+    2179,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/contact/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Contactez Pas à Page – Devis gratuit création site web",
+    "Contactez Pas à Page – Devis gratuit création site web",
+    true
+   ],
+   [
+    "description",
+    "Besoin d’un site web ou de référencement local ? Contactez Audrey Blondel, développeuse web freelance en Loire-Atlantique, près de Redon. Réponse rapide.\n",
+    "Besoin d’un site web ou de référencement local ? Contactez Audrey Blondel, développeuse web freelance en Loire-Atlantique, près de Redon. Réponse rapide.",
+    false
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/contact/",
+    "https://pasapage.fr/contact/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Me contacter",
+    "Me contacter",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "ContactPage"
+    ],
+    [
+     "AdministrativeArea",
+     "BreadcrumbList",
+     "ContactPage",
+     "ListItem",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    70,
+    84,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/creation-site-web-redon/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Création de site web à Redon - Pas à page",
+    "Création de site web à Redon, dès 850 € | Pas à page",
+    false
+   ],
+   [
+    "description",
+    "Création de site web sur mesure à Redon pour artisans, indépendants et TPE/PME. Un site rapide, sobre et conçu pour votre visibilité locale. Parlons de votre projet.",
+    "Site vitrine sur mesure pour artisans et indépendants près de Redon, dès 850 €. Textes et SEO local compris, tout vous appartient, sans abonnement.",
+    false
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/creation-site-web-redon/",
+    "https://pasapage.fr/creation-site-web-redon/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Création de site Internet sur-mesure à Redon",
+    "Création de site web à Redon Votre site vitrine, textes et référencement compris",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "City",
+     "Service"
+    ],
+    [
+     "AdministrativeArea",
+     "Answer",
+     "BreadcrumbList",
+     "FAQPage",
+     "ListItem",
+     "Offer",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "PriceSpecification",
+     "ProfessionalService",
+     "Question",
+     "Service",
+     "WebPage",
+     "WebSite"
+    ],
+    false
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    1084,
+    1013,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/creation-site-web/",
+  [
+   [
+    "redirection",
+    "live 200",
+    "[301] → /creation-site-web-redon/ (200)",
+    true
+   ]
+  ]
+ ],
+ [
+  "/inscription-infolettre/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Inscription à l'Infolettre Pas à page",
+    "Inscription à l'Infolettre Pas à page",
+    true
+   ],
+   [
+    "description",
+    "Recevez des conseils concrets en création web, SEO et sobriété numérique. Une infolettre utile, sans spam, pour transformer votre présence digitale.",
+    "Recevez des conseils concrets en création web, SEO et sobriété numérique. Une infolettre utile, sans spam, pour transformer votre présence digitale.",
+    true
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/inscription-infolettre/",
+    "https://pasapage.fr/inscription-infolettre/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Infolettre Pas à pas",
+    "Infolettre Pas à pas La newsletter de Pas à page pour une présence en ligne plus claire et plus visible",
+    true
+   ],
+   [
+    "données structurées",
+    [],
+    [
+     "AdministrativeArea",
+     "BreadcrumbList",
+     "ListItem",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    427,
+    429,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/mentions-legales/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Pas à page - Mentions légales - Création site Internet",
+    "Pas à page - Mentions légales - Création site Internet",
+    true
+   ],
+   [
+    "description",
+    "Mentions légales du site Pas à page",
+    "Mentions légales du site Pas à page",
+    true
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/mentions-legales/",
+    "https://pasapage.fr/mentions-legales/",
+    true
+   ],
+   [
+    "robots",
+    "no index",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Mentions légales",
+    "Mentions légales",
+    true
+   ],
+   [
+    "données structurées",
+    [],
+    [
+     "AdministrativeArea",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    166,
+    182,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/offre-accompagnement-premium/",
+  [
+   [
+    "redirection",
+    "live 200",
+    "[301] → /creation-site-web-redon/ (200)",
+    true
+   ]
+  ]
+ ],
+ [
+  "/offre-premiers-pas/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Premiers pas - Pack visibilité locale sans site web",
+    "Visibilité locale sans site web à Redon, 350 € | Pas à page",
+    false
+   ],
+   [
+    "description",
+    "Améliorez votre visibilité locale sans site web : fiche Google optimisée, page Facebook pro et contenu prêt à publier pour attirer vos premiers clients. ",
+    "Fiche Google optimisée, page Facebook ou Instagram claire et un mois de publications prêtes à poster : votre visibilité locale près de Redon en 30 jours, 350 €.",
+    false
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/offre-premiers-pas/",
+    "https://pasapage.fr/offre-premiers-pas/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Votre visibilité locale autour de Redon, même sans site web",
+    "Votre visibilité locale autour de Redon même sans site web",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "AdministrativeArea",
+     "Offer",
+     "PriceSpecification",
+     "Service"
+    ],
+    [
+     "AdministrativeArea",
+     "Answer",
+     "BreadcrumbList",
+     "FAQPage",
+     "ListItem",
+     "Offer",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "PriceSpecification",
+     "ProfessionalService",
+     "Question",
+     "Service",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    1312,
+    840,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/offre-seo-local/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Consultante SEO local à Redon – Visibilité & Google Maps",
+    "Audit SEO à Redon : référencement naturel, 500 € | Pas à page",
+    false
+   ],
+   [
+    "description",
+    "Attirez plus d'appels et de demandes de devis autour de Redon : une one-page sur-mesure, les bons mots-clés, des contenus SEO et votre visibilité sur Google Maps. Dès 840€.\n",
+    "Votre site ne ressort pas sur Google ? Audit SEO à Redon : site, mots-clés et fiche Google analysés, plan d'action par priorité et restitution en visio. 500 €.",
+    false
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/offre-seo-local/",
+    "https://pasapage.fr/offre-seo-local/",
+    true
+   ],
+   [
+    "robots",
+    "all",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Consultante SEO local à Redon",
+    "Audit SEO à Redon Comprenez pourquoi on ne vous trouve pas sur Google",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "AdministrativeArea",
+     "Offer",
+     "Service"
+    ],
+    [
+     "AdministrativeArea",
+     "Answer",
+     "BreadcrumbList",
+     "FAQPage",
+     "ListItem",
+     "Offer",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "PriceSpecification",
+     "ProfessionalService",
+     "Question",
+     "Service",
+     "WebPage",
+     "WebSite"
+    ],
+    true
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    1071,
+    991,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/politique-de-confidentialite/",
+  [
+   [
+    "statut",
+    200,
+    200,
+    true
+   ],
+   [
+    "title",
+    "Pas à page - Politique de confidentialité",
+    "Pas à page - Politique de confidentialité",
+    true
+   ],
+   [
+    "description",
+    "Politique de confidentialité et gestion des données personnelles du site Pas à Page.\n\n",
+    "Politique de confidentialité et gestion des données personnelles du site Pas à page : aucun cookie, aucun traceur, infolettre et droits des visiteurs.",
+    false
+   ],
+   [
+    "canonical",
+    "https://pasapage.fr/politique-de-confidentialite/",
+    "https://pasapage.fr/politique-de-confidentialite/",
+    true
+   ],
+   [
+    "robots",
+    "no index",
+    "index, follow, max-snippet:-1, max-image-preview:large",
+    false
+   ],
+   [
+    "h1",
+    "Politique de confidentialité",
+    "Politique de confidentialité",
+    true
+   ],
+   [
+    "données structurées",
+    [
+     "PrivacyPolicy"
+    ],
+    [
+     "AdministrativeArea",
+     "OpeningHoursSpecification",
+     "Person",
+     "PostalAddress",
+     "ProfessionalService",
+     "WebPage",
+     "WebSite"
+    ],
+    false
+   ],
+   [
+    "og:title / og:image",
+    true,
+    true,
+    true
+   ],
+   [
+    "mots dans <main>",
+    168,
+    288,
+    true
+   ],
+   [
+    "images sans alt",
+    0,
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  "/presence-en-ligne-guemene-penfao/",
+  [
+   [
+    "redirection",
+    "live 200",
+    "[301] → /creation-site-web-redon/ (200)",
+    true
+   ]
+  ]
+ ],
+ [
+  "/redaction-web-seo/",
+  [
+   [
+    "redirection",
+    "live 200",
+    "[301] → /offre-seo-local/ (200)",
+    true
+   ]
+  ]
+ ],
+ [
+  "/referencement-naturel-seo/",
+  [
+   [
+    "redirection",
+    "live 200",
+    "[301] → /offre-seo-local/ (200)",
+    true
+   ]
+  ]
+ ],
+ [
+  "/strategie-communication-digitale/",
+  [
+   [
+    "redirection",
+    "live 200",
+    "[301] → /creation-site-web-redon/ (200)",
+    true
+   ]
+  ]
+ ]
+]

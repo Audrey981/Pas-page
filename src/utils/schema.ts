@@ -16,8 +16,11 @@ export function filAriane(nom: string, chemin: string) {
   };
 }
 
-/** Page de service : le service proposé par l'entreprise */
-export function service(nom: string, chemin: string, description: string) {
+/** Zone d'intervention au format schema.org (communes, pays, départements) */
+export const zoneServie = siteConfig.zoneIntervention.map((name) => ({ "@type": "AdministrativeArea", name }));
+
+/** Page de service : le service proposé par l'entreprise, avec son prix de départ (en euros) */
+export function service(nom: string, chemin: string, description: string, prix?: number) {
   return {
     "@type": "Service",
     "@id": `${racine}/${chemin}/#service`,
@@ -25,7 +28,14 @@ export function service(nom: string, chemin: string, description: string) {
     "description": description,
     "url": `${racine}/${chemin}/`,
     "provider": { "@id": `${racine}/#business` },
-    "areaServed": siteConfig.zoneIntervention
+    "areaServed": zoneServie,
+    ...(prix ? {
+      "offers": {
+        "@type": "Offer",
+        "url": `${racine}/${chemin}/`,
+        "priceSpecification": { "@type": "PriceSpecification", "price": String(prix), "priceCurrency": "EUR" }
+      }
+    } : {})
   };
 }
 

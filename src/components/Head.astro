@@ -1,4 +1,5 @@
 ---
+import { zoneServie } from '../utils/schema.ts';
 import { siteConfig } from '../config/site.ts';
 import { withBase, absoluteUrl } from '../utils/url.ts';
 
@@ -25,11 +26,11 @@ const pageSchemas = Array.isArray(schema) ? schema : schema ? [schema] : [];
 
 const websiteId = `${absoluteUrl(siteConfig.url)}/#website`;
 const businessId = `${absoluteUrl(siteConfig.url)}/#business`;
-const sameAs = [siteConfig.facebook, siteConfig.instagram].filter(Boolean);
+const sameAs = [siteConfig.facebook, siteConfig.instagram, siteConfig.linkedin].filter(Boolean);
 const a = siteConfig.adresse;
 
 const business: Record<string, unknown> = {
-  "@type": "LocalBusiness",
+  "@type": siteConfig.typeEntreprise || "LocalBusiness",
   "@id": businessId,
   "name": siteConfig.name,
   "image": ogImageAbsolute,
@@ -38,6 +39,15 @@ const business: Record<string, unknown> = {
   ...(siteConfig.telephone ? { "telephone": siteConfig.telephone } : {}),
   ...(siteConfig.email ? { "email": siteConfig.email } : {}),
   ...(sameAs.length ? { "sameAs": sameAs } : {}),
+  "areaServed": zoneServie,
+  ...(siteConfig.fondateur ? {
+    "founder": {
+      "@type": "Person",
+      "@id": `${absoluteUrl(siteConfig.url)}/${siteConfig.fondateur.page}/#${siteConfig.fondateur.nom.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '-')}`,
+      "name": siteConfig.fondateur.nom,
+      "url": `${absoluteUrl(siteConfig.url)}/${siteConfig.fondateur.page}/`
+    }
+  } : {}),
   "address": {
     "@type": "PostalAddress",
     ...(a.rue ? { "streetAddress": a.rue } : {}),

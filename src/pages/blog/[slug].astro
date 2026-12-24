@@ -38,11 +38,11 @@ const schema = [
     "mainEntityOfPage": { "@type": "WebPage", "@id": url },
     "headline": data.titre,
     "description": data.description,
-    "author": { "@type": "Person", "name": data.auteur, "url": `${racine}/a-propos/` },
+    "author": { "@type": "Person", "@id": `${racine}/a-propos/#audrey-blondel`, "name": data.auteur, "url": `${racine}/a-propos/` },
     "publisher": { "@id": `${racine}/#business` },
     "datePublished": jour,
     "inLanguage": "fr-FR",
-    "isPartOf": { "@id": `${racine}/blog/#blog` },
+    "isPartOf": { "@type": "Blog", "@id": `${racine}/blog/#blog`, "name": "Blog Pas à page", "url": `${racine}/blog/` },
   },
 ];
 ---
