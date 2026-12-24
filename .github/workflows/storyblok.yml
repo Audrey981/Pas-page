@@ -21,6 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       STORYBLOK_PERSONAL_TOKEN: ${{ secrets.STORYBLOK_PERSONAL_TOKEN }}
+      STORYBLOK_TOKEN: ${{ secrets.STORYBLOK_TOKEN }}
       STORYBLOK_SPACEID: "291105974338146"
     steps:
       - uses: actions/checkout@v4

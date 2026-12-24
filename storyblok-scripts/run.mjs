@@ -130,9 +130,9 @@ if (commande.action === 'lire') {
   // ne change pas, rien n'est publié), puis supprime les pages créées pendant la refonte et jamais publiées.
   // Aucun contenu n'est écrit dans la sortie (dépôt public) : seulement un compte rendu.
   // commande : { restaurer: [slugs], supprimer: [slugs], creeesApres: "2026-12-22" }
-  const cles = (await api('/api_keys')).api_keys || []
-  const jeton = (cles.find((k) => k.access === 'public') || cles.find((k) => k.access === 'private'))?.token
-  if (!jeton) throw new Error('Aucune clé de lecture trouvée dans l\'espace')
+  // Clé de lecture de l'espace (secret STORYBLOK_TOKEN), pour lire la version publiée
+  const jeton = process.env.STORYBLOK_TOKEN
+  if (!jeton) throw new Error('Secret STORYBLOK_TOKEN absent')
   async function publiee(id) {
     for (const hote of ['api.storyblok.com', 'api-eu.storyblok.com']) {
       const r = await fetch(`https://${hote}/v2/cdn/stories/${id}?version=published&token=${jeton}&cv=${Date.now()}`)
