@@ -9,8 +9,8 @@
 # Activation (Settings → Secrets and variables → Actions) :
 #     Variables : DEPLOIEMENT = true
 #                 FTP_HOST = ftp.cluster121.hosting.ovh.net, FTP_DIR = www
-#                 FTP_PROTOCOL = sftp, ftps, ou ftp (non chiffré : hébergement gratuit OVH)
-#     Secrets :   FTP_USER, FTP_PASSWORD (identifiants FTP de l'hébergement OVH)
+#     Secrets :   FTP_USER, FTP_PASSWORD (identifiants FTP-SSH de l'hébergement OVH)
+# Envoi toujours en SFTP (chiffré), y compris avec l'hébergement gratuit OVH.
 # Les identifiants ne sont jamais écrits dans le dépôt : uniquement dans les secrets GitHub.
 name: Construction et mise en ligne
 
@@ -96,25 +96,15 @@ jobs:
           FTP_USER: ${{ secrets.FTP_USER }}
           FTP_HOST: ${{ vars.FTP_HOST }}
           FTP_DIR: ${{ vars.FTP_DIR }}
-          FTP_PROTOCOL: sftp  # essai SFTP (port 22), comme pour CJAL
         run: |
           set -euo pipefail
           if [ -z "$FTP_HOST" ] || [ -z "$FTP_USER" ] || [ -z "$LFTP_PASSWORD" ] || [ -z "$FTP_DIR" ]; then
             echo "::error::Réglages incomplets (FTP_HOST, FTP_DIR, FTP_USER, FTP_PASSWORD)"; exit 1
           fi
-          if [ "$FTP_PROTOCOL" = "ftp" ]; then
-            # FTP simple (hébergement gratuit OVH, sans FTPS ni SFTP) : connexion non chiffrée
-            echo "::warning::Envoi en FTP non chiffré : passer en SFTP ou FTPS dès que l'hébergement le permet"
-            URL="ftp://$FTP_HOST"
-            REGLAGES="set ftp:ssl-allow false;"
-          elif [ "$FTP_PROTOCOL" = "ftps" ]; then
-            URL="ftp://$FTP_HOST"
-            REGLAGES="set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate yes;"
-          else
-            URL="sftp://$FTP_HOST"
-            mkdir -p ~/.ssh && ssh-keyscan -H "$FTP_HOST" >> ~/.ssh/known_hosts 2>/dev/null
-            REGLAGES="set sftp:auto-confirm no;"
-          fi
+          # SFTP (chiffré, port 22) : clé du serveur relevée à la connexion
+          URL="sftp://$FTP_HOST"
+          mkdir -p ~/.ssh && ssh-keyscan -H "$FTP_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          REGLAGES="set sftp:auto-confirm no;"
           # Le mot de passe est lu dans LFTP_PASSWORD (--env-password) : il n'apparaît ni dans
           # la commande ni dans les journaux. --delete retire les anciens fichiers du site,
           # sauf les dossiers propres à l'hébergeur (.well-known, cgi-bin…).
