@@ -240,12 +240,13 @@ const reseaux = [
     padding: 0.75rem;
     background: var(--color-bg1);
     border-radius: 0.75rem;
+    box-shadow: var(--shadow-soft);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
 
   .presse-liste a:hover {
     transform: translateY(-3px);
-    box-shadow: 0 0.75rem 1.5rem color-mix(in oklab, var(--color-text) 12%, transparent);
+    box-shadow: var(--shadow-soft-survol);
   }
 
   .presse-liste :global(img) {

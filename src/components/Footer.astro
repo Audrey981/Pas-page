@@ -18,9 +18,10 @@ interface Props {
 }
 
 const {
-  // Les sous-menus sont mis à plat : chaque offre a son lien dans le pied de page
+  // Pied de page allégé : les pages principales seulement (les offres sont dans le menu,
+  // l'accueil est accessible par le logo). Ni « Accueil » ni les sous-menus.
   liens = siteConfig.navigation
-    .flatMap((l) => l.sousMenu ?? [l])
+    .filter((l) => !l.sousMenu && l.href !== '')
     .map((l) => ({ ...l, href: withBase(l.href) })),
   liensLegaux = [
     { label: "Mentions légales", href: withBase('mentions-legales') },
@@ -38,7 +39,7 @@ const year = new Date().getFullYear();
 
 <footer>
   <div class="footer-logo">
-    <Image src={logo} alt={`Logo ${siteConfig.name}`} height={80} />
+    <a href={withBase('')}><Image src={logo} alt={`${siteConfig.name}, retour à l'accueil`} height={80} /></a>
   </div>
 
   <div class="footer-menu">
@@ -61,7 +62,7 @@ const year = new Date().getFullYear();
   </div>
 
   <div class="footer-menu">
-    <p>Aides et Légal</p>
+    <p>Informations</p>
     {liensLegaux.map((lien) => (
       <div><a href={lien.href}>{lien.label}</a></div>
     ))}

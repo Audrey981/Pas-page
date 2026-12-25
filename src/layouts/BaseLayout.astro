@@ -39,68 +39,6 @@ const {
   </main>
   <Footer />
   <BackToTop />
-
-    <div class="cursor-dot" aria-hidden="true"></div>
-
-   <script>
-  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-  if (finePointer.matches && !reducedMotion.matches) {
-    document.documentElement.classList.add('has-custom-cursor');
-
-    const dot = document.querySelector('.cursor-dot');
-    const interactiveSelector = 'a, button, input, textarea, select, [data-cursor="hover"]';
-
-    const showDot = () => {
-      if (dot instanceof HTMLElement) dot.classList.add('is-visible');
-    };
-
-    const hideDot = () => {
-      if (dot instanceof HTMLElement) dot.classList.remove('is-visible', 'is-hover', 'is-pressed');
-    };
-
-    window.addEventListener('mousemove', (event) => {
-      if (!(dot instanceof HTMLElement)) return;
-
-      dot.style.left = `${event.clientX}px`;
-      dot.style.top = `${event.clientY}px`;
-      showDot();
-    });
-
-    window.addEventListener('mouseout', (event) => {
-      if (event.relatedTarget === null) hideDot();
-    });
-
-    window.addEventListener('mouseover', (event) => {
-      if (event.relatedTarget === null) showDot();
-    });
-
-    document.addEventListener('mouseover', (event) => {
-      const target = event.target;
-      if (dot instanceof HTMLElement && target instanceof Element && target.closest(interactiveSelector)) {
-        dot.classList.add('is-hover');
-      }
-    });
-
-    document.addEventListener('mouseout', (event) => {
-      const target = event.target;
-      if (dot instanceof HTMLElement && target instanceof Element && target.closest(interactiveSelector)) {
-        dot.classList.remove('is-hover');
-      }
-    });
-
-    document.addEventListener('mousedown', () => {
-      if (dot instanceof HTMLElement) dot.classList.add('is-pressed');
-    });
-
-    document.addEventListener('mouseup', () => {
-      if (dot instanceof HTMLElement) dot.classList.remove('is-pressed');
-    });
-  }
-</script>
-
-
   </body>
 </html>
 

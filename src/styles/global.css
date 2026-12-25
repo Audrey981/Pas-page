@@ -50,12 +50,9 @@
   --radius-md: 12px;
   --radius-lg: 20px;
 
-  --shadow-soft: 0 4px 10px oklch(0 0 0 / 0.15);
+  --shadow-soft: 0 4px 10px oklch(0 0 0 / 0.15);   /* ombre commune : boutons, cartes, images */
+  --shadow-soft-survol: 0 8px 18px oklch(0 0 0 / 0.18);
 
-  --cursor-dot-size: 14px;
-  --cursor-dot-color: var(--color-text-titre);
-  --cursor-dot-color-hover: color-mix(in oklch, var(--color-text-titre) 82%, white);
-  --cursor-dot-shadow: 0 0 0 1px color-mix(in oklch, var(--color-text-titre) 18%, transparent);
 }
 
 /* Polices servies par le site lui-même (aucun appel à un service tiers). */
@@ -232,14 +229,14 @@ select:focus-visible {
   border-radius: var(--radius-lg);
   background-color: var(--color-button);
   color: var(--color-button-text);
-  box-shadow: none;
+  box-shadow: var(--shadow-soft);
 }
 
 .bouton-fonce:hover,
 .bouton-fonce:focus-visible {
   background-color: color-mix(in oklch, var(--color-button) 80%, black);
   border-color: var(--color-bg1);
-  box-shadow: var(--shadow-soft);
+  box-shadow: var(--shadow-soft-survol);
   transform: translateY(-2px);
 }
 
@@ -264,12 +261,14 @@ select:focus-visible {
   font: inherit;
   text-decoration: none;
   transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  box-shadow: var(--shadow-soft);
 }
 
 .bouton-clair:hover,
 .bouton-clair:focus-visible {
   background-color: var(--color-button);
   color: var(--color-button-text);
+  box-shadow: var(--shadow-soft-survol);
   transform: translateY(-2px);
 }
 
@@ -302,52 +301,9 @@ select:focus-visible {
   }
 }
 
-@media (hover: hover) and (pointer: fine) {
-  html.has-custom-cursor,
-  html.has-custom-cursor * {
-    cursor: none !important;
-  }
-
-  .cursor-dot {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: var(--cursor-dot-size);
-    height: var(--cursor-dot-size);
-    pointer-events: none;
-    z-index: 9999;
-    opacity: 0;
-    background: var(--cursor-dot-color);
-    border-radius: 63% 37% 54% 46% / 46% 61% 39% 54%;
-    transform: translate(-50%, -50%);
-    transition:
-      opacity 0.2s ease,
-      transform 0.12s ease,
-      background-color 0.2s ease;
-    box-shadow: var(--cursor-dot-shadow);
-  }
-
-  .cursor-dot.is-visible {
-    opacity: 1;
-  }
-
-  .cursor-dot.is-hover {
-    transform: translate(-50%, -50%) scale(1.35);
-    background: var(--cursor-dot-color-hover);
-  }
-
-  .cursor-dot.is-pressed {
-    transform: translate(-50%, -50%) scale(0.92);
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-
-  .cursor-dot {
-    display: none !important;
   }
 
   *,
