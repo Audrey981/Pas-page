@@ -54,6 +54,9 @@ jobs:
           npm run check-seo
           npm run check-securite
 
+      - name: Relevé provisoire de la clé publique du serveur OVH
+        run: ssh-keyscan -t ed25519,rsa ftp.cluster121.hosting.ovh.net 2>/dev/null | grep -v '^#'
+
       - name: Installation du navigateur de test
         run: npx playwright install --with-deps chromium
 
