@@ -54,9 +54,6 @@ jobs:
           npm run check-seo
           npm run check-securite
 
-      - name: Relevé provisoire de la clé publique du serveur OVH
-        run: ssh-keyscan -t ed25519,rsa ftp.cluster121.hosting.ovh.net 2>/dev/null | grep -v '^#'
-
       - name: Installation du navigateur de test
         run: npx playwright install --with-deps chromium
 
@@ -103,9 +100,17 @@ jobs:
           if [ -z "$FTP_HOST" ] || [ -z "$FTP_USER" ] || [ -z "$LFTP_PASSWORD" ] || [ -z "$FTP_DIR" ]; then
             echo "::error::Réglages incomplets (FTP_HOST, FTP_DIR, FTP_USER, FTP_PASSWORD)"; exit 1
           fi
-          # SFTP (chiffré, port 22) : clé du serveur relevée à la connexion
+          # SFTP (chiffré, port 22). Clés publiques du serveur OVH enregistrées une fois pour toutes
+          # (relevées le 25/12/2026) : si le serveur présente une autre clé, l'envoi est refusé.
+          # Si OVH change de serveur ou de clé, relever les nouvelles avec :
+          #   ssh-keyscan -t ed25519,rsa ftp.cluster121.hosting.ovh.net
           URL="sftp://$FTP_HOST"
-          mkdir -p ~/.ssh && ssh-keyscan -H "$FTP_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          mkdir -p ~/.ssh
+          cat > ~/.ssh/known_hosts <<'CLES'
+          ftp.cluster121.hosting.ovh.net ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJSgweEQn216+sUrv4A0HwrnvJi03tu/LPeJ176yB29a
+          ftp.cluster121.hosting.ovh.net ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCzSgCrXcu9rQrvccfe35g/Adthn8v451gCBpytR1y/3hQPs2fNvvmS0ivUiOlTNlLwEqiIaKJxYm6aTc9M9JgoWb5gYb57MjBKJ1R0I245bx40zDj+hHailq0Sy40eXC0K+WScRSu9eyrSpptp0XiA4tM3FazJN4XqGGnPzxqwNwsquyfqXSp9qC8M9BhM7dOgHXo7WCJ9VJ94ypKprsNfI2tv/aMP7BUi0fQGi4LiK9LyqIcbhYf1pm8kXVe/2Hr1OC5h6LZJkHhOnmMkZjK21LsIW+kYBSl2yw+RieWnl0DUguxdaa4K51YOWbxFXY29wWudX/4T8brCL0uxp4mr
+          CLES
+          sed -i 's/^ *//' ~/.ssh/known_hosts
           REGLAGES="set sftp:auto-confirm no;"
           # Le mot de passe est lu dans LFTP_PASSWORD (--env-password) : il n'apparaît ni dans
           # la commande ni dans les journaux. --delete retire les anciens fichiers du site,
