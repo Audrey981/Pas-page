@@ -97,7 +97,8 @@ const externe = (href?: string) => !!href && /^https?:\/\//.test(href);
   position: relative;
   max-width: 56rem;
   hyphens: manual;
-  padding: 8rem var(--marge-page) 3rem;
+  /* Pas --marge-page ici : cette marge grandit avec l'écran et écraserait ce bloc déjà limité à 56 rem */
+  padding: 8rem clamp(1.25rem, 5vw, 3rem) 3rem;
   text-align: center;
 }
 
