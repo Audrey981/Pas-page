@@ -77,7 +77,8 @@ const schema = [
   .entete {
     max-width: 72rem;
     margin: 0 auto;
-    padding: var(--espace-section) var(--marge-page) calc(var(--espace-section) / 2);
+    /* Pas --marge-page ici : bloc déjà limité à 72 rem, elle l'écraserait sur grand écran */
+    padding: var(--espace-section) clamp(1.25rem, 5vw, 3rem) calc(var(--espace-section) / 2);
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     gap: clamp(2rem, 5vw, 4rem);
