@@ -16,6 +16,10 @@ name: Construction et mise en ligne
 
 on:
   push:
+  # Chaque 1er janvier (1 h 17, heure de Paris) : reconstruction et mise en ligne de master,
+  # pour que l'année du pied de page (calculée à la construction) passe à la nouvelle année.
+  schedule:
+    - cron: "17 0 1 1 *"
   workflow_dispatch:
 
 permissions:
